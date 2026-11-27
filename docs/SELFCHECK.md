@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: 56304acd69cca334d4539831e2466e97_1c7f18b7ea1711f1a20652540072b1e8
+    ReservedCode1: jA8LDzZDaC98u7RZpE2QVTpVhjwdRE9gFVa72EriUGY7wV1b/xqme1I1p21DaD1n1JWnwgSBoYQCzewI40YPg/zZ3SrGcebML4GxZS3g24ki98w5xSoOcm2Dvp7X/o7WIIOAMPIWb5RqBfX6SVSM8xUEDj+5psmwXpXqMsXLD+M3z6x0n5xn3eVyEAM=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: 56304acd69cca334d4539831e2466e97_1c7f18b7ea1711f1a20652540072b1e8
+    ReservedCode2: jA8LDzZDaC98u7RZpE2QVTpVhjwdRE9gFVa72EriUGY7wV1b/xqme1I1p21DaD1n1JWnwgSBoYQCzewI40YPg/zZ3SrGcebML4GxZS3g24ki98w5xSoOcm2Dvp7X/o7WIIOAMPIWb5RqBfX6SVSM8xUEDj+5psmwXpXqMsXLD+M3z6x0n5xn3eVyEAM=
+---
+
 # NE HOT 交付自检报告
 
 > 时间：2026-11-27　范围：聚簇重做（A）、一手源接入（B）、可选 LLM 精排（C）、git 仓库与 Actions/Pages 出站（D）
@@ -89,3 +100,4 @@ python nehot.py --offline --top 12                 # 复用上次抓取数据重
 python nehot.py --offline --llm-rank               # 开精排（需 Key）
 python tools/eval_cluster.py                       # 聚簇金标回归
 ```
+*（内容由AI生成，仅供参考）*
