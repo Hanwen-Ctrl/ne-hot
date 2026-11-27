@@ -1,0 +1,13 @@
+# NE HOT 仓库忽略规则
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 运行时缓存（每日 Action 会重新生成，不必入版本库）
+data/llm_rank.json
+temp/
+*.log
+
+# 本地抓取明细体积较大，只保留派生出的 events/stats/seen
+data/raw.json

@@ -1,0 +1,123 @@
+{
+ "items": 1206,
+ "sources_ok": 16,
+ "source_rows": [
+  {
+   "name": "Electrek",
+   "tier": "T2",
+   "count": 150,
+   "status": "正常"
+  },
+  {
+   "name": "Energy-Storage.News",
+   "tier": "T2",
+   "count": 300,
+   "status": "正常"
+  },
+  {
+   "name": "Canary Media",
+   "tier": "T2",
+   "count": 100,
+   "status": "正常"
+  },
+  {
+   "name": "Utility Dive",
+   "tier": "T2",
+   "count": 10,
+   "status": "正常"
+  },
+  {
+   "name": "IEEE Spectrum · Energy",
+   "tier": "T1.5",
+   "count": 30,
+   "status": "正常"
+  },
+  {
+   "name": "PV Tech",
+   "tier": "T2",
+   "count": 299,
+   "status": "正常"
+  },
+  {
+   "name": "InsideEVs",
+   "tier": "T2",
+   "count": 20,
+   "status": "正常"
+  },
+  {
+   "name": "Offshore Energy",
+   "tier": "T2",
+   "count": 0,
+   "status": "异常"
+  },
+  {
+   "name": "索比光伏网",
+   "tier": "T2",
+   "count": 60,
+   "status": "正常"
+  },
+  {
+   "name": "索比氢能网",
+   "tier": "T2",
+   "count": 60,
+   "status": "正常"
+  },
+  {
+   "name": "中国储能网",
+   "tier": "T2",
+   "count": 53,
+   "status": "正常"
+  },
+  {
+   "name": "电池网",
+   "tier": "T2",
+   "count": 60,
+   "status": "正常"
+  },
+  {
+   "name": "国家能源局·要闻",
+   "tier": "T1",
+   "count": 26,
+   "status": "正常"
+  },
+  {
+   "name": "国家能源局·法律法规",
+   "tier": "T1",
+   "count": 20,
+   "status": "正常"
+  },
+  {
+   "name": "国家发改委·政策发布",
+   "tier": "T1",
+   "count": 9,
+   "status": "正常"
+  },
+  {
+   "name": "国家发改委·规划文本",
+   "tier": "T1",
+   "count": 3,
+   "status": "正常"
+  },
+  {
+   "name": "中关村储能产业技术联盟",
+   "tier": "T1",
+   "count": 6,
+   "status": "正常"
+  }
+ ],
+ "errors": [
+  [
+   "Offshore Energy",
+   "抓取失败：HTTP Error 429: Too Many Requests"
+  ]
+ ],
+ "window_items": 126,
+ "llm_rank": {
+  "enabled": false,
+  "reason": "未开启（--llm-rank）"
+ },
+ "events": 125,
+ "multi_source_events": 1,
+ "merge_rate": 0.8,
+ "floor_filled": 12
+}

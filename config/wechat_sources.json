@@ -1,0 +1,195 @@
+{
+  "_comment": "公众号信源清单。NE HOT 不直连微信，只消费外部 RSS 桥（wechat2rss / RSSHub）。把桥接生成的 feed 地址填进 rss 字段并把 enabled 改成 true 即可生效，详见 docs/WECHAT.md。alias 留空是为了避免写错号名，接入时按 name 在微信里搜即可。",
+  "_categories": [
+    "policy",
+    "storage",
+    "solar",
+    "wind",
+    "hydrogen",
+    "ev",
+    "grid",
+    "industry"
+  ],
+  "accounts": [
+    {
+      "name": "国家能源局",
+      "tier": "T1",
+      "category": "policy",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "政策原文第一手来源，新型储能/风光大基地/绿电交易的文件都在这里先发。转述类媒体再怎么写，也不如原文的指标口径准。"
+    },
+    {
+      "name": "国家发展改革委",
+      "tier": "T1",
+      "category": "policy",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "电价机制、容量电价、绿证这些决定项目收益率的政策出自这里，做行业分析绕不开。"
+    },
+    {
+      "name": "中国能源报",
+      "tier": "T1",
+      "category": "policy",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "能源领域官方媒体，政策解读和权威访谈质量稳定，适合做每日头条的骨架。"
+    },
+    {
+      "name": "中国电力报",
+      "tier": "T1",
+      "category": "grid",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "电网侧权威口，特高压、配网、电力现货市场的进展主要看这家。"
+    },
+    {
+      "name": "北极星储能网",
+      "tier": "T1.5",
+      "category": "storage",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "国内储能招中标和项目并网密度最高，日报里 60% 的储能事件能在这里找到。"
+    },
+    {
+      "name": "北极星电力网",
+      "tier": "T1.5",
+      "category": "grid",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "覆盖发电、电网、售电全链条，是储能网的上游母站，互补性强。"
+    },
+    {
+      "name": "高工锂电",
+      "tier": "T1.5",
+      "category": "battery",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "电芯价格、产能、技术路线（磷酸铁锂/钠电/固态）的数据最细，产业链研究必备。"
+    },
+    {
+      "name": "电池中国",
+      "tier": "T2",
+      "category": "battery",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "装机量月报和车企配套信息全，已有网页源，补公众号是为了拿更及时的快讯。"
+    },
+    {
+      "name": "索比光伏网",
+      "tier": "T1.5",
+      "category": "pv",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "组件价格与集采开标节奏跟得紧，光伏板块的主力信息源。"
+    },
+    {
+      "name": "光伏們",
+      "tier": "T2",
+      "category": "pv",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "深度报道见长，擅长把政策原文翻译成对开发商的实际影响，比通稿有用。"
+    },
+    {
+      "name": "氢云链",
+      "tier": "T1.5",
+      "category": "hydrogen",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "国内氢能项目、绿氢氨醇、燃料电池配套的日更号，氢能板块的首选。"
+    },
+    {
+      "name": "势银能链",
+      "tier": "T2",
+      "category": "hydrogen",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "偏产业研究，氢能与储能材料侧的数据库和分析报告多，适合补深度。"
+    },
+    {
+      "name": "风电头条",
+      "tier": "T2",
+      "category": "wind",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "整机中标价、海风开工进度更新快，风电是目前信源最薄的一块。"
+    },
+    {
+      "name": "能见Eknower",
+      "tier": "T1.5",
+      "category": "general",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "能源转型的产业观察，采访与趋势判断质量高，适合放进要闻做看点。"
+    },
+    {
+      "name": "华夏能源网",
+      "tier": "T2",
+      "category": "general",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "覆盖面广、更新量大，作为兜底信源能减少漏报。"
+    },
+    {
+      "name": "储能与电力市场",
+      "tier": "T1.5",
+      "category": "storage",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "专注现货市场、容量补偿、共享储能收益模型，是储能商业化最有价值的号。"
+    },
+    {
+      "name": "电动汽车观察家",
+      "tier": "T2",
+      "category": "ev",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "电动车与动力电池的交叉分析，销量拆解做得细，避免电动车板块只剩海外媒体视角。"
+    },
+    {
+      "name": "第一电动汽车网",
+      "tier": "T2",
+      "category": "ev",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "国内车企产销与配套快讯密度高，补足国内电动车动态。"
+    },
+    {
+      "name": "阳光电源",
+      "tier": "T2",
+      "category": "storage",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "逆变器与储能系统龙头的官方号，产品和海外订单信息一手，且极少发营销噪音。"
+    },
+    {
+      "name": "宁德时代",
+      "tier": "T2",
+      "category": "battery",
+      "region": "cn",
+      "enabled": false,
+      "rss": "",
+      "why": "电池技术路线与产能布局的官方口径，判断行业节奏时参照价值高。"
+    }
+  ]
+}

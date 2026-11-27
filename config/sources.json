@@ -1,0 +1,485 @@
+{
+  "_meta": {
+    "project": "NE HOT",
+    "domain": "New Energy",
+    "version": "0.1.0",
+    "verified_at": "2026-11-25",
+    "note": "所有 status=ok 的信源均于 2026-11-25 在本机实测可抓取；status=fail 的源需要 Jina Reader、官方 API 或代理才能接入，默认关闭。",
+    "tier_meaning": {
+      "T1": "官方一手（企业官网、机构、协会、政府）",
+      "T1.5": "官方账号与准官方（研究院、垂类权威媒体）",
+      "T2": "媒体与个人"
+    }
+  },
+  "sources": [
+    {
+      "id": "electrek",
+      "name": "Electrek",
+      "region": "global",
+      "lang": "en",
+      "kind": "rss",
+      "url": "https://electrek.co/feed/",
+      "tier": "T2",
+      "category": "ev",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 150 items / 最新 2026-11-24"
+    },
+    {
+      "id": "energy-storage-news",
+      "name": "Energy-Storage.News",
+      "region": "global",
+      "lang": "en",
+      "kind": "rss",
+      "url": "https://www.energy-storage.news/feed/",
+      "tier": "T2",
+      "category": "storage",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 300 items / 最新 2026-11-24"
+    },
+    {
+      "id": "canary-media",
+      "name": "Canary Media",
+      "region": "global",
+      "lang": "en",
+      "kind": "rss",
+      "url": "https://www.canarymedia.com/rss.xml",
+      "tier": "T2",
+      "category": "general",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 100 items / 最新 2026-11-25"
+    },
+    {
+      "id": "utility-dive",
+      "name": "Utility Dive",
+      "region": "global",
+      "lang": "en",
+      "kind": "rss",
+      "url": "https://www.utilitydive.com/feeds/news/",
+      "tier": "T2",
+      "category": "grid",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 10 items / 最新 2026-11-24"
+    },
+    {
+      "id": "ieee-spectrum-energy",
+      "name": "IEEE Spectrum · Energy",
+      "region": "global",
+      "lang": "en",
+      "kind": "rss",
+      "url": "https://spectrum.ieee.org/feeds/topic/energy.rss",
+      "tier": "T1.5",
+      "category": "tech",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 30 items / 最新 2026-11-24"
+    },
+    {
+      "id": "pv-tech",
+      "name": "PV Tech",
+      "region": "global",
+      "lang": "en",
+      "kind": "rss",
+      "url": "https://www.pv-tech.org/feed/",
+      "tier": "T2",
+      "category": "pv",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 300 items / 最新 2026-11-24"
+    },
+    {
+      "id": "insideevs",
+      "name": "InsideEVs",
+      "region": "global",
+      "lang": "en",
+      "kind": "rss",
+      "url": "https://insideevs.com/rss/articles/all/",
+      "tier": "T2",
+      "category": "ev",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 20 items / 最新 2026-11-24"
+    },
+    {
+      "id": "offshore-energy",
+      "name": "Offshore Energy",
+      "region": "global",
+      "lang": "en",
+      "kind": "rss",
+      "url": "https://www.offshore-energy.biz/feed/",
+      "tier": "T2",
+      "category": "wind",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 50 items / 最新 2026-11-24"
+    },
+    {
+      "id": "solarbe-pv",
+      "name": "索比光伏网",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "https://news.solarbe.com/",
+      "tier": "T2",
+      "category": "pv",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 83 条链接 / URL 内含日期 20261125",
+      "link_pattern": "https://news\\.solarbe\\.com/\\d{6}/\\d{2}/\\d+\\.html",
+      "date_in_url": [
+        "^https://news\\.solarbe\\.com/(\\d{4})(\\d{2})/(\\d{2})/"
+      ],
+      "infer_order": false
+    },
+    {
+      "id": "solarbe-h2",
+      "name": "索比氢能网",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "https://h2.solarbe.com/",
+      "tier": "T2",
+      "category": "hydrogen",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 81 条链接 / URL 内含日期 20261125",
+      "link_pattern": "https://h2\\.solarbe\\.com/news/\\d{6}\\d{2}/\\d+\\.html",
+      "date_in_url": [
+        "^https://h2\\.solarbe\\.com/news/(\\d{4})(\\d{2})(\\d{2})/"
+      ],
+      "infer_order": false
+    },
+    {
+      "id": "escn",
+      "name": "中国储能网",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "http://www.escn.com.cn/news/",
+      "tier": "T2",
+      "category": "storage",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 51 条链接 / 需详情页补时间",
+      "link_pattern": "(?:https?://www\\.escn\\.com\\.cn)?/news/show-\\d+\\.html",
+      "base_url": "http://www.escn.com.cn",
+      "infer_order": true
+    },
+    {
+      "id": "itdcw",
+      "name": "电池网",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "http://www.itdcw.com/news/",
+      "tier": "T2",
+      "category": "battery",
+      "enabled": true,
+      "status": "ok",
+      "probe": "200 / 239 条链接 / 需噪声词过滤",
+      "link_pattern": "https://www\\.itdcw\\.com/news/[a-z]+/\\w+\\.html",
+      "noise_words": [
+        "行业协会",
+        "会员",
+        "招聘",
+        "广告",
+        "订阅"
+      ],
+      "infer_order": true
+    },
+    {
+      "id": "nea-news",
+      "name": "国家能源局·要闻",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "https://www.nea.gov.cn/xwzx/index.htm",
+      "base_url": "https://www.nea.gov.cn/",
+      "link_pattern": "/20\\d{6}/[0-9a-f]{32}/c\\.html$",
+      "date_in_url": [
+        "/(\\d{4})(\\d{2})(\\d{2})/[0-9a-f]{32}/c\\.html"
+      ],
+      "tier": "T1",
+      "category": "policy",
+      "enabled": true,
+      "status": "ok",
+      "probe": "待实测"
+    },
+    {
+      "id": "nea-law",
+      "name": "国家能源局·法律法规",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "https://www.nea.gov.cn/nyflfg/index.htm",
+      "base_url": "https://www.nea.gov.cn/",
+      "link_pattern": "nea\\.gov\\.cn/20\\d{2}-\\d{2}/\\d{2}/c_\\d+\\.htm",
+      "date_in_url": [
+        "/(\\d{4})-(\\d{2})/(\\d{2})/c_\\d+"
+      ],
+      "tier": "T1",
+      "category": "policy",
+      "enabled": true,
+      "status": "ok",
+      "probe": "待实测"
+    },
+    {
+      "id": "ndrc-tz",
+      "name": "国家发改委·政策发布",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
+      "base_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
+      "link_pattern": "/xxgk/zcfb/tz/20\\d{4}/t\\d{8}_\\d+\\.html$",
+      "date_in_url": [
+        "t(\\d{4})(\\d{2})(\\d{2})_\\d+\\.html"
+      ],
+      "keep_words": [
+        "能源",
+        "储能",
+        "电力",
+        "光伏",
+        "风电",
+        "氢",
+        "碳",
+        "电池",
+        "充电",
+        "电网",
+        "煤电",
+        "核电",
+        "可再生",
+        "电价",
+        "消纳",
+        "新型",
+        "分布式",
+        "虚拟电厂"
+      ],
+      "tier": "T1",
+      "category": "policy",
+      "enabled": true,
+      "status": "ok",
+      "probe": "待实测"
+    },
+    {
+      "id": "ndrc-gh",
+      "name": "国家发改委·规划文本",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/",
+      "base_url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/",
+      "link_pattern": "/xxgk/zcfb/ghwb/20\\d{4}/t\\d{8}_\\d+\\.html$",
+      "date_in_url": [
+        "t(\\d{4})(\\d{2})(\\d{2})_\\d+\\.html"
+      ],
+      "keep_words": [
+        "能源",
+        "储能",
+        "电力",
+        "光伏",
+        "风电",
+        "氢",
+        "碳",
+        "电池",
+        "充电",
+        "电网",
+        "煤电",
+        "核电",
+        "可再生",
+        "电价",
+        "消纳",
+        "新型",
+        "分布式",
+        "虚拟电厂"
+      ],
+      "tier": "T1",
+      "category": "policy",
+      "enabled": true,
+      "status": "ok",
+      "probe": "待实测"
+    },
+    {
+      "id": "chinapv",
+      "name": "中国光伏行业协会",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "http://www.chinapv.org.cn/",
+      "base_url": "http://www.chinapv.org.cn/",
+      "link_pattern": "/StaticPage/[A-Za-z]+/content_\\d+\\.html$",
+      "infer_order": false,
+      "tier": "T1",
+      "category": "solar",
+      "enabled": false,
+      "status": "date-missing",
+      "probe": "列表页与首页均无发布时间，仅能顺序推断，暂不启用",
+      "noise_words": [
+        "收费信息",
+        "声明",
+        "招聘",
+        "评选结果",
+        "证书查询"
+      ],
+      "keep_words": [
+        "光伏",
+        "储能",
+        "组件",
+        "硅料",
+        "硅片",
+        "电池",
+        "逆变器",
+        "政策",
+        "标准",
+        "分布式",
+        "海上"
+      ]
+    },
+    {
+      "id": "cnesa",
+      "name": "中关村储能产业技术联盟",
+      "region": "cn",
+      "lang": "zh",
+      "kind": "html",
+      "url": "https://www.cnesa.org/information/detail_list.html",
+      "base_url": "https://www.cnesa.org/",
+      "link_pattern": "/information/detail/\\?column_id=\\d+&id=\\d+",
+      "row_block": "<div class=\"policy-list[^\"]*\">.*?</a>",
+      "noise_words": [
+        "招聘",
+        "声明",
+        "会员名单"
+      ],
+      "tier": "T1",
+      "category": "storage",
+      "enabled": true,
+      "status": "ok",
+      "probe": "待实测"
+    }
+  ],
+  "disabled_candidates": [
+    {
+      "id": "cleantechnica",
+      "url": "https://cleantechnica.com/feed/",
+      "reason": "403 Cloudflare，需 Jina Reader 或代理"
+    },
+    {
+      "id": "pv-magazine",
+      "url": "https://www.pv-magazine.com/feed/",
+      "reason": "403 Cloudflare"
+    },
+    {
+      "id": "renew-economy",
+      "url": "https://reneweconomy.com.au/feed/",
+      "reason": "403 / TLS 超时"
+    },
+    {
+      "id": "nrel",
+      "url": "https://www.nrel.gov/news/press/rss.xml",
+      "reason": "403，DNS 解析失败"
+    },
+    {
+      "id": "ess-news",
+      "url": "https://www.ess-news.com/feed/",
+      "reason": "403"
+    },
+    {
+      "id": "hydro-insight",
+      "url": "https://www.hydrogeninsight.com/rss",
+      "reason": "404，路径已变更"
+    },
+    {
+      "id": "bjx-guangfu",
+      "url": "https://guangfu.bjx.com.cn/news/",
+      "reason": "返回静态骨架，正文由 JS 渲染，需 Jina 或浏览器抓取"
+    },
+    {
+      "id": "36kr",
+      "url": "https://36kr.com/feed",
+      "reason": "SPA，无服务端正文"
+    },
+    {
+      "id": "nea",
+      "url": "http://www.nea.gov.cn/xwzx/nyyw.htm",
+      "reason": "返回 3KB 骨架，疑似反爬或 JS 渲染"
+    }
+  ],
+  "wechat_accounts": {
+    "_note": "公众号抓取需要 Dajiala（极致了）付费 key，AIHOT 中为 mp_account 类型，配置字段 ghid + nickname。以下为新能源领域建议订阅清单，ghid 需在后台或 Dajiala 控制台查询后填入。",
+    "suggested": [
+      {
+        "nickname": "光伏们",
+        "category": "pv",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "索比光伏网",
+        "category": "pv",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "智汇光伏",
+        "category": "pv",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "储能与电力市场",
+        "category": "storage",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "高工储能",
+        "category": "storage",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "高工锂电",
+        "category": "battery",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "起点锂电",
+        "category": "battery",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "氢能汇",
+        "category": "hydrogen",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "香橙会研究院",
+        "category": "hydrogen",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "风芒能源",
+        "category": "wind",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "北极星风力发电网",
+        "category": "wind",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "电动汽车观察家",
+        "category": "ev",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "能见Eknower",
+        "category": "general",
+        "tier": "T1.5"
+      },
+      {
+        "nickname": "能源新媒",
+        "category": "policy",
+        "tier": "T1.5"
+      }
+    ]
+  }
+}

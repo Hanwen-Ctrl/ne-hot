@@ -1,0 +1,103 @@
+name: NE HOT Daily
+
+on:
+  schedule:
+    # UTC 00:10 = 北京时间 08:10，避开整点高峰
+    - cron: "10 0 * * *"
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: "时间窗（小时）"
+        default: "24"
+      top:
+        description: "要闻条数"
+        default: "10"
+      llm_rank:
+        description: "开启 LLM 精排（需先配置 NEHOT_LLM_KEY）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ne-hot-daily
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      llm: ${{ steps.build.outputs.llm }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate digest
+        id: build
+        env:
+          NEHOT_LLM_KEY: ${{ secrets.NEHOT_LLM_KEY }}
+          NEHOT_LLM_BASE: ${{ vars.NEHOT_LLM_BASE }}
+          NEHOT_LLM_MODEL: ${{ vars.NEHOT_LLM_MODEL }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_LLM: ${{ inputs.llm_rank }}
+        run: |
+          set -euo pipefail
+          FLAG=""
+          # 定时任务：配了 Key 就默认开精排；手动触发：看勾选项
+          if [ -n "${NEHOT_LLM_KEY:-}" ]; then
+            if [ "$EVENT_NAME" = "schedule" ] || [ "$INPUT_LLM" = "true" ]; then
+              FLAG="--llm-rank"
+            fi
+          fi
+          echo "llm=$([ -n "$FLAG" ] && echo on || echo off)" >> "$GITHUB_OUTPUT"
+          python nehot.py \
+            --hours "${{ inputs.hours || '24' }}" \
+            --top "${{ inputs.top || '10' }}" \
+            $FLAG
+
+      - name: Commit results
+        run: |
+          set -euo pipefail
+          git config user.name  "ne-hot-bot"
+          git config user.email "ne-hot-bot@users.noreply.github.com"
+          git add -A reports site data
+          if git diff --cached --quiet; then
+            echo "没有新内容，本次不提交"
+          else
+            git commit -m "chore: daily digest $(date -u +%F)"
+            git push
+          fi
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ne-hot-${{ github.run_id }}
+          path: |
+            reports/
+            site/
+            data/stats.json
+          retention-days: 14
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: digest
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

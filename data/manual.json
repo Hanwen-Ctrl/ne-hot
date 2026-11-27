@@ -1,0 +1,15 @@
+{
+  "_comment": "人工精选条目。适合公众号、付费研报、线下文件这类没有 RSS 的内容。字段与内部条目一致，published 用 ISO 格式（建议带 +08:00）。留空 items 不影响构建。",
+  "_example": {
+    "title": "标题",
+    "url": "https://mp.weixin.qq.com/s/xxxx",
+    "summary": "一两句话摘要",
+    "published": "2026-11-26T08:00:00+08:00",
+    "source": "公众号名称",
+    "tier": "T1.5",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh"
+  },
+  "items": []
+}
