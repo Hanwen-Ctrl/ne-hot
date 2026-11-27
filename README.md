@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 56304acd69cca334d4539831e2466e97_44074e7fe8ad11f1a20652540072b1e8
-    ReservedCode1: hJCgtUudCrO1sF2BOyTGS1nGZL0JULXoloukrz+kO+JYusGx15GvnggUG2BibnYclb2ro6SfPWfH2HtLRUcEdB0Jfvp+eSm3WneRmLohBcGZwQRayuKeYVRHfBIW9RNeEf3p0Y/x2Ub/8gXEac5UPeB93tbUxPBI65BQP0QRGzHp3gTtvwAOoBvJArM=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 56304acd69cca334d4539831e2466e97_44074e7fe8ad11f1a20652540072b1e8
-    ReservedCode2: hJCgtUudCrO1sF2BOyTGS1nGZL0JULXoloukrz+kO+JYusGx15GvnggUG2BibnYclb2ro6SfPWfH2HtLRUcEdB0Jfvp+eSm3WneRmLohBcGZwQRayuKeYVRHfBIW9RNeEf3p0Y/x2Ub/8gXEac5UPeB93tbUxPBI65BQP0QRGzHp3gTtvwAOoBvJArM=
----
-
 # NE HOT · 新能源行业热点聚合日报
 
 > AI HOT 的新能源版本。每天自动扫一遍国内外新能源信源，把同一件事的多家报道合并成一条事件，按「独立信源数 × 时间衰减 × 信源权重」算热度，产出 Markdown 日报 + 静态站点。
@@ -74,16 +63,21 @@ ne-hot/
 
 信源按可信度分三层，权重直接进热度公式：
 
-| Tier | 含义 | 权重 | 本仓库示例 |
+| Tier | 含义 | 权重 | 本仓库信源 |
 |---|---|---|---|
-| T1 | 官方一手（企业官网、政府、协会） | 2.0 | 预留（接入需处理反爬与格式） |
+| T1 | 官方一手（政府、协会） | 2.0 | 国家能源局·要闻、国家能源局·法律法规、国家发改委·政策发布、国家发改委·规划文本、中关村储能产业技术联盟 |
 | T1.5 | 准官方 / 垂类权威 | 1.5 | IEEE Spectrum · Energy |
-| T2 | 行业媒体 | 1.0 | Electrek、PV Tech、Canary Media、Utility Dive、InsideEVs、Energy-Storage.News、索比光伏网、中国储能网、电池网、索比氢能网 |
+| T2 | 行业媒体 | 1.0 | Electrek、PV Tech、Canary Media、Utility Dive、InsideEVs、Energy-Storage.News、Offshore Energy、索比光伏网、索比氢能网、中国储能网、电池网 |
 
-当前启用 12 个源（`status=ok`，2026-11-25 本机实测）：
+当前启用 18 个源（2026-11-27 本机实测，16 个当日有产出）：
 
 | 地区 | 信源 | 抓取方式 | 主覆盖 |
 |---|---|---|---|
+| 官方 | 国家能源局·要闻 | HTML 列表解析 | 能源局动态、并网数据 |
+| 官方 | 国家能源局·法律法规 | HTML 列表解析 | 法规原文（限 10 天内新增） |
+| 官方 | 国家发改委·政策发布 | HTML 列表解析 | 电价 / 储能 / 氢能政策 |
+| 官方 | 国家发改委·规划文本 | HTML 列表解析 | 五年规划、专项规划 |
+| 官方 | 中关村储能产业技术联盟 | HTML 列表解析 | 储能行业数据、国际倡议 |
 | 海外 | Electrek | RSS | 电动车 / 充电 |
 | 海外 | InsideEVs | RSS | 电动车 |
 | 海外 | Energy-Storage.News | RSS | 储能项目 |
@@ -93,9 +87,11 @@ ne-hot/
 | 海外 | IEEE Spectrum · Energy | RSS | 电力电子 / 前沿技术 |
 | 海外 | Offshore Energy | RSS | 海上风电 / 海工（偶发 429） |
 | 国内 | 索比光伏网 | HTML 列表解析 | 光伏政策 / 招中标 |
+| 国内 | 索比氢能网 | HTML 列表解析 | 氢能 |
 | 国内 | 中国储能网 | HTML 列表解析 | 储能政策 / 项目 |
 | 国内 | 电池网 | HTML 列表解析 | 锂电 / 出货量 |
-| 国内 | 索比氢能网 | HTML 列表解析 | 氢能 |
+
+> 官方源全是 HTML 列表页，站内编码为 GBK/GB18030，引擎按 `gb18030 → gbk → utf-8` 依次回退解码，不需要额外依赖。
 
 ### 加一个新信源
 
@@ -151,6 +147,7 @@ heat = Σ( 信源权重 × 时间衰减 × 时间可信度 )        # 同事件�
 |---|---|
 | 信源权重 | T1=2.0 / T1.5=1.5 / T2=1.0 |
 | 时间衰减 | ≤24h=1.0，24–48h=0.5，>48h=0.3，时间未知=0.4 |
+| 低频源保底 | 窗口外补入的最新条目按 24–48h 档（×0.5），且**发布时间超过 10 天不予补入**，避免法规全文、多年期规划这类常驻文献冒充今日新闻 |
 | 时间可信度 | 时间由列表页顺序推断 ×0.9 |
 | 导购降权 | 促销/折扣类内容 ×0.4，且不参与事件合并 |
 
@@ -161,11 +158,22 @@ heat = Σ( 信源权重 × 时间衰减 × 时间可信度 )        # 同事件�
 
 ## 事件合并怎么做
 
-不使用大模型，靠三层信号（详见 `docs/ARCHITECTURE.md`）：
+不使用大模型，靠四层信号（详见 `docs/ARCHITECTURE.md`）：
 
-1. **标题向量**：中文按 2-gram、英文按词切分，去掉停用词后算 Jaccard 相似度，≥0.34 判为同一事件；
-2. **专名实体**：提取公司/机构/车型/型号专名，共享 ≥2 个且相似度 ≥0.18 时合并（数字+单位如 30GW 不参与，太容易撞）；
-3. **逐条比对**：新条目只与簇内每条已有报道比对，不与并集比对，避免 A≈B、B≈C 导致 A 与 C 被链式误合。
+1. **标题向量**：中文按 2-gram、英文按词切分，去掉停用词后算 Jaccard 相似度；跨源比对 ≥0.24 进入候选；
+2. **专名实体**：提取公司/机构/车型/型号专名，共享 ≥2 个专名时放松相似度门槛到 0.18（数字+单位如 30GW 不参与，太容易撞）；
+3. **规模数字 + 主体专名双锚**：同一项目的数字（容量/金额/编号）与主体专名同时命中即强制合并，解决"200MW/400MWh 公示"与"200MW/400MWh 中标"两阶段报道标题词面差异大的问题；
+4. **同源近重复**：同一家媒体重复发布（转载/重发）在相似度 ≥0.72 时才并条，避免同一事件在同一家占两行。
+
+簇内逐条比对，不与并集比对，避免 A≈B、B≈C 导致 A 与 C 被链式误合。
+
+阈值现在由**金标评测**校准（`python tools/eval_cluster.py`，19 组中英混排标注对）：
+
+| 指标 | 当前值 | 门槛 |
+|---|---|---|
+| 配对判定 precision | 100.00% | ≥95% |
+| 配对判定 recall | 100.00% | ≥80% |
+| 端到端入簇率 | 100.00% | ≥80% |
 
 准确率优先于召回率：宁可让同一事件的两次报道各占一条，也不把两件不同的事并成一条。
 
@@ -198,17 +206,33 @@ heat = Σ( 信源权重 × 时间衰减 × 时间可信度 )        # 同事件�
 
 ## 自动部署
 
-`.github/workflows/daily.yml` 已配好：每天 UTC 00:00（北京时间 08:00）自动抓取、生成、提交。整条链路只靠 `git push`，不需要任何密钥。
+`.github/workflows/daily.yml` 已配好两条流水线：
 
-想发到自己的站点，打开仓库 Settings → Pages，Source 选 `main` 分支 `/site` 目录即可。
+| Job | 触发 | 动作 |
+|---|---|---|
+| `digest` | 每天 UTC 00:10（北京时间 08:10）+ 手动 | 抓取 → 聚簇 → 出日报 → 提交 `reports/ site/ data/` → 上传 artifact |
+| `deploy` | 依赖 `digest` 完成 | 把 `site/` 发布到 GitHub Pages |
+
+首次使用只需三步：
+
+1. 新建仓库并推送本目录（`git remote add origin … && git push -u origin main`）；
+2. Settings → Pages → **Source 选 "GitHub Actions"**（工作流用的是 `actions/deploy-pages`，不是"分支 /site"模式）；
+3. （可选，开启 LLM 精排）Settings → Secrets and variables → Actions：
+   - Secret `NEHOT_LLM_KEY`：任意 OpenAI 兼容服务的 Key（DeepSeek、通义、Kimi 均可）
+   - Variable `NEHOT_LLM_BASE`：如 `https://api.deepseek.com/v1`（不填默认 DeepSeek）
+   - Variable `NEHOT_LLM_MODEL`：如 `deepseek-chat`
+
+> 没配 Key 也能跑，精排自动跳过；配了 Key 后定时任务默认开启精排，手动触发可勾选是否开启。
 
 ## Roadmap
 
 - [ ] 公众号 RSS 桥接（wechat2rss / RSSHub）内置适配
-- [ ] 官方一手源：国家能源局、能源局各省监管办、中关村储能产业技术联盟（CNESA）、BNEF 摘要
+- [x] 官方一手源：国家能源局（要闻 + 法规）、国家发改委（政策 + 规划）、中关村储能产业技术联盟（CNESA）
+- [ ] 官方一手源扩展：能源局各省监管办、BNEF 摘要
 - [ ] 招中标数据表抽取（价格、容量、业主），做「储能 EPC 单价走势」小图表
 - [ ] 事件维度的跨日追踪（同一事件的后续进展自动挂在事件时间线上）
-- [ ] 可选 LLM 摘要：`llm_polish()` 已留接口，未配置 API 时自动跳过
+- [x] 可选 LLM 精排：`--llm-rank` 对前 N 条候选做双次独立打分，融合进排序（未配置 API 时自动跳过）
+- [x] GitHub Actions 每日跑 + Pages 出站
 - [ ] Telegram / 飞书 / 企业微信机器人推送
 
 ## 免责声明

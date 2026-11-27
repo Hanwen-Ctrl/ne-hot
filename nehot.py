@@ -83,6 +83,10 @@ CATEGORIES = [
 ]
 
 SOURCE_WEIGHT = {"T1": 2.0, "T1.5": 1.5, "T2": 1.0}
+
+# 低频源保底补入的时效上限（天）：法规全文、多年期规划这类常驻文献
+# 一旦进入列表页就会被当成"最新"，必须挡在要闻之外。
+FLOOR_MAX_AGE_DAYS = 10
 STOP_WORDS = set("the a an of to in for and on with by at from is are was were will be "
                  "new news says said report reports update".split())
 
@@ -455,7 +459,8 @@ def entities(text):
 SOFT_WORDS = ("how to", "tips", "guide", "guides", "here's how", "review", "reviewed",
               "hands-on", "hand-on", "first drive", "we drove", "road trip", "podcast",
               "webinar", "opinion", "explainer", "winners and losers", "ranked", "best ",
-              "试驾", "评测", "推荐", "榜单", "怎么选", "如何选", "用车", "攻略")
+              "试驾", "评测", "推荐", "榜单", "怎么选", "如何选", "用车", "攻略",
+              "算账", "划算吗", "怎么算")
 
 
 def is_soft(title):
@@ -672,12 +677,17 @@ def cluster_items(items):
     for it in sorted(items, key=lambda x: x.get("published") or now_utc(), reverse=True):
         best, why = None, None
         for c in clusters:
-            if it["source_id"] in c["source_ids"]:
-                continue
+            same_src = it["source_id"] in c["source_ids"]
             if it["promo"] or c["promo"]:
                 continue  # 促销/导购不参与事件合并
             strict = len(c["items"]) >= 2
             for m in c["items"]:
+                if same_src:
+                    # 同一信源内的重发/转载：只按极高相似度并条，避免同一事件在同一家占两行
+                    if similarity(it["tokens"], m["tokens"]) >= 0.72:
+                        best, why = c, "同源重发"
+                        break
+                    continue
                 hit = match_reason(it, m, idf, strict=strict)
                 if hit:
                     best, why = c, hit
@@ -706,7 +716,11 @@ def score_cluster(cluster, ref_time):
             w *= 0.4
         else:
             age = (ref_time - pub).total_seconds() / 3600
-            if age > 48:
+            if it.get("floor_filled"):
+                # 低频源保底条目（政策原文、半月更机构）发布时点本就落在窗口外，
+                # 按 24-48 小时同一档处理，否则一手政策永远进不了要闻。
+                w *= 0.5
+            elif age > 48:
                 w *= 0.3
             elif age > 24:
                 w *= 0.5
@@ -766,6 +780,9 @@ def build_events(raw_items, ref_time, hours, seen=None, floor=2):
             sid = it["source_id"]
             if have.get(sid, 0) >= floor:
                 continue
+            limit_days = it.get("floor_max_age", FLOOR_MAX_AGE_DAYS)
+            if it.get("published") and (ref_time - it["published"]).days > limit_days:
+                continue  # 超出时效上限的常驻文献（法规全文/旧规划）不保底
             cp = dict(it)
             cp["floor_filled"] = True
             fresh.append(cp)
