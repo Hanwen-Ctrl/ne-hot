@@ -1,5 +1,5 @@
 {
- "items": 1207,
+ "items": 1208,
  "sources_ok": 16,
  "source_rows": [
   {
@@ -77,7 +77,7 @@
   {
    "name": "国家能源局·要闻",
    "tier": "T1",
-   "count": 25,
+   "count": 26,
    "status": "正常"
   },
   {
@@ -111,13 +111,13 @@
    "抓取失败：HTTP Error 429: Too Many Requests"
   ]
  ],
- "window_items": 108,
+ "window_items": 82,
  "llm_rank": {
   "enabled": false,
   "reason": "未开启（--llm-rank）"
  },
- "events": 104,
- "multi_source_events": 2,
+ "events": 79,
+ "multi_source_events": 3,
  "merge_rate": 3.7,
- "floor_filled": 3
+ "floor_filled": 7
 }
