@@ -1,36 +1,165 @@
 [
  {
-  "heat": 2.0,
-  "rank_score": 2.0,
+  "heat": 1.0,
+  "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Congress passes energy permitting reform and it’s (probably?) a good thing",
-  "summary": "Congress has passed a massive energy permitting reform package, in a rare example of bipartisanship. The bill will make it easier to build energy projects of…",
+  "title": "光伏银浆龙头获得港股上市备案！",
+  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
+  "category": "pv",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/04/50040661.html",
+  "items": [
+   {
+    "title": "光伏银浆龙头获得港股上市备案！",
+    "url": "https://news.solarbe.com/202612/04/50040661.html",
+    "published": "2026-12-04 04:00:00+00:00",
+    "summary": "",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 42
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
+  "summary": "A bipartisan bill will go to vote in the House next week, potentially banning Chinese cars until at least 2042.",
   "category": "ev",
   "sources": [
-   "Canary Media",
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/",
+  "items": [
+   {
+    "title": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
+    "url": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/",
+    "published": "2026-12-03 23:32:51+00:00",
+    "summary": "A bipartisan bill will go to vote in the House next week, potentially banning Chinese cars until at least 2042.",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
+  "summary": "Some Texas homeowners could get whole-home battery backup and earn $2,100 in electricity bill credits over five years under a new virtual power plant (VPP)…",
+  "category": "ev",
+  "sources": [
    "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/",
+  "lead_url": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
   "items": [
    {
-    "title": "Congress passes energy permitting reform and it’s (probably?) a good thing",
-    "url": "https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/",
-    "published": "2026-12-02 18:35:49+00:00",
-    "summary": "Congress has passed a massive energy permitting reform package, in a rare example of bipartisanship. The bill will make it easier to build energy projects of all sorts – both fossil fuel and renewable. Here’s why that’s probably a good thing. more…",
+    "title": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
+    "url": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
+    "published": "2026-12-03 23:29:10+00:00",
+    "summary": "Some Texas homeowners could get whole-home battery backup and earn $2,100 in electricity bill credits over five years under a new virtual power plant (VPP) pilot from Enphase Energy and Vistra. The program also gives homeowners who choose a prepaid lease an option to own the battery outright after five years. more…",
     "source_id": "electrek",
     "source": "Electrek",
     "tier": "T2",
     "category_hint": "ev",
     "region": "global",
     "lang": "en"
-   },
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+  "summary": "Musk said Tesla hasn't yet finished the software required for a personally owned Cybercab not to get stuck yet.",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
+  "items": [
    {
-    "title": "Major energy permitting reform bill clears Congress",
-    "url": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
-    "published": "2026-12-01 23:20:00+00:00",
-    "summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress. President Donald Trump has praised the controversial legislation and is expected to sign it into law, just weeks before Democrats take control of Congress following the historic midterm elections last month. …",
+    "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+    "url": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
+    "published": "2026-12-03 23:01:38+00:00",
+    "summary": "Musk said Tesla hasn't yet finished the software required for a personally owned Cybercab not to get stuck yet.",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Capital One is offering 25% back on an Electrify America charge",
+  "summary": "If you carry a Capital One credit card, your next Electrify America fast-charging stop could cost a little less. Eligible cardholders can get 25% back on one…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/",
+  "items": [
+   {
+    "title": "Capital One is offering 25% back on an Electrify America charge",
+    "url": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/",
+    "published": "2026-12-03 22:22:04+00:00",
+    "summary": "If you carry a Capital One credit card, your next Electrify America fast-charging stop could cost a little less. Eligible cardholders can get 25% back on one charging session through February 28, 2027. On a $30 charge, that’s $7.50 back as a statement credit. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "New permitting reform law could boost geothermal power plants",
+  "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country.…",
+  "category": "grid",
+  "sources": [
+   "Canary Media"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+  "items": [
+   {
+    "title": "New permitting reform law could boost geothermal power plants",
+    "url": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+    "published": "2026-12-03 22:00:00+00:00",
+    "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country. But developers still face major hurdles when it comes to building next-generation projects that supply carbon-free power around the clock. One of those…",
     "source_id": "canary-media",
     "source": "Canary Media",
     "tier": "T2",
@@ -41,90 +170,30 @@
   ]
  },
  {
-  "heat": 2.0,
-  "rank_score": 2.0,
+  "heat": 1.0,
+  "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "US House approves BAAJA permitting reform bill",
-  "summary": "The US House of Representatives has approved key infrastructure permitting legislation, which will now move to the desk of president Trump.",
+  "title": "How America’s solar industry is reacting as big new tariffs set in",
+  "summary": "Friday kicks off a new era for the U.S. solar market. Trade protections known as Section 232 tariffs are taking effect, enforcing price floors for imported…",
   "category": "pv",
   "sources": [
-   "Energy-Storage.News",
-   "PV Tech"
+   "Canary Media"
   ],
   "known_time": true,
-  "lead_url": "https://www.pv-tech.org/us-house-approves-baaja-permitting-reform-bill/",
+  "lead_url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
   "items": [
    {
-    "title": "US House approves BAAJA permitting reform bill",
-    "url": "https://www.pv-tech.org/us-house-approves-baaja-permitting-reform-bill/",
-    "published": "2026-12-02 14:18:31+00:00",
-    "summary": "The US House of Representatives has approved key infrastructure permitting legislation, which will now move to the desk of president Trump.",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
+    "title": "How America’s solar industry is reacting as big new tariffs set in",
+    "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+    "published": "2026-12-03 22:00:00+00:00",
+    "summary": "Friday kicks off a new era for the U.S. solar market. Trade protections known as Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials — plus an additional 15% tariff in most cases. The U.S. has raised the price of solar imports going back to the…",
+    "source_id": "canary-media",
+    "source": "Canary Media",
     "tier": "T2",
-    "category_hint": "pv",
+    "category_hint": "general",
     "region": "global",
     "lang": "en"
-   },
-   {
-    "title": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off",
-    "url": "https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off/",
-    "published": "2026-12-02 11:56:52+00:00",
-    "summary": "",
-    "source_id": "energy-storage-news",
-    "source": "Energy-Storage.News",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.9,
-  "rank_score": 1.9,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文，另有 1 个信源跟进。",
-  "category": "grid",
-  "sources": [
-   "中国储能网",
-   "国家发改委·政策发布"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
-  "items": [
-   {
-    "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
-    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
-    "published": "2026-12-01 04:00:00+00:00",
-    "summary": "",
-    "source_id": "ndrc-tz",
-    "source": "国家发改委·政策发布",
-    "tier": "T1",
-    "category_hint": "policy",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 0,
-    "floor_filled": true
-   },
-   {
-    "title": "虚拟电厂如何参与市场交易？指引来了",
-    "url": "http://www.escn.com.cn/news/show-2343167.html",
-    "published": "2026-12-02 18:15:08.748095+00:00",
-    "summary": "今日行业动态｜两部门印发虚拟电厂交易指引，赣锋锂电南昌15GWh储能PACK项目签约",
-    "source_id": "escn",
-    "source": "中国储能网",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 10,
-    "time_inferred": true
    }
   ]
  },
@@ -133,20 +202,20 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Another Volkswagen Group EV is on its way out in the US",
-  "summary": "原文未提供摘要，点击标题查看Electrek原文。",
+  "title": "Chevy’s newest EV is an entry-level electric hatch called Joy [Images]",
+  "summary": "Chevrolet unveiled the new Joy EV for the first time at an event in Brazil, reviving the popular nameplate as an entry-level electric hatch that will be built…",
   "category": "ev",
   "sources": [
    "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/",
+  "lead_url": "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/",
   "items": [
    {
-    "title": "Another Volkswagen Group EV is on its way out in the US",
-    "url": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/",
-    "published": "2026-12-02 20:51:07+00:00",
-    "summary": "",
+    "title": "Chevy’s newest EV is an entry-level electric hatch called Joy [Images]",
+    "url": "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/",
+    "published": "2026-12-03 21:46:28+00:00",
+    "summary": "Chevrolet unveiled the new Joy EV for the first time at an event in Brazil, reviving the popular nameplate as an entry-level electric hatch that will be built in South America. more…",
     "source_id": "electrek",
     "source": "Electrek",
     "tier": "T2",
@@ -161,20 +230,20 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
-  "summary": "Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back…",
+  "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
+  "summary": "Elon Musk addressed the Cybertruck’s end at Tesla’s annual shareholder meeting today, after shareholders in the room made it clear they weren’t happy about it.…",
   "category": "ev",
   "sources": [
    "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+  "lead_url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
   "items": [
    {
-    "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
-    "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
-    "published": "2026-12-02 20:11:09+00:00",
-    "summary": "Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn’t ready, according to a new report from The Information (paywalled). The same report describes roughly 300 SpaceX and Tesla employees working on Terafab as a single team in Austin, and the project is shaping up as Musk’s main argument for merging the two companies, with a proposal to shareholders expected by the end of the year. more…",
+    "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
+    "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
+    "published": "2026-12-03 21:34:23+00:00",
+    "summary": "Elon Musk addressed the Cybertruck’s end at Tesla’s annual shareholder meeting today, after shareholders in the room made it clear they weren’t happy about it. He defended the switch to the Cybercab, claiming it will make 10 times the profit of the Cybertruck. Then he softened it. Musk said the Cybertruck line won’t stop until next summer and that Tesla will see, which leaves the door open to keeping the truck in production. more…",
     "source_id": "electrek",
     "source": "Electrek",
     "tier": "T2",
@@ -189,19 +258,131 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Europe Just Reached An EV Milestone The U.S. Is Years Away From",
+  "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+  "summary": "A California judge has sided with the state in its race discrimination case against Tesla. In a tentative decision, Judge Peter Borkon found that…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+  "items": [
+   {
+    "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+    "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+    "published": "2026-12-03 20:38:53+00:00",
+    "summary": "A California judge has sided with the state in its race discrimination case against Tesla. In a tentative decision, Judge Peter Borkon found that discrimination against Black workers, including in pay and promotions, was “standard operating procedure” at the Fremont factory and across Tesla’s California operations. The New York Times broke the news yesterday, and Reuters followed today. If Borkon finalizes the decision, the case moves to a damages phase, and California law puts no cap on what Tesla could owe. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Volvo cuts its cheapest EX90 for 2027, pushing prices over $81,000",
+  "summary": "Volvo’s three-row electric SUV is getting more expensive. With the entry-level Single Motor Volvo EX90 out of the lineup for 2027, the most affordable trim…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/volvo-cuts-cheapest-ex90-for-2027-pushing-prices-over-81000/",
+  "items": [
+   {
+    "title": "Volvo cuts its cheapest EX90 for 2027, pushing prices over $81,000",
+    "url": "https://electrek.co/2026/12/03/volvo-cuts-cheapest-ex90-for-2027-pushing-prices-over-81000/",
+    "published": "2026-12-03 19:45:40+00:00",
+    "summary": "Volvo’s three-row electric SUV is getting more expensive. With the entry-level Single Motor Volvo EX90 out of the lineup for 2027, the most affordable trim starts at over $81,000. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+  "summary": "BYD founder and chairman Wang Chuanfu met Hungary’s new prime minister, Péter Magyar, in Budapest on Wednesday to reaffirm the company’s “solid commitment” to…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/",
+  "items": [
+   {
+    "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+    "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/",
+    "published": "2026-12-03 18:31:39+00:00",
+    "summary": "BYD founder and chairman Wang Chuanfu met Hungary’s new prime minister, Péter Magyar, in Budapest on Wednesday to reaffirm the company’s “solid commitment” to its Szeged car factory. The plant still has a planned capacity of 300,000 vehicles a year. What it doesn’t have yet is production. After the meeting, Magyar said BYD’s first European car factory will start operating in 2027. BYD originally targeted the end of 2025, and it was still promising the fourth quarter of 2026 as recently as October. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
+  "summary": "The chip was reportedly developed specifically for Toyota. But the automaker is still figuring out its self-driving roadmap.",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817702/toyota-ev-self-driving-chip/",
+  "items": [
+   {
+    "title": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
+    "url": "https://insideevs.com/news/817702/toyota-ev-self-driving-chip/",
+    "published": "2026-12-03 18:28:55+00:00",
+    "summary": "The chip was reportedly developed specifically for Toyota. But the automaker is still figuring out its self-driving roadmap.",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
   "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
   "category": "ev",
   "sources": [
    "InsideEVs"
   ],
   "known_time": true,
-  "lead_url": "https://insideevs.com/news/817558/evs-outsell-gas-cars-europe/",
+  "lead_url": "https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/",
   "items": [
    {
-    "title": "Europe Just Reached An EV Milestone The U.S. Is Years Away From",
-    "url": "https://insideevs.com/news/817558/evs-outsell-gas-cars-europe/",
-    "published": "2026-12-02 18:56:40+00:00",
+    "title": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
+    "url": "https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/",
+    "published": "2026-12-03 18:12:52+00:00",
     "summary": "",
     "source_id": "insideevs",
     "source": "InsideEVs",
@@ -217,356 +398,20 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say",
-  "summary": "General Motors will reportedly end production of its most affordable electric car, the Chevy Bolt EV , next month after a disappointing return. more…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/",
-  "items": [
-   {
-    "title": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say",
-    "url": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/",
-    "published": "2026-12-02 18:48:38+00:00",
-    "summary": "General Motors will reportedly end production of its most affordable electric car, the Chevy Bolt EV , next month after a disappointing return. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "DC council passes sweeping energy, utility reform legislation",
-  "summary": "原文未提供摘要，点击标题查看Utility Dive原文。",
+  "title": "Why are California regulators rubber-stamping utility rate hikes?",
+  "summary": "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic:…",
   "category": "grid",
-  "sources": [
-   "Utility Dive"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/",
-  "items": [
-   {
-    "title": "DC council passes sweeping energy, utility reform legislation",
-    "url": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/",
-    "published": "2026-12-02 17:17:32+00:00",
-    "summary": "",
-    "source_id": "utility-dive",
-    "source": "Utility Dive",
-    "tier": "T2",
-    "category_hint": "grid",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
-  "summary": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global markets, but not the US. more…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
-  "items": [
-   {
-    "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
-    "url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
-    "published": "2026-12-02 17:15:35+00:00",
-    "summary": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global markets, but not the US. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Baywa r.e to rebrand to neo r.e and split from current shareholders",
-  "summary": "German renewable energy developer BayWa r.e has rebranded and announced plans to separate from its current shareholders.",
-  "category": "pv",
-  "sources": [
-   "PV Tech"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.pv-tech.org/baywa-r-e-rebrand-to-neo-r-e-split-from-shareholders/",
-  "items": [
-   {
-    "title": "Baywa r.e to rebrand to neo r.e and split from current shareholders",
-    "url": "https://www.pv-tech.org/baywa-r-e-rebrand-to-neo-r-e-split-from-shareholders/",
-    "published": "2026-12-02 16:20:06+00:00",
-    "summary": "German renewable energy developer BayWa r.e has rebranded and announced plans to separate from its current shareholders.",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
-  "summary": "Toyota’s electric Highlander will be its first vehicle equipped with EV batteries produced in the US. The 2028 Toyota Highlander EV will go on sale next year…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
-  "items": [
-   {
-    "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
-    "url": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
-    "published": "2026-12-02 15:25:24+00:00",
-    "summary": "Toyota’s electric Highlander will be its first vehicle equipped with EV batteries produced in the US. The 2028 Toyota Highlander EV will go on sale next year with an estimated range of up to 315 miles. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
-  "summary": "原文未提供摘要，点击标题查看Utility Dive原文。",
-  "category": "grid",
-  "sources": [
-   "Utility Dive"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/",
-  "items": [
-   {
-    "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
-    "url": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/",
-    "published": "2026-12-02 15:05:31+00:00",
-    "summary": "",
-    "source_id": "utility-dive",
-    "source": "Utility Dive",
-    "tier": "T2",
-    "category_hint": "grid",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
-  "summary": "Tesla (TSLA) shareholders have until 11:59 pm ET tonight to cast their votes for tomorrow’s annual meeting at Giga Texas. Only one item on the ballot is…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
-  "items": [
-   {
-    "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
-    "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
-    "published": "2026-12-02 14:59:13+00:00",
-    "summary": "Tesla (TSLA) shareholders have until 11:59 pm ET tonight to cast their votes for tomorrow’s annual meeting at Giga Texas. Only one item on the ballot is contested: the re-election of board chair Robyn Denholm, which both ISS and Glass Lewis recommend voting against. Denholm is also one of the three directors negotiating Tesla’s merger with SpaceX. If she’s re-elected, she keeps her seat until 2029, and shareholders still won’t have seen a single deal term. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get",
-  "summary": "The i3 30L starts at $37,300 in China and claims 440 miles of range on the local test cycle from its 77-kWh LFP battery.",
-  "category": "battery",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/817531/bmw-i3l-base-lfp-china/",
-  "items": [
-   {
-    "title": "BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get",
-    "url": "https://insideevs.com/news/817531/bmw-i3l-base-lfp-china/",
-    "published": "2026-12-02 14:22:22+00:00",
-    "summary": "The i3 30L starts at $37,300 in China and claims 440 miles of range on the local test cycle from its 77-kWh LFP battery.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo",
-  "summary": "Motional has removed the safety driver from its Hyundai Ioniq 5 robotaxis on Uber in Las Vegas. Starting today, Uber riders in the city can be matched with a…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/",
-  "items": [
-   {
-    "title": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo",
-    "url": "https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/",
-    "published": "2026-12-02 14:17:49+00:00",
-    "summary": "Motional has removed the safety driver from its Hyundai Ioniq 5 robotaxis on Uber in Las Vegas. Starting today, Uber riders in the city can be matched with a Motional vehicle that has nobody behind the wheel. It’s a real comeback for a company that was on life support two years ago. And it lands just as Uber’s most important autonomy partner, Waymo, gets ready to sell rides in its Uber cities through its own app instead. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays",
-  "summary": "Regulatory uncertainty from federal measures is proving just as damaging to the US solar and storage sector as interconnection delays, according to Sabah…",
-  "category": "pv",
-  "sources": [
-   "Energy-Storage.News"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/",
-  "items": [
-   {
-    "title": "OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays",
-    "url": "https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/",
-    "published": "2026-12-02 13:53:37+00:00",
-    "summary": "Regulatory uncertainty from federal measures is proving just as damaging to the US solar and storage sector as interconnection delays, according to Sabah Bayatli, president of OCI Energy.",
-    "source_id": "energy-storage-news",
-    "source": "Energy-Storage.News",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "India’s MNRE revises approved list of solar cell manufacturers adding Gopin’s 2GW capacity",
-  "summary": "MNRE’s 15th ALMM revision adds 2,018 MW to Gopin Semicon’s capacity and updates specifications for four existing manufacturers.",
-  "category": "pv",
-  "sources": [
-   "PV Tech"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.pv-tech.org/mnres-almm-list-ii-revision-approved-solar-cell-capacity-past-15gw/",
-  "items": [
-   {
-    "title": "India’s MNRE revises approved list of solar cell manufacturers adding Gopin’s 2GW capacity",
-    "url": "https://www.pv-tech.org/mnres-almm-list-ii-revision-approved-solar-cell-capacity-past-15gw/",
-    "published": "2026-12-02 13:41:48+00:00",
-    "summary": "MNRE’s 15th ALMM revision adds 2,018 MW to Gopin Semicon’s capacity and updates specifications for four existing manufacturers.",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Used Gas Cars Have More Major Issues Than Used EVs: Study",
-  "summary": "According to a new study out of the UK, used EVs have more problems than used gas vehicles. But the gas cars see more severe issues.",
-  "category": "tech",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/817517/uk-survey-gas-vs-ev/",
-  "items": [
-   {
-    "title": "Used Gas Cars Have More Major Issues Than Used EVs: Study",
-    "url": "https://insideevs.com/news/817517/uk-survey-gas-vs-ev/",
-    "published": "2026-12-02 13:29:01+00:00",
-    "summary": "According to a new study out of the UK, used EVs have more problems than used gas vehicles. But the gas cars see more severe issues.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "This US startup is testing its novel carbon-capture system in Canada",
-  "summary": "原文未提供摘要，点击标题查看Canary Media原文。",
-  "category": "general",
   "sources": [
    "Canary Media"
   ],
   "known_time": true,
-  "lead_url": "https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada",
+  "lead_url": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
   "items": [
    {
-    "title": "This US startup is testing its novel carbon-capture system in Canada",
-    "url": "https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada",
-    "published": "2026-12-02 13:00:00+00:00",
-    "summary": "",
+    "title": "Why are California regulators rubber-stamping utility rate hikes?",
+    "url": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
+    "published": "2026-12-03 18:00:00+00:00",
+    "summary": "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic: California’s ongoing electricity crisis. Gov.-elect Xavier Becerra has pledged to freeze utility rates and aggressively polic e rising utility costs when he takes…",
     "source_id": "canary-media",
     "source": "Canary Media",
     "tier": "T2",
@@ -581,20 +426,76 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Hyundai's Robotaxi Service Is Now Fully Driverless",
-  "summary": "Motional, the automaker’s robotaxi startup, is offering autonomous rides in Hyundai Ioniq 5 EVs in Las Vegas.",
+  "title": "What the permitting reform bill could do for renewable energy",
+  "summary": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to…",
+  "category": "grid",
+  "sources": [
+   "Utility Dive"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
+  "items": [
+   {
+    "title": "What the permitting reform bill could do for renewable energy",
+    "url": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
+    "published": "2026-12-03 17:58:59+00:00",
+    "summary": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
+    "source_id": "utility-dive",
+    "source": "Utility Dive",
+    "tier": "T2",
+    "category_hint": "grid",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
+  "summary": "Ford wants to make hands-free driving something more drivers can actually afford, and it’s starting with its $30,000 electric pickup. The upcoming Fathom will…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
+  "items": [
+   {
+    "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
+    "url": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
+    "published": "2026-12-03 17:51:27+00:00",
+    "summary": "Ford wants to make hands-free driving something more drivers can actually afford, and it’s starting with its $30,000 electric pickup. The upcoming Fathom will offer its most advanced hands-free highway driving system yet, bringing its new tech to a more affordable price point. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say",
+  "summary": "Owners of older EVs say they still get close to the range they remember from new.",
   "category": "ev",
   "sources": [
    "InsideEVs"
   ],
   "known_time": true,
-  "lead_url": "https://insideevs.com/news/817492/hyundai-motional-driverless-taxi-las-vegas-rides/",
+  "lead_url": "https://insideevs.com/news/817700/used-ev-owners-range-loss/",
   "items": [
    {
-    "title": "Hyundai's Robotaxi Service Is Now Fully Driverless",
-    "url": "https://insideevs.com/news/817492/hyundai-motional-driverless-taxi-las-vegas-rides/",
-    "published": "2026-12-02 13:00:00+00:00",
-    "summary": "Motional, the automaker’s robotaxi startup, is offering autonomous rides in Hyundai Ioniq 5 EVs in Las Vegas.",
+    "title": "How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say",
+    "url": "https://insideevs.com/news/817700/used-ev-owners-range-loss/",
+    "published": "2026-12-03 17:50:17+00:00",
+    "summary": "Owners of older EVs say they still get close to the range they remember from new.",
     "source_id": "insideevs",
     "source": "InsideEVs",
     "tier": "T2",
@@ -609,24 +510,24 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "TotalEnergies buys insolvent renewables developer Enerparc’s assets",
-  "summary": "French oil major TotalEnergies has bought the assets of the recently bankrupted German renewable energy developer Enerparc.",
-  "category": "pv",
+  "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+  "summary": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar…",
+  "category": "ev",
   "sources": [
-   "PV Tech"
+   "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://www.pv-tech.org/totalenergies-buys-insolvent-renewables-developer-enerparcs-assets/",
+  "lead_url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
   "items": [
    {
-    "title": "TotalEnergies buys insolvent renewables developer Enerparc’s assets",
-    "url": "https://www.pv-tech.org/totalenergies-buys-insolvent-renewables-developer-enerparcs-assets/",
-    "published": "2026-12-02 12:00:34+00:00",
-    "summary": "French oil major TotalEnergies has bought the assets of the recently bankrupted German renewable energy developer Enerparc.",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
+    "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+    "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+    "published": "2026-12-03 16:10:26+00:00",
+    "summary": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar with the matter yesterday, the board hit memory bandwidth problems and Elon Musk decided to cancel it. The news lands 10 days after Musk cut AI4.5’s RAM from 32GB to 24GB and said Tesla’s next chip, AI5, is going to Optimus. Tesla’s cars are now left without a next-generation computer on the roadmap. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
     "tier": "T2",
-    "category_hint": "pv",
+    "category_hint": "ev",
     "region": "global",
     "lang": "en"
    }
@@ -637,20 +538,48 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Italy’s low BESS floor and toll levels mean merchant will be popular long-term play",
-  "summary": "The offtake structures for BESS in Italy offer some of the lowest prices in Europe, meaning most investors are likely to go for a more merchant strategy,…",
+  "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+  "summary": "Hyundai opened the doors to its new Ulsan EV plant on Thursday, its first plant in Korea in 30 years. The facility can produce up to 200,000 electric vehicles…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
+  "items": [
+   {
+    "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+    "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
+    "published": "2026-12-03 15:44:00+00:00",
+    "summary": "Hyundai opened the doors to its new Ulsan EV plant on Thursday, its first plant in Korea in 30 years. The facility can produce up to 200,000 electric vehicles a year, starting with the flagship Genesis GV90. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
+  "summary": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment…",
   "category": "storage",
   "sources": [
    "Energy-Storage.News"
   ],
   "known_time": true,
-  "lead_url": "https://www.energy-storage.news/italy-low-bess-floor-toll-levels-mean-merchant-popular-long-term-play/",
+  "lead_url": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
   "items": [
    {
-    "title": "Italy’s low BESS floor and toll levels mean merchant will be popular long-term play",
-    "url": "https://www.energy-storage.news/italy-low-bess-floor-toll-levels-mean-merchant-popular-long-term-play/",
-    "published": "2026-12-02 11:39:38+00:00",
-    "summary": "The offtake structures for BESS in Italy offer some of the lowest prices in Europe, meaning most investors are likely to go for a more merchant strategy, operators said.",
+    "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
+    "url": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
+    "published": "2026-12-03 15:35:06+00:00",
+    "summary": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
     "source_id": "energy-storage-news",
     "source": "Energy-Storage.News",
     "tier": "T2",
@@ -665,20 +594,132 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Delafield Energy raises US$50 million for 3GW solar-plus-storage pipeline",
-  "summary": "Delafield Energy has secured US$50 million to advance its 3GW solar and battery storage pipeline across PJM and Carolinas.",
+  "title": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
+  "summary": "CEO Scott Strazik said so far, only about 10% of the costs of the company’s 1.2-GW SMR project near Toronto, Canada, are from factory production. If…",
+  "category": "wind",
+  "sources": [
+   "Utility Dive"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
+  "items": [
+   {
+    "title": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
+    "url": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
+    "published": "2026-12-03 15:29:19+00:00",
+    "summary": "CEO Scott Strazik said so far, only about 10% of the costs of the company’s 1.2-GW SMR project near Toronto, Canada, are from factory production. If manufacturers can get that to 50%, “You're going to create an industry.”",
+    "source_id": "utility-dive",
+    "source": "Utility Dive",
+    "tier": "T2",
+    "category_hint": "grid",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "US startup Group14 positions silicon carbon composite anodes for AI data centre stationary BESS applications",
+  "summary": "Liam Critchley takes a deep dive into US-based startup Group 14's silicon anode technology, now being produced at commercial scale.",
+  "category": "storage",
+  "sources": [
+   "Energy-Storage.News"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/",
+  "items": [
+   {
+    "title": "US startup Group14 positions silicon carbon composite anodes for AI data centre stationary BESS applications",
+    "url": "https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/",
+    "published": "2026-12-03 14:48:09+00:00",
+    "summary": "Liam Critchley takes a deep dive into US-based startup Group 14's silicon anode technology, now being produced at commercial scale.",
+    "source_id": "energy-storage-news",
+    "source": "Energy-Storage.News",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+  "summary": "Hyundai released the first teaser image of the new Santa Fe. The updated SUV will launch next year and will include its first extended-range electric vehicle…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+  "items": [
+   {
+    "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+    "url": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+    "published": "2026-12-03 14:35:49+00:00",
+    "summary": "Hyundai released the first teaser image of the new Santa Fe. The updated SUV will launch next year and will include its first extended-range electric vehicle (EREV) option, promising a combined range of over 600 miles. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+  "summary": "Bitcoin crashed to about $51,000 on Thursday, and the two Elon Musk companies that still keep it on their balance sheets are taking a big hit. At that price,…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+  "items": [
+   {
+    "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+    "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+    "published": "2026-12-03 14:25:45+00:00",
+    "summary": "Bitcoin crashed to about $51,000 on Thursday, and the two Elon Musk companies that still keep it on their balance sheets are taking a big hit. At that price, Tesla and SpaceX’s combined 30,221 BTC are worth about $1.55 billion, down from $2.54 billion at the end of September. That’s nearly $1 billion gone in nine weeks. And Tesla is now on track for a Q4 bitcoin loss worth more than half of its last quarter’s operating income. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Golden Solar’s AI computing pivot continues as PV business losses mount",
+  "summary": "Golden Solar, an early HJT pioneer, has signed a RMB248 million computing contract in its latest move to remake itself as an AI infrastructure player.",
   "category": "pv",
   "sources": [
    "PV Tech"
   ],
   "known_time": true,
-  "lead_url": "https://www.pv-tech.org/delafield-energy-raises-us50-million-for-3gw-solar-plus-storage-pipeline/",
+  "lead_url": "https://www.pv-tech.org/golden-solar-hjt-ai-computing-pivot/",
   "items": [
    {
-    "title": "Delafield Energy raises US$50 million for 3GW solar-plus-storage pipeline",
-    "url": "https://www.pv-tech.org/delafield-energy-raises-us50-million-for-3gw-solar-plus-storage-pipeline/",
-    "published": "2026-12-02 11:33:49+00:00",
-    "summary": "Delafield Energy has secured US$50 million to advance its 3GW solar and battery storage pipeline across PJM and Carolinas.",
+    "title": "Golden Solar’s AI computing pivot continues as PV business losses mount",
+    "url": "https://www.pv-tech.org/golden-solar-hjt-ai-computing-pivot/",
+    "published": "2026-12-03 14:19:33+00:00",
+    "summary": "Golden Solar, an early HJT pioneer, has signed a RMB248 million computing contract in its latest move to remake itself as an AI infrastructure player.",
     "source_id": "pv-tech",
     "source": "PV Tech",
     "tier": "T2",
@@ -693,20 +734,328 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "MN8 expands US renewable and storage portfolio to 6.2GW with Greenbacker acquisition",
-  "summary": "MN8 Energy has completed its acquisition of independent power producer Greenbacker in a cash-and-equity deal worth up to US$375 million.",
+  "title": "ISO-NE aims at market reforms that enable power plant investment",
+  "summary": "原文未提供摘要，点击标题查看Utility Dive原文。",
+  "category": "finance",
+  "sources": [
+   "Utility Dive"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
+  "items": [
+   {
+    "title": "ISO-NE aims at market reforms that enable power plant investment",
+    "url": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
+    "published": "2026-12-03 14:16:51+00:00",
+    "summary": "",
+    "source_id": "utility-dive",
+    "source": "Utility Dive",
+    "tier": "T2",
+    "category_hint": "grid",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
+  "summary": "Ford's $28,350 EV pickup will offer hands-free driving from highway on-ramp to off-ramp at launch, the company announced on Thursday.",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
+  "items": [
+   {
+    "title": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
+    "url": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
+    "published": "2026-12-03 14:00:00+00:00",
+    "summary": "Ford's $28,350 EV pickup will offer hands-free driving from highway on-ramp to off-ramp at launch, the company announced on Thursday.",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+  "summary": "原文未提供摘要，点击标题查看Utility Dive原文。",
+  "category": "finance",
+  "sources": [
+   "Utility Dive"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+  "items": [
+   {
+    "title": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+    "url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+    "published": "2026-12-03 13:50:29+00:00",
+    "summary": "",
+    "source_id": "utility-dive",
+    "source": "Utility Dive",
+    "tier": "T2",
+    "category_hint": "grid",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’",
+  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817667/eu-made-evs-new-rules/",
+  "items": [
+   {
+    "title": "The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’",
+    "url": "https://insideevs.com/news/817667/eu-made-evs-new-rules/",
+    "published": "2026-12-03 13:37:24+00:00",
+    "summary": "",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Cypress Creek reaches commercial operation on 98MW Colorado solar-plus-storage project",
+  "summary": "Cypress Creek Energy's Sundance project in Colorado has reached commercial operation, pairing 75MWac of PV with 50MW/200MWh of battery storage.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/cypress-creek-cod-98mw-colorado-solar-plus-storage-project/",
+  "items": [
+   {
+    "title": "Cypress Creek reaches commercial operation on 98MW Colorado solar-plus-storage project",
+    "url": "https://www.pv-tech.org/cypress-creek-cod-98mw-colorado-solar-plus-storage-project/",
+    "published": "2026-12-03 12:32:50+00:00",
+    "summary": "Cypress Creek Energy's Sundance project in Colorado has reached commercial operation, pairing 75MWac of PV with 50MW/200MWh of battery storage.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "EU agriPV potential could reach 9.1TWdc, far exceeding 2030 target, JRC study finds",
+  "summary": "Europe's Joint Research Centre estimates EU farmland could support 1.8-9.1TWdc of agrivoltaic capacity, depending on environmental suitability criteria.",
+  "category": "tech",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/eu-agripv-potential-9-twdc-exceeding-2030-solar-target-jrc/",
+  "items": [
+   {
+    "title": "EU agriPV potential could reach 9.1TWdc, far exceeding 2030 target, JRC study finds",
+    "url": "https://www.pv-tech.org/eu-agripv-potential-9-twdc-exceeding-2030-solar-target-jrc/",
+    "published": "2026-12-03 12:02:17+00:00",
+    "summary": "Europe's Joint Research Centre estimates EU farmland could support 1.8-9.1TWdc of agrivoltaic capacity, depending on environmental suitability criteria.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "The Slate Truck Is Getting An Optional Solar Tonneau Cover",
+  "summary": "Worksport’s purpose-built solid tonneau cover is compatible with all portable power stations and bolts onto the truck’s bed rails.",
+  "category": "pv",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817376/slate-truck-solar-tonneau-cover/",
+  "items": [
+   {
+    "title": "The Slate Truck Is Getting An Optional Solar Tonneau Cover",
+    "url": "https://insideevs.com/news/817376/slate-truck-solar-tonneau-cover/",
+    "published": "2026-12-03 12:01:00+00:00",
+    "summary": "Worksport’s purpose-built solid tonneau cover is compatible with all portable power stations and bolts onto the truck’s bed rails.",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "This utility will pay GM EV drivers to let it schedule their charging",
+  "summary": "If you drive a GM EV and get your electricity from Baltimore Gas and Electric (BGE), you could earn up to $120 a year in bill credits by letting the utility…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
+  "items": [
+   {
+    "title": "This utility will pay GM EV drivers to let it schedule their charging",
+    "url": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
+    "published": "2026-12-03 12:00:00+00:00",
+    "summary": "If you drive a GM EV and get your electricity from Baltimore Gas and Electric (BGE), you could earn up to $120 a year in bill credits by letting the utility schedule when your EV charges at home. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9",
+  "summary": "The results of Tender 9 of the Australian CIS include 2.66GW of solar PV capacity and 6.5GWh of battery energy storage systems (BESS).",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/",
+  "items": [
+   {
+    "title": "Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9",
+    "url": "https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/",
+    "published": "2026-12-03 11:55:19+00:00",
+    "summary": "The results of Tender 9 of the Australian CIS include 2.66GW of solar PV capacity and 6.5GWh of battery energy storage systems (BESS).",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "BMW And Mini Bring Native Apple Music Integration To 2 Million Vehicles",
+  "summary": "Owners of vehicles running the latest versions of the BMW and Mini operating systems can download the native app from the store.",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
+  "items": [
+   {
+    "title": "BMW And Mini Bring Native Apple Music Integration To 2 Million Vehicles",
+    "url": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
+    "published": "2026-12-03 11:54:16+00:00",
+    "summary": "Owners of vehicles running the latest versions of the BMW and Mini operating systems can download the native app from the store.",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
+  "summary": "Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in…",
+  "category": "storage",
+  "sources": [
+   "Energy-Storage.News"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
+  "items": [
+   {
+    "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
+    "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
+    "published": "2026-12-03 11:45:32+00:00",
+    "summary": "Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in response to a grid signal sent over NVIDIA DSX Exchange using the NVIDIA DSX Flex protocol.",
+    "source_id": "energy-storage-news",
+    "source": "Energy-Storage.News",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "BlackRock-led consortium completes US$10.7 billion AES acquisition",
+  "summary": "A consortium led by BlackRock’s GIP and EQT Infrastructure VI has completed a US$10.7 billion equity acquisition of AES.",
   "category": "finance",
   "sources": [
    "PV Tech"
   ],
   "known_time": true,
-  "lead_url": "https://www.pv-tech.org/mn8-expands-us-renewable-and-storage-portfolio-to-6-2gw-with-greenbacker-acquisition/",
+  "lead_url": "https://www.pv-tech.org/blackrock-led-consortium-completes-us10-7-billion-aes-acquisition/",
   "items": [
    {
-    "title": "MN8 expands US renewable and storage portfolio to 6.2GW with Greenbacker acquisition",
-    "url": "https://www.pv-tech.org/mn8-expands-us-renewable-and-storage-portfolio-to-6-2gw-with-greenbacker-acquisition/",
-    "published": "2026-12-02 11:17:31+00:00",
-    "summary": "MN8 Energy has completed its acquisition of independent power producer Greenbacker in a cash-and-equity deal worth up to US$375 million.",
+    "title": "BlackRock-led consortium completes US$10.7 billion AES acquisition",
+    "url": "https://www.pv-tech.org/blackrock-led-consortium-completes-us10-7-billion-aes-acquisition/",
+    "published": "2026-12-03 10:14:18+00:00",
+    "summary": "A consortium led by BlackRock’s GIP and EQT Infrastructure VI has completed a US$10.7 billion equity acquisition of AES.",
     "source_id": "pv-tech",
     "source": "PV Tech",
     "tier": "T2",
@@ -721,104 +1070,20 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "US solar sector braces for sweeping Section 232 tariffs",
-  "summary": "On Friday 4 December, the long-awaited Section 232 regime comes into force, placing the country's first-ever floor price on imports of polysilicon and its…",
-  "category": "pv",
-  "sources": [
-   "PV Tech"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.pv-tech.org/us-section-232-solar-explainer/",
-  "items": [
-   {
-    "title": "US solar sector braces for sweeping Section 232 tariffs",
-    "url": "https://www.pv-tech.org/us-section-232-solar-explainer/",
-    "published": "2026-12-02 11:00:43+00:00",
-    "summary": "On Friday 4 December, the long-awaited Section 232 regime comes into force, placing the country's first-ever floor price on imports of polysilicon and its derivatives.",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Section 232 explained: Is the US solar sector ready?",
-  "summary": "America’s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet. The first of a two-part PV Tech explainer…",
-  "category": "pv",
-  "sources": [
-   "PV Tech"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready/",
-  "items": [
-   {
-    "title": "Section 232 explained: Is the US solar sector ready?",
-    "url": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready/",
-    "published": "2026-12-02 10:37:54+00:00",
-    "summary": "America’s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet. The first of a two-part PV Tech explainer examines what the new rules mean and how the market has been gearing up.",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "The 2027 Volvo EX90 Ditches The Single-Motor Version",
-  "summary": "The rear-wheel-drive EX90 survived for just one model year.",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/817471/2027-volvo-ex90-ditches-single-motor/",
-  "items": [
-   {
-    "title": "The 2027 Volvo EX90 Ditches The Single-Motor Version",
-    "url": "https://insideevs.com/news/817471/2027-volvo-ex90-ditches-single-motor/",
-    "published": "2026-12-02 09:26:40+00:00",
-    "summary": "The rear-wheel-drive EX90 survived for just one model year.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "‘No compromise on safety’: Saft to supply 40MWh BESS for Europe’s Spaceport in French Guiana",
-  "summary": "TotalEnergies subsidiary Saft will supply an 18MW/40MWh battery energy storage system (BESS) for the Guiana Space Centre, Europe's Spaceport in Kourou, French…",
+  "title": "DNV: BESS industry evolution makes technical due diligence ‘more important than ever’",
+  "summary": "原文未提供摘要，点击标题查看Energy-Storage.News原文。",
   "category": "storage",
   "sources": [
    "Energy-Storage.News"
   ],
   "known_time": true,
-  "lead_url": "https://www.energy-storage.news/no-compromise-on-safety-saft-to-supply-40mwh-bess-for-europes-spaceport-in-french-guiana/",
+  "lead_url": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
   "items": [
    {
-    "title": "‘No compromise on safety’: Saft to supply 40MWh BESS for Europe’s Spaceport in French Guiana",
-    "url": "https://www.energy-storage.news/no-compromise-on-safety-saft-to-supply-40mwh-bess-for-europes-spaceport-in-french-guiana/",
-    "published": "2026-12-02 09:21:29+00:00",
-    "summary": "TotalEnergies subsidiary Saft will supply an 18MW/40MWh battery energy storage system (BESS) for the Guiana Space Centre, Europe's Spaceport in Kourou, French Guiana.",
+    "title": "DNV: BESS industry evolution makes technical due diligence ‘more important than ever’",
+    "url": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
+    "published": "2026-12-03 09:52:00+00:00",
+    "summary": "",
     "source_id": "energy-storage-news",
     "source": "Energy-Storage.News",
     "tier": "T2",
@@ -833,132 +1098,20 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026",
-  "summary": "BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices.",
-  "category": "battery",
-  "sources": [
-   "Energy-Storage.News"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/",
-  "items": [
-   {
-    "title": "Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026",
-    "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/",
-    "published": "2026-12-02 09:20:11+00:00",
-    "summary": "BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices.",
-    "source_id": "energy-storage-news",
-    "source": "Energy-Storage.News",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "These AI tools could help get clean power onto the grid faster",
-  "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace. In…",
-  "category": "grid",
-  "sources": [
-   "Canary Media"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
-  "items": [
-   {
-    "title": "These AI tools could help get clean power onto the grid faster",
-    "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
-    "published": "2026-12-02 08:30:00+00:00",
-    "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace. In the past few months, a major grid operator and a large utility have shared promising results from their experiments using AI to expedite key parts of the …",
-    "source_id": "canary-media",
-    "source": "Canary Media",
-    "tier": "T2",
-    "category_hint": "general",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Time is running out for Massachusetts’ big energy affordability bill",
-  "summary": "The clock is ticking for Massachusetts lawmakers to finalize a sprawling energy affordability package meant to help offset the state’s steep utility bills.…",
-  "category": "grid",
-  "sources": [
-   "Canary Media"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.canarymedia.com/articles/affordability/time-running-out-massachusetts-energy-affordability-bill",
-  "items": [
-   {
-    "title": "Time is running out for Massachusetts’ big energy affordability bill",
-    "url": "https://www.canarymedia.com/articles/affordability/time-running-out-massachusetts-energy-affordability-bill",
-    "published": "2026-12-02 08:30:00+00:00",
-    "summary": "The clock is ticking for Massachusetts lawmakers to finalize a sprawling energy affordability package meant to help offset the state’s steep utility bills. Both the House and the Senate passed separate versions of the bill earlier this year, but after months of negotiations, the two chambers have yet to find common…",
-    "source_id": "canary-media",
-    "source": "Canary Media",
-    "tier": "T2",
-    "category_hint": "general",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "The Lucid Gravity Just Went Over 600 Miles On One Charge. (By Driving Very Slowly)",
-  "summary": "The American electric SUV snatched the Guinness World Record from the Polestar 3, going over 600 miles on a single charge.",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/817456/lucid-gravity-range-record/",
-  "items": [
-   {
-    "title": "The Lucid Gravity Just Went Over 600 Miles On One Charge. (By Driving Very Slowly)",
-    "url": "https://insideevs.com/news/817456/lucid-gravity-range-record/",
-    "published": "2026-12-02 08:11:06+00:00",
-    "summary": "The American electric SUV snatched the Guinness World Record from the Polestar 3, going over 600 miles on a single charge.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-  "summary": "Battery electric cars have been outselling gas cars month after month in the European Union (EU). Now they’ve pulled ahead over a full 12 months for the first…",
+  "title": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+  "summary": "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that look backward instead of forward . That’s…",
   "category": "ev",
   "sources": [
    "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+  "lead_url": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
   "items": [
    {
-    "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-    "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-    "published": "2026-12-02 07:00:00+00:00",
-    "summary": "Battery electric cars have been outselling gas cars month after month in the European Union (EU). Now they’ve pulled ahead over a full 12 months for the first time. more…",
+    "title": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+    "url": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
+    "published": "2026-12-03 09:44:56+00:00",
+    "summary": "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that look backward instead of forward . That’s certainly the approach taken by Lyric Cycles, which has just unveiled its new Vinyl electric motorcycle , a retro-inspired café racer packing some surprisingly impressive performance into a lightweight package. more…",
     "source_id": "electrek",
     "source": "Electrek",
     "tier": "T2",
@@ -973,20 +1126,310 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "小身材、大本事｜永氢能源科技的特种兵：小型制充氢一体机ETZS-1/35",
-  "summary": "一提制氢和加氢，多数人想到的是高大的厂房、大型的罐区、成排的钢瓶，复杂的仪表，蛛网般的管道，似乎天生跟“小”沾不上边。然而，永氢能源科技的一款新产品颠覆了这一认知。",
-  "category": "hydrogen",
+  "title": "Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year",
+  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/",
+  "items": [
+   {
+    "title": "Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year",
+    "url": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/",
+    "published": "2026-12-03 09:40:28+00:00",
+    "summary": "",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Washington will push homeowners to install heat pumps when ACs break",
+  "summary": "Washington just became the first state to push homeowners toward uber-efficient heat pumps when their central air conditioners conk out. On Monday, the state…",
+  "category": "general",
+  "sources": [
+   "Canary Media"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
+  "items": [
+   {
+    "title": "Washington will push homeowners to install heat pumps when ACs break",
+    "url": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
+    "published": "2026-12-03 09:00:00+00:00",
+    "summary": "Washington just became the first state to push homeowners toward uber-efficient heat pumps when their central air conditioners conk out. On Monday, the state building council greenlit a landmark provision that will encourage homeowners to replace ACs with heat pumps under its latest building energy standards, which…",
+    "source_id": "canary-media",
+    "source": "Canary Media",
+    "tier": "T2",
+    "category_hint": "general",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Ford’s BlueCruise Driving Assist System Hits 1 Billion Hands-Free Miles",
+  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/817616/ford-bluecruise-1-billion-miles-hands-free/",
+  "items": [
+   {
+    "title": "Ford’s BlueCruise Driving Assist System Hits 1 Billion Hands-Free Miles",
+    "url": "https://insideevs.com/news/817616/ford-bluecruise-1-billion-miles-hands-free/",
+    "published": "2026-12-03 08:38:57+00:00",
+    "summary": "",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Section 232 explained: Will it boost US PV manufacturing?",
+  "summary": "Part 2 of our solar Section 232 explainer explores how the regime will affect project economics and achieve its key objective of boosting US PV manufacturing.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/section-232-boost-pv-manufacturing-usa/",
+  "items": [
+   {
+    "title": "Section 232 explained: Will it boost US PV manufacturing?",
+    "url": "https://www.pv-tech.org/section-232-boost-pv-manufacturing-usa/",
+    "published": "2026-12-03 08:09:17+00:00",
+    "summary": "Part 2 of our solar Section 232 explainer explores how the regime will affect project economics and achieve its key objective of boosting US PV manufacturing.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "VIDEO: Choosing and negotiating with your BESS optimiser",
+  "summary": "Energy-Storage.news proudly presents our sponsored webinar with Clean Horizon, 'Choosing and Negotiating with your BESS Optimiser'.",
+  "category": "storage",
+  "sources": [
+   "Energy-Storage.News"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
+  "items": [
+   {
+    "title": "VIDEO: Choosing and negotiating with your BESS optimiser",
+    "url": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
+    "published": "2026-12-03 07:48:51+00:00",
+    "summary": "Energy-Storage.news proudly presents our sponsored webinar with Clean Horizon, 'Choosing and Negotiating with your BESS Optimiser'.",
+    "source_id": "energy-storage-news",
+    "source": "Energy-Storage.News",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "全球十大逆变器品牌有哪些？主流梯队、技术路线与权威排名一览",
+  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
+  "category": "pv",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/03/50040645.html",
+  "items": [
+   {
+    "title": "全球十大逆变器品牌有哪些？主流梯队、技术路线与权威排名一览",
+    "url": "https://news.solarbe.com/202612/03/50040645.html",
+    "published": "2026-12-03 04:00:00+00:00",
+    "summary": "",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 32
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "556吉瓦：光伏十年增长叙事，今年第一次掉头",
+  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
+  "category": "pv",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/03/50040600.html",
+  "items": [
+   {
+    "title": "556吉瓦：光伏十年增长叙事，今年第一次掉头",
+    "url": "https://news.solarbe.com/202612/03/50040600.html",
+    "published": "2026-12-03 04:00:00+00:00",
+    "summary": "",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 33
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "国银金租：拟12亿元采购户用光伏电站及其配套设备",
+  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
+  "category": "pv",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/03/50040613.html",
+  "items": [
+   {
+    "title": "国银金租：拟12亿元采购户用光伏电站及其配套设备",
+    "url": "https://news.solarbe.com/202612/03/50040613.html",
+    "published": "2026-12-03 04:00:00+00:00",
+    "summary": "",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 43
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "这家异质结企业定增获批",
+  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
+  "category": "finance",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/03/50040612.html",
+  "items": [
+   {
+    "title": "这家异质结企业定增获批",
+    "url": "https://news.solarbe.com/202612/03/50040612.html",
+    "published": "2026-12-03 04:00:00+00:00",
+    "summary": "",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 44
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "福莱特：欧盟终止对华光伏玻璃的双反措施一定程度上对公司在欧洲的盈利起到积极作用",
+  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
+  "category": "pv",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/03/50040598.html",
+  "items": [
+   {
+    "title": "福莱特：欧盟终止对华光伏玻璃的双反措施一定程度上对公司在欧洲的盈利起到积极作用",
+    "url": "https://news.solarbe.com/202612/03/50040598.html",
+    "published": "2026-12-03 04:00:00+00:00",
+    "summary": "",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 45
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "投资21.9亿，建设20万吨绿色甲醇项目",
+  "summary": "近日，中化学（内蒙古）新材料有限责任公司风电耦合制20万吨/年绿色甲醇项目通过备案。",
+  "category": "wind",
   "sources": [
    "索比氢能网"
   ],
   "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20261202/50040563.html",
+  "lead_url": "https://h2.solarbe.com/news/20261203/50040586.html",
   "items": [
    {
-    "title": "小身材、大本事｜永氢能源科技的特种兵：小型制充氢一体机ETZS-1/35",
-    "url": "https://h2.solarbe.com/news/20261202/50040563.html",
-    "published": "2026-12-02 06:34:00+00:00",
-    "summary": "一提制氢和加氢，多数人想到的是高大的厂房、大型的罐区、成排的钢瓶，复杂的仪表，蛛网般的管道，似乎天生跟“小”沾不上边。然而，永氢能源科技的一款新产品颠覆了这一认知。",
+    "title": "投资21.9亿，建设20万吨绿色甲醇项目",
+    "url": "https://h2.solarbe.com/news/20261203/50040586.html",
+    "published": "2026-12-03 01:01:00+00:00",
+    "summary": "近日，中化学（内蒙古）新材料有限责任公司风电耦合制20万吨/年绿色甲醇项目通过备案。",
     "source_id": "solarbe-h2",
     "source": "索比氢能网",
     "tier": "T2",
@@ -995,264 +1438,6 @@
     "lang": "zh",
     "infer_order": false,
     "list_index": 7
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids",
-  "summary": "Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity have been successful in Tender 9 of Australia's Capacity Investment Scheme (CIS).",
-  "category": "pv",
-  "sources": [
-   "Energy-Storage.News"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids/",
-  "items": [
-   {
-    "title": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids",
-    "url": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids/",
-    "published": "2026-12-02 04:14:38+00:00",
-    "summary": "Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity have been successful in Tender 9 of Australia's Capacity Investment Scheme (CIS).",
-    "source_id": "energy-storage-news",
-    "source": "Energy-Storage.News",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",
-  "summary": "According to information from the Chinese Ministry of Industry and Information Technology (MIIT), iconic German car brand Mercedes-Benz is slashing the size of…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery/",
-  "items": [
-   {
-    "title": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",
-    "url": "https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery/",
-    "published": "2026-12-02 01:54:06+00:00",
-    "summary": "According to information from the Chinese Ministry of Industry and Information Technology (MIIT), iconic German car brand Mercedes-Benz is slashing the size of its new C-Class battery in a bid to reduce prices and be more competitive with its Chinese rivals. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "央企持续复购，这个企业包揽中天合创风光制氢项目电解槽",
-  "summary": "11月30日消息，中石化再度向青骐骥追加16台1000Nm³/h碱性电解槽订单。至此，青骐骥包揽中天合创风光制氢一体化项目全部48台碱性电解槽订单。截至目前，青骐骥2026年电解槽累计中标规模已达320MW。",
-  "category": "hydrogen",
-  "sources": [
-   "索比氢能网"
-  ],
-  "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20261202/50040545.html",
-  "items": [
-   {
-    "title": "央企持续复购，这个企业包揽中天合创风光制氢项目电解槽",
-    "url": "https://h2.solarbe.com/news/20261202/50040545.html",
-    "published": "2026-12-02 01:39:00+00:00",
-    "summary": "11月30日消息，中石化再度向青骐骥追加16台1000Nm³/h碱性电解槽订单。至此，青骐骥包揽中天合创风光制氢一体化项目全部48台碱性电解槽订单。截至目前，青骐骥2026年电解槽累计中标规模已达320MW。",
-    "source_id": "solarbe-h2",
-    "source": "索比氢能网",
-    "tier": "T2",
-    "category_hint": "hydrogen",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 0
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "重磅｜辽源风光储氢氨醇一体化项目产出首批绿色电制甲醇",
-  "summary": "11月30日，辽源天楹风光储氢氨醇一体化项目绿色电制甲醇装置顺利开车成功，项目首批绿色电制甲醇产品正式下线。",
-  "category": "hydrogen",
-  "sources": [
-   "索比氢能网"
-  ],
-  "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20261202/50040543.html",
-  "items": [
-   {
-    "title": "重磅｜辽源风光储氢氨醇一体化项目产出首批绿色电制甲醇",
-    "url": "https://h2.solarbe.com/news/20261202/50040543.html",
-    "published": "2026-12-02 01:38:00+00:00",
-    "summary": "11月30日，辽源天楹风光储氢氨醇一体化项目绿色电制甲醇装置顺利开车成功，项目首批绿色电制甲醇产品正式下线。",
-    "source_id": "solarbe-h2",
-    "source": "索比氢能网",
-    "tier": "T2",
-    "category_hint": "hydrogen",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 8
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "中煤平朔绿电制氢一期项目水电解制氢装置主体封顶",
-  "summary": "近日，中煤平朔采煤沉陷区60万千瓦离网式可再生能源制氢一期项目，水电解制氢装置主体顺利封顶，这标志着中煤平朔“绿电——绿氢——绿色化工”降碳路径正式从方案设计转入落地实施阶段，为我市培育发展新质生产力、推动传统能源产业绿色低碳转型注入强劲动能。",
-  "category": "hydrogen",
-  "sources": [
-   "索比氢能网"
-  ],
-  "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20261202/50040541.html",
-  "items": [
-   {
-    "title": "中煤平朔绿电制氢一期项目水电解制氢装置主体封顶",
-    "url": "https://h2.solarbe.com/news/20261202/50040541.html",
-    "published": "2026-12-02 01:37:00+00:00",
-    "summary": "近日，中煤平朔采煤沉陷区60万千瓦离网式可再生能源制氢一期项目，水电解制氢装置主体顺利封顶，这标志着中煤平朔“绿电——绿氢——绿色化工”降碳路径正式从方案设计转入落地实施阶段，为我市培育发展新质生产力、推动传统能源产业绿色低碳转型注入强劲动能。",
-    "source_id": "solarbe-h2",
-    "source": "索比氢能网",
-    "tier": "T2",
-    "category_hint": "hydrogen",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 9
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Audi Has Scrapped Its Cheapest EV In The U.S.",
-  "summary": "The Q4 E-Tron and Q4 E-Tron Sportback won't be sold after the 2026 model year, Audi said.",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron/",
-  "items": [
-   {
-    "title": "Audi Has Scrapped Its Cheapest EV In The U.S.",
-    "url": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron/",
-    "published": "2026-12-02 00:35:17+00:00",
-    "summary": "The Q4 E-Tron and Q4 E-Tron Sportback won't be sold after the 2026 model year, Audi said.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Coming to America: Janus battery-swap electric semi gets to work in the US",
-  "summary": "Battery-powered semi truck startup Janus Electric has put its first-ever US diesel-to-electric truck conversion to work, bringing electric power and…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us/",
-  "items": [
-   {
-    "title": "Coming to America: Janus battery-swap electric semi gets to work in the US",
-    "url": "https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us/",
-    "published": "2026-12-02 00:30:19+00:00",
-    "summary": "Battery-powered semi truck startup Janus Electric has put its first-ever US diesel-to-electric truck conversion to work, bringing electric power and lighting-fast battery-swapping technology to the Port of Los Angeles. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "storage",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report/",
-  "items": [
-   {
-    "title": "EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News",
-    "url": "https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report/",
-    "published": "2026-12-01 23:02:18+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-  "summary": "The Lucid Gravity drove over 623 miles (1,002 km) without stopping to charge, setting a new Guinness World Record for “the longest journey by an electric SUV…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-  "items": [
-   {
-    "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-    "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-    "published": "2026-12-01 22:21:17+00:00",
-    "summary": "The Lucid Gravity drove over 623 miles (1,002 km) without stopping to charge, setting a new Guinness World Record for “the longest journey by an electric SUV on a single charge.” more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
    }
   ]
  },
@@ -1283,6 +1468,37 @@
     "lang": "zh",
     "infer_order": false,
     "list_index": 25,
+    "floor_filled": true
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
+  "summary": "原文未提供摘要，点击标题查看国家发改委·政策发布原文。",
+  "category": "grid",
+  "sources": [
+   "国家发改委·政策发布"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
+  "items": [
+   {
+    "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
+    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
+    "published": "2026-12-01 04:00:00+00:00",
+    "summary": "",
+    "source_id": "ndrc-tz",
+    "source": "国家发改委·政策发布",
+    "tier": "T1",
+    "category_hint": "policy",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 0,
     "floor_filled": true
    }
   ]
@@ -1323,19 +1539,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "11月储能政策：“十五五”新型储能实施方案落地 电力市场规则与地方规划密集发布",
+  "title": "乌兰察布的两座算力基地，给储能出了两道不同的题！",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "policy",
+  "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343018.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343205.html",
   "items": [
    {
-    "title": "11月储能政策：“十五五”新型储能实施方案落地 电力市场规则与地方规划密集发布",
-    "url": "http://www.escn.com.cn/news/show-2343018.html",
-    "published": "2026-12-02 21:35:08.748095+00:00",
+    "title": "乌兰察布的两座算力基地，给储能出了两道不同的题！",
+    "url": "http://www.escn.com.cn/news/show-2343205.html",
+    "published": "2026-12-04 00:58:57.908861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -1354,20 +1570,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "王兴兴称当前芯片产能远远不够 年内已注册芯片相关",
-  "summary": "王兴兴提到，当前芯片产能远远不够，并预测未来芯片产能需求将呈现数十倍至数百倍的增长，大规模提升芯片产能是产业发展的迫切需求。",
-  "category": "battery",
+  "title": "23.64亿美元项目黯然终止！国轩高科密歇根和解，赴美",
+  "summary": "根据协议，密歇根州将放弃追讨此前发放的约2400万美元补贴，作为对应安排，国轩高科将移交为建厂购置的约270英亩土地。",
+  "category": "policy",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12021595492026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/12031595E2026.html",
   "items": [
    {
-    "title": "王兴兴称当前芯片产能远远不够 年内已注册芯片相关",
-    "url": "https://www.itdcw.com/news/focus/12021595492026.html",
-    "published": "2026-12-02 21:35:08.748095+00:00",
-    "summary": "王兴兴提到，当前芯片产能远远不够，并预测未来芯片产能需求将呈现数十倍至数百倍的增长，大规模提升芯片产能是产业发展的迫切需求。",
+    "title": "23.64亿美元项目黯然终止！国轩高科密歇根和解，赴美",
+    "url": "https://www.itdcw.com/news/focus/12031595E2026.html",
+    "published": "2026-12-04 00:58:57.908861+00:00",
+    "summary": "根据协议，密歇根州将放弃追讨此前发放的约2400万美元补贴，作为对应安排，国轩高科将移交为建厂购置的约270英亩土地。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -1385,20 +1601,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "588Ah电池GWh级交付！楚能新能源携手特变电工全球供货",
-  "summary": "本次产品的交付规模达GWh级别，即将远赴墨西哥等全球市场，为海外大型储能项目注入强劲的“中国芯”动力。",
+  "title": "隐功科技完成近2亿元A轮融资 主投GWh级无负极钠电池",
+  "summary": "隐功科技本轮融资将主要用于GWh级无负极钠电池的产线建设，并加速无负极等核心技术路线的产品研发迭代。",
   "category": "storage",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/12021595502026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/12031595D2026.html",
   "items": [
    {
-    "title": "588Ah电池GWh级交付！楚能新能源携手特变电工全球供货",
-    "url": "https://www.itdcw.com/news/qiye/12021595502026.html",
-    "published": "2026-12-02 21:15:08.748095+00:00",
-    "summary": "本次产品的交付规模达GWh级别，即将远赴墨西哥等全球市场，为海外大型储能项目注入强劲的“中国芯”动力。",
+    "title": "隐功科技完成近2亿元A轮融资 主投GWh级无负极钠电池",
+    "url": "https://www.itdcw.com/news/focus/12031595D2026.html",
+    "published": "2026-12-04 00:38:57.908861+00:00",
+    "summary": "隐功科技本轮融资将主要用于GWh级无负极钠电池的产线建设，并加速无负极等核心技术路线的产品研发迭代。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -1416,20 +1632,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "总投资6.65亿元！朗泰通集团广东东莞全新产业园",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
+  "title": "逾15亿元！厦钨新能5万吨电池材料项目加快落地",
+  "summary": "沧海新能年产50,000吨高性能电池材料项目建设地址位于福建省厦门市海沧区，拟开工时间为2027年2月，拟投产时间为2030年12月。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12021595442026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/120315955R026.html",
   "items": [
    {
-    "title": "总投资6.65亿元！朗泰通集团广东东莞全新产业园",
-    "url": "https://www.itdcw.com/news/focus/12021595442026.html",
-    "published": "2026-12-02 20:35:08.748095+00:00",
-    "summary": "",
+    "title": "逾15亿元！厦钨新能5万吨电池材料项目加快落地",
+    "url": "https://www.itdcw.com/news/focus/120315955R026.html",
+    "published": "2026-12-03 23:58:57.908861+00:00",
+    "summary": "沧海新能年产50,000吨高性能电池材料项目建设地址位于福建省厦门市海沧区，拟开工时间为2027年2月，拟投产时间为2030年12月。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -1447,20 +1663,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "燃料电池周报】两大氢能领域项目落户重庆江",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "hydrogen",
+  "title": "推动新型电池技术研发 北京2030年绿色低碳产业总",
+  "summary": "《实施方案》提到，到2030年，新培育300家专精特新企业，做强智能电网、节能和综合能源服务2个千亿级产业集群,培育打造风光发电、新型储能2个千亿级产业集群,绿色低碳产业总规模达到万亿级。",
+  "category": "storage",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/dczk/12021595392026.html",
+  "lead_url": "https://www.itdcw.com/news/quanwei/12031595A2026.html",
   "items": [
    {
-    "title": "燃料电池周报】两大氢能领域项目落户重庆江",
-    "url": "https://www.itdcw.com/news/dczk/12021595392026.html",
-    "published": "2026-12-02 20:15:08.748095+00:00",
-    "summary": "",
+    "title": "推动新型电池技术研发 北京2030年绿色低碳产业总",
+    "url": "https://www.itdcw.com/news/quanwei/12031595A2026.html",
+    "published": "2026-12-03 23:38:57.908861+00:00",
+    "summary": "《实施方案》提到，到2030年，新培育300家专精特新企业，做强智能电网、节能和综合能源服务2个千亿级产业集群,培育打造风光发电、新型储能2个千亿级产业集群,绿色低碳产业总规模达到万亿级。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -1478,20 +1694,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "截至10月底河北省新型储能装机规模达到1347万千瓦",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "title": "今日行业动态｜北京提出到2030年培育千亿级新型储能产业集群，河南发布完善源网荷储一体化项目管理文件",
+  "summary": "今日行业动态｜北京提出到2030年培育千亿级新型储能产业集群，河南发布完善源网荷储一体化项目管理文件",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343110.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343225.html",
   "items": [
    {
-    "title": "截至10月底河北省新型储能装机规模达到1347万千瓦",
-    "url": "http://www.escn.com.cn/news/show-2343110.html",
-    "published": "2026-12-02 19:55:08.748095+00:00",
-    "summary": "",
+    "title": "今日行业动态｜北京提出到2030年培育千亿级新型储能产业集群，河南发布完善源网荷储一体化项目管理文件",
+    "url": "http://www.escn.com.cn/news/show-2343225.html",
+    "published": "2026-12-03 23:18:57.908861+00:00",
+    "summary": "今日行业动态｜北京提出到2030年培育千亿级新型储能产业集群，河南发布完善源网荷储一体化项目管理文件",
     "source_id": "escn",
     "source": "中国储能网",
     "tier": "T2",
@@ -1509,237 +1725,144 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "蔚来连续四个季度盈利 李斌：大圆柱电池明年四",
+  "title": "总投资1.5亿元！河北沧州新增4万吨电解液添加剂",
+  "summary": "氯代碳酸乙烯酯（简称CEC）是锂电池领域极具应用价值的有机化合物，一方面作为关键中间体用于合成多种新型电池材料，另一方面可直接作为电解液添加剂使用。",
+  "category": "battery",
+  "sources": [
+   "电池网"
+  ],
+  "known_time": false,
+  "lead_url": "https://www.itdcw.com/news/qiye/12031595612026.html",
+  "items": [
+   {
+    "title": "总投资1.5亿元！河北沧州新增4万吨电解液添加剂",
+    "url": "https://www.itdcw.com/news/qiye/12031595612026.html",
+    "published": "2026-12-03 23:18:57.908861+00:00",
+    "summary": "氯代碳酸乙烯酯（简称CEC）是锂电池领域极具应用价值的有机化合物，一方面作为关键中间体用于合成多种新型电池材料，另一方面可直接作为电解液添加剂使用。",
+    "source_id": "itdcw",
+    "source": "电池网",
+    "tier": "T2",
+    "category_hint": "battery",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 5,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "今日招中标动态｜广东中山200MW/400MWh电网侧储能EPC招标 限价约0.868元/Wh",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2343219.html",
+  "items": [
+   {
+    "title": "今日招中标动态｜广东中山200MW/400MWh电网侧储能EPC招标 限价约0.868元/Wh",
+    "url": "http://www.escn.com.cn/news/show-2343219.html",
+    "published": "2026-12-03 22:58:57.908861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 6,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "投资5亿元！年产80万套新能源电机定子、转子项",
+  "summary": "该项目总投资5亿元，全面达产后，预计形成年产80万套新能源电机定子、转子生产规模。",
+  "category": "battery",
+  "sources": [
+   "电池网"
+  ],
+  "known_time": false,
+  "lead_url": "https://www.itdcw.com/news/qiye/12031595602026.html",
+  "items": [
+   {
+    "title": "投资5亿元！年产80万套新能源电机定子、转子项",
+    "url": "https://www.itdcw.com/news/qiye/12031595602026.html",
+    "published": "2026-12-03 22:58:57.908861+00:00",
+    "summary": "该项目总投资5亿元，全面达产后，预计形成年产80万套新能源电机定子、转子生产规模。",
+    "source_id": "itdcw",
+    "source": "电池网",
+    "tier": "T2",
+    "category_hint": "battery",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 6,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "总投资1.6亿！阳光新能源这一独立储能示范基地",
+  "summary": "该项目由阳光新能源开发股份有限公司投资建设，总投资1.6亿元，落户江西九江彭湖湾工业园区，主要建设200MW/400MWh电网侧独立储能电站及1座220kV升压站。",
+  "category": "storage",
+  "sources": [
+   "电池网"
+  ],
+  "known_time": false,
+  "lead_url": "https://www.itdcw.com/news/qiye/12031595562026.html",
+  "items": [
+   {
+    "title": "总投资1.6亿！阳光新能源这一独立储能示范基地",
+    "url": "https://www.itdcw.com/news/qiye/12031595562026.html",
+    "published": "2026-12-03 22:38:57.908861+00:00",
+    "summary": "该项目由阳光新能源开发股份有限公司投资建设，总投资1.6亿元，落户江西九江彭湖湾工业园区，主要建设200MW/400MWh电网侧独立储能电站及1座220kV升压站。",
+    "source_id": "itdcw",
+    "source": "电池网",
+    "tier": "T2",
+    "category_hint": "battery",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 7,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "铜箔周报】A股铜箔公司终止港股IPO！多个铜箔",
   "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "battery",
+  "category": "finance",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12021595412026.html",
+  "lead_url": "https://www.itdcw.com/news/dczk/12031595552026.html",
   "items": [
    {
-    "title": "蔚来连续四个季度盈利 李斌：大圆柱电池明年四",
-    "url": "https://www.itdcw.com/news/focus/12021595412026.html",
-    "published": "2026-12-02 19:55:08.748095+00:00",
+    "title": "铜箔周报】A股铜箔公司终止港股IPO！多个铜箔",
+    "url": "https://www.itdcw.com/news/dczk/12031595552026.html",
+    "published": "2026-12-03 21:58:57.908861+00:00",
     "summary": "",
-    "source_id": "itdcw",
-    "source": "电池网",
-    "tier": "T2",
-    "category_hint": "battery",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 5,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "720MW/1440MWh！宁夏中卫沙坡头共享电池储能项目330kV输变电工程成功并网送电",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
-  "sources": [
-   "中国储能网"
-  ],
-  "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343103.html",
-  "items": [
-   {
-    "title": "720MW/1440MWh！宁夏中卫沙坡头共享电池储能项目330kV输变电工程成功并网送电",
-    "url": "http://www.escn.com.cn/news/show-2343103.html",
-    "published": "2026-12-02 19:35:08.748095+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 6,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "百万辆级换电生态！上汽通用五菱与宁德时代巧",
-  "summary": "上汽通用五菱与宁德时代、时代电服将围绕换电车型开发、换电网络建设、用户服务保障开展合作，共建百万辆级全民换电生态，为民生出行提供可复制的补能方案。",
-  "category": "ev",
-  "sources": [
-   "电池网"
-  ],
-  "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/120215953H026.html",
-  "items": [
-   {
-    "title": "百万辆级换电生态！上汽通用五菱与宁德时代巧",
-    "url": "https://www.itdcw.com/news/qiye/120215953H026.html",
-    "published": "2026-12-02 19:35:08.748095+00:00",
-    "summary": "上汽通用五菱与宁德时代、时代电服将围绕换电车型开发、换电网络建设、用户服务保障开展合作，共建百万辆级全民换电生态，为民生出行提供可复制的补能方案。",
-    "source_id": "itdcw",
-    "source": "电池网",
-    "tier": "T2",
-    "category_hint": "battery",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 6,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "总装机容量29.8万千瓦！湖北团风魏家冲抽水蓄能电站全容量投产",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
-  "sources": [
-   "中国储能网"
-  ],
-  "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343054.html",
-  "items": [
-   {
-    "title": "总装机容量29.8万千瓦！湖北团风魏家冲抽水蓄能电站全容量投产",
-    "url": "http://www.escn.com.cn/news/show-2343054.html",
-    "published": "2026-12-02 19:15:08.748095+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 7,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "前10月全球动力电池装车量TOP10：一中企连续3月增",
-  "summary": "2026年1—10月全球动力电池装车总量达1142.4GWh，同比增长21.4%。其中，10月单月装车量为140.3GWh，同比增长28.1%。",
-  "category": "battery",
-  "sources": [
-   "电池网"
-  ],
-  "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/top/12021595422026.html",
-  "items": [
-   {
-    "title": "前10月全球动力电池装车量TOP10：一中企连续3月增",
-    "url": "https://www.itdcw.com/news/top/12021595422026.html",
-    "published": "2026-12-02 19:15:08.748095+00:00",
-    "summary": "2026年1—10月全球动力电池装车总量达1142.4GWh，同比增长21.4%。其中，10月单月装车量为140.3GWh，同比增长28.1%。",
-    "source_id": "itdcw",
-    "source": "电池网",
-    "tier": "T2",
-    "category_hint": "battery",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 7,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "今日行业动态｜两部门印发虚拟电厂交易指引，赣锋锂电南昌15GWh储能PACK项目签约",
-  "summary": "今日行业动态｜两部门印发虚拟电厂交易指引，赣锋锂电南昌15GWh储能PACK项目签约",
-  "category": "storage",
-  "sources": [
-   "中国储能网"
-  ],
-  "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343027.html",
-  "items": [
-   {
-    "title": "今日行业动态｜两部门印发虚拟电厂交易指引，赣锋锂电南昌15GWh储能PACK项目签约",
-    "url": "http://www.escn.com.cn/news/show-2343027.html",
-    "published": "2026-12-02 18:55:08.748095+00:00",
-    "summary": "今日行业动态｜两部门印发虚拟电厂交易指引，赣锋锂电南昌15GWh储能PACK项目签约",
-    "source_id": "escn",
-    "source": "中国储能网",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 8,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "海辰储能获CDP气候变化与水安全“双A”评级",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
-  "sources": [
-   "中国储能网"
-  ],
-  "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343173.html",
-  "items": [
-   {
-    "title": "海辰储能获CDP气候变化与水安全“双A”评级",
-    "url": "http://www.escn.com.cn/news/show-2343173.html",
-    "published": "2026-12-02 18:35:08.748095+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 9,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "总投资3.6亿元！江苏相城又一储能项目开工",
-  "summary": "据相城区融媒体中心消息，12月1日，苏州黑盾环境股份有限公司二期储能温控项目开工奠基仪式在江苏省苏州市相城区举行。",
-  "category": "storage",
-  "sources": [
-   "电池网"
-  ],
-  "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12021595362026.html",
-  "items": [
-   {
-    "title": "总投资3.6亿元！江苏相城又一储能项目开工",
-    "url": "https://www.itdcw.com/news/focus/12021595362026.html",
-    "published": "2026-12-02 18:35:08.748095+00:00",
-    "summary": "据相城区融媒体中心消息，12月1日，苏州黑盾环境股份有限公司二期储能温控项目开工奠基仪式在江苏省苏州市相城区举行。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -1757,20 +1880,51 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "国轩高科落子安徽六安 1亿成立电池公司",
-  "summary": "股权穿透显示，该公司由国轩高科（002074）旗下合肥国轩高科动力能源有限公司全资持股。",
+  "title": "200MW/400MWh！粤能定安独立储能电站项目启动",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2343411.html",
+  "items": [
+   {
+    "title": "200MW/400MWh！粤能定安独立储能电站项目启动",
+    "url": "http://www.escn.com.cn/news/show-2343411.html",
+    "published": "2026-12-03 21:38:57.908861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 10,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "60亿元！含高端铜箔！长春集团新项目落户江苏常",
+  "summary": "该项目将锚定高附加值电子新材料发展方向，形成高纯电子材料与高端铜箔协同配套的产业格局，推动长春常熟基地向综合性高端电子材料基地跃升。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12021595342026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/12031595542026.html",
   "items": [
    {
-    "title": "国轩高科落子安徽六安 1亿成立电池公司",
-    "url": "https://www.itdcw.com/news/focus/12021595342026.html",
-    "published": "2026-12-02 18:15:08.748095+00:00",
-    "summary": "股权穿透显示，该公司由国轩高科（002074）旗下合肥国轩高科动力能源有限公司全资持股。",
+    "title": "60亿元！含高端铜箔！长春集团新项目落户江苏常",
+    "url": "https://www.itdcw.com/news/focus/12031595542026.html",
+    "published": "2026-12-03 21:38:57.908861+00:00",
+    "summary": "该项目将锚定高附加值电子新材料发展方向，形成高纯电子材料与高端铜箔协同配套的产业格局，推动长春常熟基地向综合性高端电子材料基地跃升。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -1788,19 +1942,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "重卡快充站如何降本？易事特储能给出新思路",
+  "title": "截至11月底，邢台市新型储能项目总装机规模位居全省第一",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343161.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343404.html",
   "items": [
    {
-    "title": "重卡快充站如何降本？易事特储能给出新思路",
-    "url": "http://www.escn.com.cn/news/show-2343161.html",
-    "published": "2026-12-02 17:55:08.748095+00:00",
+    "title": "截至11月底，邢台市新型储能项目总装机规模位居全省第一",
+    "url": "http://www.escn.com.cn/news/show-2343404.html",
+    "published": "2026-12-03 21:18:57.908861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -1819,20 +1973,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "10.8亿元！山西大同1.48GWh储能项目刷新进展",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "storage",
+  "title": "非道路机械电动化提速 特储科技携非标定制三电",
+  "summary": "工程机械电动化是产业链协同推进的长期过程。参数之外，前置评估的严谨程度、三电系统的成套标定能力、合规资料的完备性，正在成为判断一套改造方案能否真正落地的标尺。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12021595322026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/11211593142026.html",
   "items": [
    {
-    "title": "10.8亿元！山西大同1.48GWh储能项目刷新进展",
-    "url": "https://www.itdcw.com/news/focus/12021595322026.html",
-    "published": "2026-12-02 17:55:08.748095+00:00",
-    "summary": "",
+    "title": "非道路机械电动化提速 特储科技携非标定制三电",
+    "url": "https://www.itdcw.com/news/qiye/11211593142026.html",
+    "published": "2026-12-03 21:18:57.908861+00:00",
+    "summary": "工程机械电动化是产业链协同推进的长期过程。参数之外，前置评估的严谨程度、三电系统的成套标定能力、合规资料的完备性，正在成为判断一套改造方案能否真正落地的标尺。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -1850,20 +2004,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "阳光新能源虚拟电厂打通家庭光伏聚合入市",
-  "summary": "今日行业动态｜两部门印发虚拟电厂交易指引，赣锋锂电南昌15GWh储能PACK项目签约",
-  "category": "pv",
+  "title": "10月压实密度处于2.4 - 2.55 g/cm³的磷酸铁锂正极材料行业成本指数",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "battery",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343155.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343399.html",
   "items": [
    {
-    "title": "阳光新能源虚拟电厂打通家庭光伏聚合入市",
-    "url": "http://www.escn.com.cn/news/show-2343155.html",
-    "published": "2026-12-02 17:35:08.748095+00:00",
-    "summary": "今日行业动态｜两部门印发虚拟电厂交易指引，赣锋锂电南昌15GWh储能PACK项目签约",
+    "title": "10月压实密度处于2.4 - 2.55 g/cm³的磷酸铁锂正极材料行业成本指数",
+    "url": "http://www.escn.com.cn/news/show-2343399.html",
+    "published": "2026-12-03 20:58:57.908861+00:00",
+    "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
     "tier": "T2",
@@ -1881,50 +2035,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "全球第四！7连增！比亚迪11月销量超50万辆创新高",
-  "summary": "1-11月，比亚迪累计销售超412万辆，显示出强劲的市场号召力和品牌韧性，筑牢行业头部地位。",
-  "category": "battery",
-  "sources": [
-   "电池网"
-  ],
-  "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12021595302026.html",
-  "items": [
-   {
-    "title": "全球第四！7连增！比亚迪11月销量超50万辆创新高",
-    "url": "https://www.itdcw.com/news/focus/12021595302026.html",
-    "published": "2026-12-02 17:35:08.748095+00:00",
-    "summary": "1-11月，比亚迪累计销售超412万辆，显示出强劲的市场号召力和品牌韧性，筑牢行业头部地位。",
-    "source_id": "itdcw",
-    "source": "电池网",
-    "tier": "T2",
-    "category_hint": "battery",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 12,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "200MW/800MWh！中国能建投资公司突泉储能电站并网一次成功",
+  "title": "碳中和背景下我国气候投融资试点建设进展、挑战与对策建议",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "category": "finance",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343148.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343391.html",
   "items": [
    {
-    "title": "200MW/800MWh！中国能建投资公司突泉储能电站并网一次成功",
-    "url": "http://www.escn.com.cn/news/show-2343148.html",
-    "published": "2026-12-02 17:15:08.748095+00:00",
+    "title": "碳中和背景下我国气候投融资试点建设进展、挑战与对策建议",
+    "url": "http://www.escn.com.cn/news/show-2343391.html",
+    "published": "2026-12-03 20:38:57.908861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -1943,81 +2066,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "将端侧AI融入能源硬件 华宝新能战略投资万象智",
-  "summary": "双方将共同推动算电一体在家庭能源场景的落地，探索端侧AI在能源硬件上的创新应用，让AI真正成为设备的一部分，进一步提升家庭能源的分配与使用效率。",
-  "category": "battery",
-  "sources": [
-   "电池网"
-  ],
-  "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/12011595292026.html",
-  "items": [
-   {
-    "title": "将端侧AI融入能源硬件 华宝新能战略投资万象智",
-    "url": "https://www.itdcw.com/news/qiye/12011595292026.html",
-    "published": "2026-12-02 17:15:08.748095+00:00",
-    "summary": "双方将共同推动算电一体在家庭能源场景的落地，探索端侧AI在能源硬件上的创新应用，让AI真正成为设备的一部分，进一步提升家庭能源的分配与使用效率。",
-    "source_id": "itdcw",
-    "source": "电池网",
-    "tier": "T2",
-    "category_hint": "battery",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 13,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "最高11.18万辆！零跑/小鹏/小米/理想/蔚来/极氪",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "battery",
-  "sources": [
-   "电池网"
-  ],
-  "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12011595212026.html",
-  "items": [
-   {
-    "title": "最高11.18万辆！零跑/小鹏/小米/理想/蔚来/极氪",
-    "url": "https://www.itdcw.com/news/focus/12011595212026.html",
-    "published": "2026-12-02 15:55:08.748095+00:00",
-    "summary": "",
-    "source_id": "itdcw",
-    "source": "电池网",
-    "tier": "T2",
-    "category_hint": "battery",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 17,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "今日招中标动态｜云南大理100MW/400MWh全钒液流储能项目EPC招标，招标规模约9.04亿元",
+  "title": "总投资约73.95亿元！宁夏牛首山峡口抽水蓄能电站项目正式启动",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2342962.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343384.html",
   "items": [
    {
-    "title": "今日招中标动态｜云南大理100MW/400MWh全钒液流储能项目EPC招标，招标规模约9.04亿元",
-    "url": "http://www.escn.com.cn/news/show-2342962.html",
-    "published": "2026-12-02 14:15:08.748095+00:00",
+    "title": "总投资约73.95亿元！宁夏牛首山峡口抽水蓄能电站项目正式启动",
+    "url": "http://www.escn.com.cn/news/show-2343384.html",
+    "published": "2026-12-03 20:18:57.908861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -2026,7 +2087,7 @@
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 22,
+    "list_index": 14,
     "time_inferred": true
    }
   ]
@@ -2036,19 +2097,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "苏州黑盾环境股份有限公司二期储能温控项目开工",
+  "title": "100MW/200MWh！安徽首座百兆瓦级构网型储能电站并网投运",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343091.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343359.html",
   "items": [
    {
-    "title": "苏州黑盾环境股份有限公司二期储能温控项目开工",
-    "url": "http://www.escn.com.cn/news/show-2343091.html",
-    "published": "2026-12-02 13:55:08.748095+00:00",
+    "title": "100MW/200MWh！安徽首座百兆瓦级构网型储能电站并网投运",
+    "url": "http://www.escn.com.cn/news/show-2343359.html",
+    "published": "2026-12-03 16:58:57.908861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -2057,7 +2118,7 @@
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 23,
+    "list_index": 24,
     "time_inferred": true
    }
   ]
@@ -2067,19 +2128,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "美国储能企业对BAAJA法案的期待与隐忧",
+  "title": "江苏力争2030年新型储能装机量突破千万千瓦",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2342827.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343344.html",
   "items": [
    {
-    "title": "美国储能企业对BAAJA法案的期待与隐忧",
-    "url": "http://www.escn.com.cn/news/show-2342827.html",
-    "published": "2026-12-02 10:15:08.748095+00:00",
+    "title": "江苏力争2030年新型储能装机量突破千万千瓦",
+    "url": "http://www.escn.com.cn/news/show-2343344.html",
+    "published": "2026-12-03 16:38:57.908861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -2088,7 +2149,7 @@
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 34,
+    "list_index": 25,
     "time_inferred": true
    }
   ]
@@ -2098,19 +2159,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "超级“充电宝”会“呼吸”",
+  "title": "安徽桐城抽蓄电站500千伏送出工程成功送电",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2343078.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343300.html",
   "items": [
    {
-    "title": "超级“充电宝”会“呼吸”",
-    "url": "http://www.escn.com.cn/news/show-2343078.html",
-    "published": "2026-12-02 04:55:08.748095+00:00",
+    "title": "安徽桐城抽蓄电站500千伏送出工程成功送电",
+    "url": "http://www.escn.com.cn/news/show-2343300.html",
+    "published": "2026-12-03 16:18:57.908861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -2119,7 +2180,7 @@
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 50,
+    "list_index": 26,
     "time_inferred": true
    }
   ]
@@ -2129,24 +2190,179 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "投资4.1亿元！超威动力加码固态电池、钠电池",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
+  "title": "协鑫能科助力无锡高新区入选省级零碳园区建设名单",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
-   "电池网"
+   "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/12021595462026.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2343287.html",
   "items": [
    {
-    "title": "投资4.1亿元！超威动力加码固态电池、钠电池",
-    "url": "https://www.itdcw.com/news/qiye/12021595462026.html",
-    "published": "2026-12-02 03:55:08.748095+00:00",
+    "title": "协鑫能科助力无锡高新区入选省级零碳园区建设名单",
+    "url": "http://www.escn.com.cn/news/show-2343287.html",
+    "published": "2026-12-03 15:58:57.908861+00:00",
     "summary": "",
-    "source_id": "itdcw",
-    "source": "电池网",
+    "source_id": "escn",
+    "source": "中国储能网",
     "tier": "T2",
-    "category_hint": "battery",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 27,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "上海电气与湛江市政府就深化海上风电、储能等领域合作深入交流",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "wind",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2343277.html",
+  "items": [
+   {
+    "title": "上海电气与湛江市政府就深化海上风电、储能等领域合作深入交流",
+    "url": "http://www.escn.com.cn/news/show-2343277.html",
+    "published": "2026-12-03 15:38:57.908861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 28,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "从全球最大 “绿电超市” 开业，看江苏绿电交易的进阶之路",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2343218.html",
+  "items": [
+   {
+    "title": "从全球最大 “绿电超市” 开业，看江苏绿电交易的进阶之路",
+    "url": "http://www.escn.com.cn/news/show-2343218.html",
+    "published": "2026-12-03 15:18:57.908861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 29,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "总装机容量29.8万千瓦！湖北团风魏家冲抽水蓄能电站全容量投产",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2343060.html",
+  "items": [
+   {
+    "title": "总装机容量29.8万千瓦！湖北团风魏家冲抽水蓄能电站全容量投产",
+    "url": "http://www.escn.com.cn/news/show-2343060.html",
+    "published": "2026-12-03 14:38:57.908861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 31,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "天合储能Elementa金刚3获CSA集团认证，北美市场准入再添重磅砝码",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2343295.html",
+  "items": [
+   {
+    "title": "天合储能Elementa金刚3获CSA集团认证，北美市场准入再添重磅砝码",
+    "url": "http://www.escn.com.cn/news/show-2343295.html",
+    "published": "2026-12-03 13:18:57.908861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 35,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "国内最大容量压缩空气储能电站配网工程建成",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2342465.html",
+  "items": [
+   {
+    "title": "国内最大容量压缩空气储能电站配网工程建成",
+    "url": "http://www.escn.com.cn/news/show-2342465.html",
+    "published": "2026-12-03 07:18:57.908861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
@@ -2218,87 +2434,28 @@
   "rank_score": 0.5,
   "llm_score": null,
   "rank_final": null,
-  "title": "EV Drivers In Texas Can Charge For Free At Home. Here's How.",
-  "summary": "BMW, Honda, Nissan, and Ford EV drivers can now charge at home for free thanks to an expanded program from TXU Energy and ChargeScape.",
-  "category": "ev",
+  "title": "广州发改委发布氢能产业资金，燃料电池汽车运营补贴第一批公示",
+  "summary": "11月30日，广州市发展和改革委员会发布公告，对氢能产业发展资金2026年燃料电池汽车示范运营补贴安排计划（第一批）进行公示，公示期10个工作日，广泛接受社会监督。",
+  "category": "hydrogen",
   "sources": [
-   "InsideEVs"
+   "索比氢能网"
   ],
   "known_time": true,
-  "lead_url": "https://insideevs.com/news/817433/txu-energy-chargescape-expands-free-ev-charging-program/",
+  "lead_url": "https://h2.solarbe.com/news/20261203/50040583.html",
   "items": [
    {
-    "title": "EV Drivers In Texas Can Charge For Free At Home. Here's How.",
-    "url": "https://insideevs.com/news/817433/txu-energy-chargescape-expands-free-ev-charging-program/",
-    "published": "2026-12-02 14:00:00+00:00",
-    "summary": "BMW, Honda, Nissan, and Ford EV drivers can now charge at home for free thanks to an expanded program from TXU Energy and ChargeScape.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
+    "title": "广州发改委发布氢能产业资金，燃料电池汽车运营补贴第一批公示",
+    "url": "https://h2.solarbe.com/news/20261203/50040583.html",
+    "published": "2026-12-03 00:55:00+00:00",
+    "summary": "11月30日，广州市发展和改革委员会发布公告，对氢能产业发展资金2026年燃料电池汽车示范运营补贴安排计划（第一批）进行公示，公示期10个工作日，广泛接受社会监督。",
+    "source_id": "solarbe-h2",
+    "source": "索比氢能网",
     "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "贵州2027年机制竞价：光伏竞价上下限0.25~0.345元/度",
-  "summary": "贵州省发展改革委与省能源局于2026年12月2日发布通知，启动2027年新能源增量项目机制电价竞价工作。本次竞价面向尚未投产但承诺2027年内并网、或2025年6月1日后投产且未纳入过机制执行范围的风电、光伏项目，分为集中式和分布式两类。机制电量总规模为111亿千瓦时（风电73亿、光伏38亿），占项目预计上网电量的70",
-  "category": "pv",
-  "sources": [
-   "索比光伏网"
-  ],
-  "known_time": true,
-  "lead_url": "https://news.solarbe.com/202612/02/50040569.html",
-  "items": [
-   {
-    "title": "贵州2027年机制竞价：光伏竞价上下限0.25~0.345元/度",
-    "url": "https://news.solarbe.com/202612/02/50040569.html",
-    "published": "2026-12-01 16:00:00+00:00",
-    "summary": "贵州省发展改革委与省能源局于2026年12月2日发布通知，启动2027年新能源增量项目机制电价竞价工作。本次竞价面向尚未投产但承诺2027年内并网、或2025年6月1日后投产且未纳入过机制执行范围的风电、光伏项目，分为集中式和分布式两类。机制电量总规模为111亿千瓦时（风电73亿、光伏38亿），占项目预计上网电量的70",
-    "source_id": "solarbe-pv",
-    "source": "索比光伏网",
-    "tier": "T2",
-    "category_hint": "pv",
+    "category_hint": "hydrogen",
     "region": "cn",
     "lang": "zh",
     "infer_order": false,
-    "list_index": 7,
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "山西下发第二批1.85GW风、光指标",
-  "summary": "山西省能源局于2026年11月30日公示《山西省2026年第二批风电、光伏发电项目竞争性配置清单》，共纳入16个风电项目，总装机规模达1.85吉瓦（GW）。该清单依据《山西省2026年风电、光伏发电开发建设竞争性配置工作方案》制定，经各市初审和省能源局复核后形成。此次配置面向2026年度建设任务，属省级层面组织的第二批",
-  "category": "pv",
-  "sources": [
-   "索比光伏网"
-  ],
-  "known_time": true,
-  "lead_url": "https://news.solarbe.com/202612/02/50040524.html",
-  "items": [
-   {
-    "title": "山西下发第二批1.85GW风、光指标",
-    "url": "https://news.solarbe.com/202612/02/50040524.html",
-    "published": "2026-12-01 16:00:00+00:00",
-    "summary": "山西省能源局于2026年11月30日公示《山西省2026年第二批风电、光伏发电项目竞争性配置清单》，共纳入16个风电项目，总装机规模达1.85吉瓦（GW）。该清单依据《山西省2026年风电、光伏发电开发建设竞争性配置工作方案》制定，经各市初审和省能源局复核后形成。此次配置面向2026年度建设任务，属省级层面组织的第二批",
-    "source_id": "solarbe-pv",
-    "source": "索比光伏网",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 8,
+    "list_index": 0,
     "floor_filled": true
    }
   ]
@@ -2308,22 +2465,22 @@
   "rank_score": 0.4,
   "llm_score": null,
   "rank_final": null,
-  "title": "Honda Axed Its Wild-Looking 0-Series SUV In The U.S. Now It’s On Sale In India",
-  "summary": "Honda's EV is designed for India and can cost as little as $12,000 if you opt for a battery-as-a-service rental program.",
+  "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+  "summary": "Elon Musk told shareholders at Tesla’s 2026 annual meeting today that the company is selling its first Cybercabs this month “partly to fulfill a personal bet.”…",
   "category": "ev",
   "sources": [
-   "InsideEVs"
+   "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://insideevs.com/news/817563/honda-india-alpha-launch-ev/",
+  "lead_url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
   "items": [
    {
-    "title": "Honda Axed Its Wild-Looking 0-Series SUV In The U.S. Now It’s On Sale In India",
-    "url": "https://insideevs.com/news/817563/honda-india-alpha-launch-ev/",
-    "published": "2026-12-02 20:30:17+00:00",
-    "summary": "Honda's EV is designed for India and can cost as little as $12,000 if you opt for a battery-as-a-service rental program.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
+    "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+    "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
+    "published": "2026-12-04 00:41:14+00:00",
+    "summary": "Elon Musk told shareholders at Tesla’s 2026 annual meeting today that the company is selling its first Cybercabs this month “partly to fulfill a personal bet.” That’s his long-running wager with YouTuber Marques Brownlee (MKBHD), which runs out on December 31. His other Cybercab answers didn’t help. Shareholders asked how to insure the vehicle and when they could run their own fleets, and they got rants about safety, remote control, and cleaning bodily fluids off seats. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
     "tier": "T2",
     "category_hint": "ev",
     "region": "global",
@@ -2336,20 +2493,104 @@
   "rank_score": 0.4,
   "llm_score": null,
   "rank_final": null,
-  "title": "Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electric kids dirt bike $300 low, more",
-  "summary": "We’ve got Anker leading our GDs today, with its SOLIX Cyber Week Sale on the E10 Whole-Home Backup System units starting from an exclusive $3,799 , which is…",
+  "title": "Toyota adds a $1,000 discount and 0% APR to its bigger bZ Woodland electric SUV",
+  "summary": "Toyota is sweetening the deal on its bigger bZ Woodland this month with $1,000 off and 0% APR, making the more powerful electric SUV look like an even better…",
+  "category": "finance",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
+  "items": [
+   {
+    "title": "Toyota adds a $1,000 discount and 0% APR to its bigger bZ Woodland electric SUV",
+    "url": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
+    "published": "2026-12-03 22:33:21+00:00",
+    "summary": "Toyota is sweetening the deal on its bigger bZ Woodland this month with $1,000 off and 0% APR, making the more powerful electric SUV look like an even better buy than the standard Toyota bZ. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 0.4,
+  "rank_score": 0.4,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+  "summary": "Elon Musk said “yes” at Tesla’s 2026 annual shareholder meeting today when asked if HW3 owners who bought “Full Self-Driving” would get to transfer it to a…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
+  "items": [
+   {
+    "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+    "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
+    "published": "2026-12-03 21:59:06+00:00",
+    "summary": "Elon Musk said “yes” at Tesla’s 2026 annual shareholder meeting today when asked if HW3 owners who bought “Full Self-Driving” would get to transfer it to a newer car with a discount. The crowd at Giga Texas cheered. It’s the closest thing to a plan Tesla has given roughly 4 million HW3 owners since admitting in April that their cars will never drive themselves. And it’s not a good one. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 0.4,
+  "rank_score": 0.4,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more",
+  "summary": "EcoFlow is leading the Green Deals pack today, with its Cyber Week Power Station Sale front and center, complete with FREE gifts and bonus extra savings on…",
   "category": "pv",
   "sources": [
    "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/02/anker-cyber-week-e10-whole-home-backup-system-hiboy-dk1-electric-kids-dirt-bike-more/",
+  "lead_url": "https://electrek.co/2026/12/03/ecoflow-cyber-week-sale-titan-5000-station-anker-s4-4-cam-kit-display-ego-more/",
   "items": [
    {
-    "title": "Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electric kids dirt bike $300 low, more",
-    "url": "https://electrek.co/2026/12/02/anker-cyber-week-e10-whole-home-backup-system-hiboy-dk1-electric-kids-dirt-bike-more/",
-    "published": "2026-12-02 19:00:00+00:00",
-    "summary": "We’ve got Anker leading our GDs today, with its SOLIX Cyber Week Sale on the E10 Whole-Home Backup System units starting from an exclusive $3,799 , which is the next-best price behind Black Friday. There’s also the kid-ready Hiboy DK1 Electric Dirt Bike at a $300 low , the compact Greenworks 1,900 PSI Electric Pressure Washer Gen2 at a $100 low , Baseus’ sun-tracking S2 4K Wireless Outdoor Solar Security Camera at $90 , and a handy cordless Worx compact fan deal. And don’t forget about all the ongoing extended sales in our updated Cyber Week Green Deals hub , and yesterday’s deals at the botto",
+    "title": "EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more",
+    "url": "https://electrek.co/2026/12/03/ecoflow-cyber-week-sale-titan-5000-station-anker-s4-4-cam-kit-display-ego-more/",
+    "published": "2026-12-03 19:00:00+00:00",
+    "summary": "EcoFlow is leading the Green Deals pack today, with its Cyber Week Power Station Sale front and center, complete with FREE gifts and bonus extra savings on purchases. Among the lineup, you can find the new TITAN 5000 Whole-Home Power Station down at a $3,039 low , and plenty more options starting from $229. There’s also new low prices on Anker’s eufyCam S4 4K Triple-Lens Bullet PTZ Solar 4-Cam Kit & Smart Display E10 at $1,140 , as well as the advanced ECOVACS Goat A2000 LiDAR Pro Robot Lawn Mower at $1,196 , while EGO’s Nexus 3,000W Portable Power Station with 4x batteries hit a $1,150 annual",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 0.4,
+  "rank_score": 0.4,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]",
+  "summary": "Officially, Black Friday and Cyber Monday have ended, but that doesn’t mean there isn’t a ton of extended Green Deals from the last week that are offering a…",
+  "category": "finance",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/03/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/",
+  "items": [
+   {
+    "title": "Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]",
+    "url": "https://electrek.co/2026/12/03/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/",
+    "published": "2026-12-03 17:32:36+00:00",
+    "summary": "Officially, Black Friday and Cyber Monday have ended, but that doesn’t mean there isn’t a ton of extended Green Deals from the last week that are offering a prolonged opportunity to save on various EVs, power stations, tools, and more. The savings train is nowhere ready to leave the station, with several sales/deals slated to continue up through December 7. We’ll be updating this hub throughout this week as more of them end, so don’t miss your chance to make some last-minute scores while the savings last. more…",
     "source_id": "electrek",
     "source": "Electrek",
     "tier": "T2",
