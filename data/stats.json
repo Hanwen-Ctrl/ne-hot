@@ -1,5 +1,5 @@
 {
- "items": 1208,
+ "items": 1210,
  "sources_ok": 16,
  "source_rows": [
   {
@@ -65,7 +65,7 @@
   {
    "name": "中国储能网",
    "tier": "T2",
-   "count": 54,
+   "count": 57,
    "status": "正常"
   },
   {
@@ -77,7 +77,7 @@
   {
    "name": "国家能源局·要闻",
    "tier": "T1",
-   "count": 26,
+   "count": 25,
    "status": "正常"
   },
   {
@@ -111,13 +111,13 @@
    "抓取失败：HTTP Error 429: Too Many Requests"
   ]
  ],
- "window_items": 89,
+ "window_items": 67,
  "llm_rank": {
   "enabled": false,
   "reason": "未开启（--llm-rank）"
  },
- "events": 89,
- "multi_source_events": 0,
- "merge_rate": 0.0,
- "floor_filled": 6
+ "events": 66,
+ "multi_source_events": 1,
+ "merge_rate": 1.5,
+ "floor_filled": 10
 }
