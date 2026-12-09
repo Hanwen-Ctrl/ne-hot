@@ -1,6 +1,6 @@
 {
- "items": 1147,
- "sources_ok": 15,
+ "items": 1205,
+ "sources_ok": 16,
  "source_rows": [
   {
    "name": "Electrek",
@@ -65,14 +65,14 @@
   {
    "name": "中国储能网",
    "tier": "T2",
-   "count": 53,
+   "count": 51,
    "status": "正常"
   },
   {
    "name": "电池网",
    "tier": "T2",
-   "count": 0,
-   "status": "异常"
+   "count": 60,
+   "status": "正常"
   },
   {
    "name": "国家能源局·要闻",
@@ -109,19 +109,15 @@
   [
    "Offshore Energy",
    "抓取失败：HTTP Error 429: Too Many Requests"
-  ],
-  [
-   "电池网",
-   "抓取失败：HTTP Error 522: Origin Connection Time-out"
   ]
  ],
- "window_items": 74,
+ "window_items": 93,
  "llm_rank": {
   "enabled": false,
   "reason": "未开启（--llm-rank）"
  },
- "events": 73,
+ "events": 91,
  "multi_source_events": 1,
- "merge_rate": 1.4,
+ "merge_rate": 2.2,
  "floor_filled": 4
 }
