@@ -111,13 +111,13 @@
    "抓取失败：HTTP Error 429: Too Many Requests"
   ]
  ],
- "window_items": 93,
+ "window_items": 91,
  "llm_rank": {
   "enabled": false,
   "reason": "未开启（--llm-rank）"
  },
- "events": 91,
+ "events": 90,
  "multi_source_events": 1,
- "merge_rate": 2.2,
- "floor_filled": 4
+ "merge_rate": 1.1,
+ "floor_filled": 5
 }
