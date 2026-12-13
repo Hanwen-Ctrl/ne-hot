@@ -1,27 +1,83 @@
 [
  {
-  "heat": 1.5,
-  "rank_score": 1.5,
+  "heat": 1.0,
+  "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-  "summary": "原文未提供摘要，点击标题查看IEEE Spectrum · Energy原文。",
-  "category": "grid",
+  "title": "Here's The Subaru Trailseeker EV's Actual Highway Range",
+  "summary": "A YouTuber tested the Subaru Trailseeker on the highway at 70 mph. Here's how many miles it covered.",
+  "category": "ev",
   "sources": [
-   "IEEE Spectrum · Energy"
+   "InsideEVs"
   ],
   "known_time": true,
-  "lead_url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+  "lead_url": "https://insideevs.com/news/818617/subaru-trailseeker-range-test-70mph/",
   "items": [
    {
-    "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-    "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-    "published": "2026-12-11 19:00:01+00:00",
-    "summary": "",
-    "source_id": "ieee-spectrum-energy",
-    "source": "IEEE Spectrum · Energy",
-    "tier": "T1.5",
-    "category_hint": "tech",
+    "title": "Here's The Subaru Trailseeker EV's Actual Highway Range",
+    "url": "https://insideevs.com/news/818617/subaru-trailseeker-range-test-70mph/",
+    "published": "2026-12-13 12:00:00+00:00",
+    "summary": "A YouTuber tested the Subaru Trailseeker on the highway at 70 mph. Here's how many miles it covered.",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+  "summary": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+  "items": [
+   {
+    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+    "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+    "published": "2026-12-12 17:23:07+00:00",
+    "summary": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission motors! more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+  "summary": "This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+  "items": [
+   {
+    "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+    "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+    "published": "2026-12-12 15:18:49+00:00",
+    "summary": "This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global expansion of the startup EV brand as it eyes its next million ! more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
     "region": "global",
     "lang": "en"
    }
@@ -76,426 +132,6 @@
     "summary": "Tesla, Zoox, Waymo, and now Rivian all have different ideas of what the driverless future should look like.",
     "source_id": "insideevs",
     "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
-  "items": [
-   {
-    "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
-    "url": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
-    "published": "2026-12-12 13:00:00+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Rivian Had Its Big Autonomy Day. Here's What We Learned",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/818636/rivian-autonomy-day-all-announcements/",
-  "items": [
-   {
-    "title": "Rivian Had Its Big Autonomy Day. Here's What We Learned",
-    "url": "https://insideevs.com/news/818636/rivian-autonomy-day-all-announcements/",
-    "published": "2026-12-12 12:49:11+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Fully electric cars just outsold ICE cars in China over 12 months",
-  "summary": "For the first time in China , fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months. And in November alone,…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
-  "items": [
-   {
-    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
-    "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
-    "published": "2026-12-11 22:48:30+00:00",
-    "summary": "For the first time in China , fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months. And in November alone, more than half of the new cars sold in the world’s biggest auto market were fully electric. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-  "summary": "Toyota is sweetening the deal on its larger bZ Woodland, with discounts reaching up to $6,500 in some areas. more…",
-  "category": "finance",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-  "items": [
-   {
-    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-    "url": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-    "published": "2026-12-11 21:55:49+00:00",
-    "summary": "Toyota is sweetening the deal on its larger bZ Woodland, with discounts reaching up to $6,500 in some areas. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-  "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer…",
-  "category": "pv",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/",
-  "items": [
-   {
-    "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-    "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/",
-    "published": "2026-12-11 21:48:01+00:00",
-    "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Kalmar electric straddle carriers get to work at New Zealand port",
-  "summary": "The greening of global container ports continues at Port of Tauranga Limited in New Zealand, where the nation’s first-ever electric straddle carriers are being…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/kalmar-electric-straddle-carriers-get-to-work-at-new-zealand-port/",
-  "items": [
-   {
-    "title": "Kalmar electric straddle carriers get to work at New Zealand port",
-    "url": "https://electrek.co/2026/12/11/kalmar-electric-straddle-carriers-get-to-work-at-new-zealand-port/",
-    "published": "2026-12-11 19:37:10+00:00",
-    "summary": "The greening of global container ports continues at Port of Tauranga Limited in New Zealand, where the nation’s first-ever electric straddle carriers are being put to work, marking another milestone on the path toward cleaner freight. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-  "summary": "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK and Mexico, where it’s cheaper and more powerful…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-  "items": [
-   {
-    "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-    "url": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-    "published": "2026-12-11 19:22:20+00:00",
-    "summary": "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK and Mexico, where it’s cheaper and more powerful than the real thing. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/818583/volvo-critical-situation-financially/",
-  "items": [
-   {
-    "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
-    "url": "https://insideevs.com/news/818583/volvo-critical-situation-financially/",
-    "published": "2026-12-11 18:49:54+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
-  "summary": "A video shot in Arizona shows a man getting out of a Tesla Cybercab and propping a doll on a plastic milk crate at the edge of a public road. It’s the kind of…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
-  "items": [
-   {
-    "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
-    "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
-    "published": "2026-12-11 18:49:05+00:00",
-    "summary": "A video shot in Arizona shows a man getting out of a Tesla Cybercab and propping a doll on a plastic milk crate at the edge of a public road. It’s the kind of setup you’d expect from a high school robotics club, not a trillion-dollar automaker. And the timing is the real problem. Tesla has been giving paid rides in Cybercabs in Austin since September, and it’s handing the car to private buyers this month. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
-  "summary": "BMW’s Neue Klasse electric vehicles, including the new i3 and iX3, can drive further and charge faster than most EVs. How? BMW revealed a few of the secrets.…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
-  "items": [
-   {
-    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
-    "url": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
-    "published": "2026-12-11 18:47:53+00:00",
-    "summary": "BMW’s Neue Klasse electric vehicles, including the new i3 and iX3, can drive further and charge faster than most EVs. How? BMW revealed a few of the secrets. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Banning Chinese Cars Will Put The U.S. On An Ugly, Gas-Powered Island",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/features/818582/chinese-ban-bad-idea-2042/",
-  "items": [
-   {
-    "title": "Banning Chinese Cars Will Put The U.S. On An Ugly, Gas-Powered Island",
-    "url": "https://insideevs.com/features/818582/chinese-ban-bad-idea-2042/",
-    "published": "2026-12-11 18:41:44+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
-  "items": [
-   {
-    "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
-    "url": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
-    "published": "2026-12-11 17:38:34+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Residential solar is down in the US, but a rebound could be coming",
-  "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in…",
-  "category": "pv",
-  "sources": [
-   "Canary Media"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
-  "items": [
-   {
-    "title": "Residential solar is down in the US, but a rebound could be coming",
-    "url": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
-    "published": "2026-12-11 17:19:00+00:00",
-    "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in the U.S. The industry has faced challenge after challenge since the end of 2025, when the federal tax credit for residential solar installations met its…",
-    "source_id": "canary-media",
-    "source": "Canary Media",
-    "tier": "T2",
-    "category_hint": "general",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Rivian And Lucid Each Had Big Weeks. Here's What We Learned",
-  "summary": "On this week's Plugged-In Podcast, we break down the news out of Rivian's Autonomy & AI Day, plus a midsize platform update from Lucid.",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/features/818575/rivian-lucid-autonomy-day-midsize-podcast/",
-  "items": [
-   {
-    "title": "Rivian And Lucid Each Had Big Weeks. Here's What We Learned",
-    "url": "https://insideevs.com/features/818575/rivian-lucid-autonomy-day-midsize-podcast/",
-    "published": "2026-12-11 16:58:39+00:00",
-    "summary": "On this week's Plugged-In Podcast, we break down the news out of Rivian's Autonomy & AI Day, plus a midsize platform update from Lucid.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Hyundai wants its next EVs to be tougher, faster, and more capable",
-  "summary": "Hyundai Motor Group wants its next EVs to do a whole lot more than get you from A to B. From tackling tough terrain to delivering some serious performance,…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/hyundai-next-evs-tougher-faster-more-capable/",
-  "items": [
-   {
-    "title": "Hyundai wants its next EVs to be tougher, faster, and more capable",
-    "url": "https://electrek.co/2026/12/11/hyundai-next-evs-tougher-faster-more-capable/",
-    "published": "2026-12-11 16:26:58+00:00",
-    "summary": "Hyundai Motor Group wants its next EVs to do a whole lot more than get you from A to B. From tackling tough terrain to delivering some serious performance, Hyundai , Kia, and Genesis are putting their electric vehicles through the paces. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
     "tier": "T2",
     "category_hint": "ev",
     "region": "global",
@@ -601,20 +237,51 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "钠电不抢锂电主场！宁德时代进电站，比亚迪上码头",
-  "summary": "宁德时代、比亚迪两家领军企业以截然不同的场景切入，进入百兆瓦级储能电站与港口AGV的真实工况，无不验证着钠电不再只是“赌路线”，而是以可交付、可运行、可复用的产品形态，接受工业现场的严苛验证。",
+  "title": "重磅政策解读||新型储能管理规则之变局",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344703.html",
+  "items": [
+   {
+    "title": "重磅政策解读||新型储能管理规则之变局",
+    "url": "http://www.escn.com.cn/news/show-2344703.html",
+    "published": "2026-12-13 13:14:47.431226+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 0,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "一周投资热点】鹏程无限/海四达电池产能大扩充！",
+  "summary": "原文未提供摘要，点击标题查看电池网原文。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121215ab2026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/121315b142026.html",
   "items": [
    {
-    "title": "钠电不抢锂电主场！宁德时代进电站，比亚迪上码头",
-    "url": "https://www.itdcw.com/news/focus/121215ab2026.html",
-    "published": "2026-12-12 14:42:07.558874+00:00",
-    "summary": "宁德时代、比亚迪两家领军企业以截然不同的场景切入，进入百兆瓦级储能电站与港口AGV的真实工况，无不验证着钠电不再只是“赌路线”，而是以可交付、可运行、可复用的产品形态，接受工业现场的严苛验证。",
+    "title": "一周投资热点】鹏程无限/海四达电池产能大扩充！",
+    "url": "https://www.itdcw.com/news/focus/121315b142026.html",
+    "published": "2026-12-13 13:14:47.431226+00:00",
+    "summary": "",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -632,20 +299,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "总投资5亿元！福建宁德一独立储能项目有新进展",
-  "summary": "项目由宁德市万豪储能有限公司新建，预计总投资5亿元人民币，建设周期12个月。",
-  "category": "storage",
+  "title": "岚图汽车换帅！卢放出面回应辞任董事长一事",
+  "summary": "经岚图汽车董事会审议通过，执行董事蒋焘获选举为董事会董事长，自2026年12月11日生效。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121215aZ2026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/121315b162026.html",
   "items": [
    {
-    "title": "总投资5亿元！福建宁德一独立储能项目有新进展",
-    "url": "https://www.itdcw.com/news/focus/121215aZ2026.html",
-    "published": "2026-12-12 14:22:07.558874+00:00",
-    "summary": "项目由宁德市万豪储能有限公司新建，预计总投资5亿元人民币，建设周期12个月。",
+    "title": "岚图汽车换帅！卢放出面回应辞任董事长一事",
+    "url": "https://www.itdcw.com/news/focus/121315b162026.html",
+    "published": "2026-12-13 12:54:47.431226+00:00",
+    "summary": "经岚图汽车董事会审议通过，执行董事蒋焘获选举为董事会董事长，自2026年12月11日生效。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -663,20 +330,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "年产25万吨！山东淄博将建多孔碳负极材料项目",
-  "summary": "该项目投资方山东福墨烯新材料有限公司成立于2025年4月，所属地区为山东省淄博市淄川区，经营范围含新材料技术推广服务；新兴能源技术研发等。",
-  "category": "battery",
+  "title": "59.4亿元！湖南宁乡42.6GWh钠电池项目签约动工",
+  "summary": "据当地媒体报道，该项目总投资59.4亿元，规划用地770亩，总产能42.6GWh钠离子电池，分两期建设，其中，一期布局10条电芯产线，同步建设总部与研发中心；二期规划12条电芯产线、6条系统组装线。",
+  "category": "storage",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121215aQ2026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/121315b0R026.html",
   "items": [
    {
-    "title": "年产25万吨！山东淄博将建多孔碳负极材料项目",
-    "url": "https://www.itdcw.com/news/focus/121215aQ2026.html",
-    "published": "2026-12-12 13:42:07.558874+00:00",
-    "summary": "该项目投资方山东福墨烯新材料有限公司成立于2025年4月，所属地区为山东省淄博市淄川区，经营范围含新材料技术推广服务；新兴能源技术研发等。",
+    "title": "59.4亿元！湖南宁乡42.6GWh钠电池项目签约动工",
+    "url": "https://www.itdcw.com/news/focus/121315b0R026.html",
+    "published": "2026-12-13 12:14:47.431226+00:00",
+    "summary": "据当地媒体报道，该项目总投资59.4亿元，规划用地770亩，总产能42.6GWh钠离子电池，分两期建设，其中，一期布局10条电芯产线，同步建设总部与研发中心；二期规划12条电芯产线、6条系统组装线。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -694,20 +361,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "近3亿元！2GWh！海博思创一储能募投项目延期投产",
-  "summary": "海博思创拟将首次公开发行股票部分募集资金投资项目中的“储能系统集成设备生产项目”达到预定可使用状态日期由2027年1月，延期至2028年1月。",
+  "title": "总投资5.8亿元！广东江门一独立储能项目开工",
+  "summary": "本景储能项目计划投资5.8亿元，主要采用国内先进的储能系统及电气设备，建设200MW/400MWh电网侧独立储能电站，用于电网调频调峰。",
   "category": "storage",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121215aa2026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121315b102026.html",
   "items": [
    {
-    "title": "近3亿元！2GWh！海博思创一储能募投项目延期投产",
-    "url": "https://www.itdcw.com/news/qiye/121215aa2026.html",
-    "published": "2026-12-12 13:22:07.558874+00:00",
-    "summary": "海博思创拟将首次公开发行股票部分募集资金投资项目中的“储能系统集成设备生产项目”达到预定可使用状态日期由2027年1月，延期至2028年1月。",
+    "title": "总投资5.8亿元！广东江门一独立储能项目开工",
+    "url": "https://www.itdcw.com/news/qiye/121315b102026.html",
+    "published": "2026-12-13 11:54:47.431226+00:00",
+    "summary": "本景储能项目计划投资5.8亿元，主要采用国内先进的储能系统及电气设备，建设200MW/400MWh电网侧独立储能电站，用于电网调频调峰。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -725,20 +392,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "含电池及储能制造！远东股份拟超19亿在泰国投建",
-  "summary": "沃拓能源生产基地总投资金额6.6亿元，开展电线电缆、电池及储能设备制造销售。项目建设期21个月。",
+  "title": "总投资20.73亿元！四川天府新区6GWh钠电项目完工",
+  "summary": "该项目总投资20.73亿元，占地面积198.3亩，建筑面积10.3万平方米，规划钠电产能6GWh，预计明年6月底正式投产，投产后年均营收预计将达20亿元。",
   "category": "storage",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121215a952026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/121315b012026.html",
   "items": [
    {
-    "title": "含电池及储能制造！远东股份拟超19亿在泰国投建",
-    "url": "https://www.itdcw.com/news/focus/121215a952026.html",
-    "published": "2026-12-12 13:02:07.558874+00:00",
-    "summary": "沃拓能源生产基地总投资金额6.6亿元，开展电线电缆、电池及储能设备制造销售。项目建设期21个月。",
+    "title": "总投资20.73亿元！四川天府新区6GWh钠电项目完工",
+    "url": "https://www.itdcw.com/news/focus/121315b012026.html",
+    "published": "2026-12-13 11:34:47.431226+00:00",
+    "summary": "该项目总投资20.73亿元，占地面积198.3亩，建筑面积10.3万平方米，规划钠电产能6GWh，预计明年6月底正式投产，投产后年均营收预计将达20亿元。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -756,20 +423,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "星源材质马来西亚基地成为首家获槟城州ESG双重",
-  "summary": "12月11日，星源材质马来西亚基地荣膺槟城州“SDG卓越奖”与“ESG贡献奖”双项殊荣，公司坚持将ESG体系深度嵌入生产经营，坚守绿色发展底色，切实践行“以更少资源，创造更大价值”的ESG理念。",
-  "category": "battery",
+  "title": "长城汽车收到超40亿海外税收政策补贴 海外累计",
+  "summary": "长城汽车已收到海外税收政策补贴约人民币41.74亿元，占公司最近一期经审计的归母净利润的42.31%。",
+  "category": "policy",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121215a932026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121315b022026.html",
   "items": [
    {
-    "title": "星源材质马来西亚基地成为首家获槟城州ESG双重",
-    "url": "https://www.itdcw.com/news/qiye/121215a932026.html",
-    "published": "2026-12-12 12:42:07.558874+00:00",
-    "summary": "12月11日，星源材质马来西亚基地荣膺槟城州“SDG卓越奖”与“ESG贡献奖”双项殊荣，公司坚持将ESG体系深度嵌入生产经营，坚守绿色发展底色，切实践行“以更少资源，创造更大价值”的ESG理念。",
+    "title": "长城汽车收到超40亿海外税收政策补贴 海外累计",
+    "url": "https://www.itdcw.com/news/qiye/121315b022026.html",
+    "published": "2026-12-13 11:14:47.431226+00:00",
+    "summary": "长城汽车已收到海外税收政策补贴约人民币41.74亿元，占公司最近一期经审计的归母净利润的42.31%。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -787,20 +454,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "60%出口、百GWh产能，远景动力沧州基地“三个超",
-  "summary": "远景动力沧州超级工厂一期已于2024 年顺利投产，二期30GWh锂电项目于今年 9 月正式投产，从开工到投产仅用11个月，刷新行业超大规模产业建设速度。待三期项目全部建成后，产业园整体锂电产能将超过百GWh，成为全球规模最大、产业链最完整的储能与新型电力系统基地之一。",
-  "category": "storage",
+  "title": "锂业巨头入局电池回收！拟6000万元认购天奇金泰",
+  "summary": "原文未提供摘要，点击标题查看电池网原文。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121215aX2026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121315b042026.html",
   "items": [
    {
-    "title": "60%出口、百GWh产能，远景动力沧州基地“三个超",
-    "url": "https://www.itdcw.com/news/focus/121215aX2026.html",
-    "published": "2026-12-12 12:22:07.558874+00:00",
-    "summary": "远景动力沧州超级工厂一期已于2024 年顺利投产，二期30GWh锂电项目于今年 9 月正式投产，从开工到投产仅用11个月，刷新行业超大规模产业建设速度。待三期项目全部建成后，产业园整体锂电产能将超过百GWh，成为全球规模最大、产业链最完整的储能与新型电力系统基地之一。",
+    "title": "锂业巨头入局电池回收！拟6000万元认购天奇金泰",
+    "url": "https://www.itdcw.com/news/qiye/121315b042026.html",
+    "published": "2026-12-13 10:54:47.431226+00:00",
+    "summary": "",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -818,20 +485,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "“欣”里程！欣旺达动力第三亿颗HEV电芯在南京",
-  "summary": "目前，欣旺达动力已连续五年位居中国HEV混动汽车电池装机量第一；2026年第二季度HEV混动锂电池装机量位居全球第一。",
+  "title": "复单看产线：利元亨再获头部电池客户固态电池",
+  "summary": "利元亨已与多家行业头部企业合作交付固态电池设备，能够适配客户具体工艺路线和工序要求，并提供定制化整线装备方案。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121215aR2026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121315b062026.html",
   "items": [
    {
-    "title": "“欣”里程！欣旺达动力第三亿颗HEV电芯在南京",
-    "url": "https://www.itdcw.com/news/qiye/121215aR2026.html",
-    "published": "2026-12-12 11:42:07.558874+00:00",
-    "summary": "目前，欣旺达动力已连续五年位居中国HEV混动汽车电池装机量第一；2026年第二季度HEV混动锂电池装机量位居全球第一。",
+    "title": "复单看产线：利元亨再获头部电池客户固态电池",
+    "url": "https://www.itdcw.com/news/qiye/121315b062026.html",
+    "published": "2026-12-13 10:14:47.431226+00:00",
+    "summary": "利元亨已与多家行业头部企业合作交付固态电池设备，能够适配客户具体工艺路线和工序要求，并提供定制化整线装备方案。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -849,19 +516,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "第四届生态日召开，海辰储能以光储一体和长时储能重塑能源资产价值",
+  "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344701.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344720.html",
   "items": [
    {
-    "title": "第四届生态日召开，海辰储能以光储一体和长时储能重塑能源资产价值",
-    "url": "http://www.escn.com.cn/news/show-2344701.html",
-    "published": "2026-12-12 11:22:07.558874+00:00",
+    "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
+    "url": "http://www.escn.com.cn/news/show-2344720.html",
+    "published": "2026-12-13 09:54:47.431226+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -880,50 +547,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "楚能EESA展观察：全场景产品齐亮相，双奖印证全",
-  "summary": "588Ah大容量储能电池作为楚能储能的标杆产品，凭借长循环、高安全、高能效、高能量密度的核心优势，可有效降低储能项目全生命周期度电成本，成为大型储能电站与长时储能场景的理想选择。",
-  "category": "storage",
-  "sources": [
-   "电池网"
-  ],
-  "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121215aT2026.html",
-  "items": [
-   {
-    "title": "楚能EESA展观察：全场景产品齐亮相，双奖印证全",
-    "url": "https://www.itdcw.com/news/qiye/121215aT2026.html",
-    "published": "2026-12-12 11:22:07.558874+00:00",
-    "summary": "588Ah大容量储能电池作为楚能储能的标杆产品，凭借长循环、高安全、高能效、高能量密度的核心优势，可有效降低储能项目全生命周期度电成本，成为大型储能电站与长时储能场景的理想选择。",
-    "source_id": "itdcw",
-    "source": "电池网",
-    "tier": "T2",
-    "category_hint": "battery",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 10,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "海辰储能总裁王鹏程：以“五化”战略为牵引，向全场景一体化储能解决方案服务商升级",
+  "title": "首个乡镇级可动态重构全绿电“1+N”微电网群全面投运",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "category": "grid",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344699.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344714.html",
   "items": [
    {
-    "title": "海辰储能总裁王鹏程：以“五化”战略为牵引，向全场景一体化储能解决方案服务商升级",
-    "url": "http://www.escn.com.cn/news/show-2344699.html",
-    "published": "2026-12-12 11:02:07.558874+00:00",
+    "title": "首个乡镇级可动态重构全绿电“1+N”微电网群全面投运",
+    "url": "http://www.escn.com.cn/news/show-2344714.html",
+    "published": "2026-12-13 09:34:47.431226+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -942,19 +578,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "海辰储能发布大型长时储能场站解决方案，推动GWh级场景落地",
+  "title": "一图了解冠隆电力130K系列模块化储能变流器",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344697.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344709.html",
   "items": [
    {
-    "title": "海辰储能发布大型长时储能场站解决方案，推动GWh级场景落地",
-    "url": "http://www.escn.com.cn/news/show-2344697.html",
-    "published": "2026-12-12 10:42:07.558874+00:00",
+    "title": "一图了解冠隆电力130K系列模块化储能变流器",
+    "url": "http://www.escn.com.cn/news/show-2344709.html",
+    "published": "2026-12-13 09:14:47.431226+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -973,112 +609,81 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "海辰储能发布光储全场景一体化解决方案，开启光储融合新篇章",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
-  "sources": [
-   "中国储能网"
-  ],
-  "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344694.html",
-  "items": [
-   {
-    "title": "海辰储能发布光储全场景一体化解决方案，开启光储融合新篇章",
-    "url": "http://www.escn.com.cn/news/show-2344694.html",
-    "published": "2026-12-12 10:22:07.558874+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 13,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "海辰储能CTO易梓琦：领先成本、安全可靠、卓越服务是“好储能”的三大标准",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
-  "sources": [
-   "中国储能网"
-  ],
-  "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344692.html",
-  "items": [
-   {
-    "title": "海辰储能CTO易梓琦：领先成本、安全可靠、卓越服务是“好储能”的三大标准",
-    "url": "http://www.escn.com.cn/news/show-2344692.html",
-    "published": "2026-12-12 10:02:07.558874+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 14,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "100MW/200MWh！协鑫山东省菏泽市单县储能电站项目正式奠基",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
-  "sources": [
-   "中国储能网"
-  ],
-  "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344691.html",
-  "items": [
-   {
-    "title": "100MW/200MWh！协鑫山东省菏泽市单县储能电站项目正式奠基",
-    "url": "http://www.escn.com.cn/news/show-2344691.html",
-    "published": "2026-12-12 06:42:07.558874+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 24,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "江苏省常州市：破解锂电火灾“电毒火爆”，解码“新能源之都”的安全底气",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "title": "地方国资入场！山东临沂将建年产52万吨磷酸铁锂",
+  "summary": "据悉，项目主要建设52万吨/年磷酸铁锂装置及循环水、脱盐水、空分空压装置、消防水站、事故及初期雨水池、办公楼、区域变配电所、变电站等辅助设施。",
   "category": "battery",
   "sources": [
+   "电池网"
+  ],
+  "known_time": false,
+  "lead_url": "https://www.itdcw.com/news/focus/121215a922026.html",
+  "items": [
+   {
+    "title": "地方国资入场！山东临沂将建年产52万吨磷酸铁锂",
+    "url": "https://www.itdcw.com/news/focus/121215a922026.html",
+    "published": "2026-12-13 09:14:47.431226+00:00",
+    "summary": "据悉，项目主要建设52万吨/年磷酸铁锂装置及循环水、脱盐水、空分空压装置、消防水站、事故及初期雨水池、办公楼、区域变配电所、变电站等辅助设施。",
+    "source_id": "itdcw",
+    "source": "电池网",
+    "tier": "T2",
+    "category_hint": "battery",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 12,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "配置160个储能电池舱！内蒙古乌海800MWh储能项",
+  "summary": "原文未提供摘要，点击标题查看电池网原文。",
+  "category": "storage",
+  "sources": [
+   "电池网"
+  ],
+  "known_time": false,
+  "lead_url": "https://www.itdcw.com/news/qiye/121315b132026.html",
+  "items": [
+   {
+    "title": "配置160个储能电池舱！内蒙古乌海800MWh储能项",
+    "url": "https://www.itdcw.com/news/qiye/121315b132026.html",
+    "published": "2026-12-12 20:14:47.431226+00:00",
+    "summary": "",
+    "source_id": "itdcw",
+    "source": "电池网",
+    "tier": "T2",
+    "category_hint": "battery",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 51,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "长时储能“超级蓄电池”赋能海岛电网安全运行",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344667.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344349.html",
   "items": [
    {
-    "title": "江苏省常州市：破解锂电火灾“电毒火爆”，解码“新能源之都”的安全底气",
-    "url": "http://www.escn.com.cn/news/show-2344667.html",
-    "published": "2026-12-12 06:22:07.558874+00:00",
+    "title": "长时储能“超级蓄电池”赋能海岛电网安全运行",
+    "url": "http://www.escn.com.cn/news/show-2344349.html",
+    "published": "2026-12-12 19:34:47.431226+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -1087,8 +692,37 @@
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 25,
+    "list_index": 53,
     "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.75,
+  "rank_score": 0.75,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+  "summary": "原文未提供摘要，点击标题查看IEEE Spectrum · Energy原文。",
+  "category": "grid",
+  "sources": [
+   "IEEE Spectrum · Energy"
+  ],
+  "known_time": true,
+  "lead_url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+  "items": [
+   {
+    "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+    "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+    "published": "2026-12-11 19:00:01+00:00",
+    "summary": "",
+    "source_id": "ieee-spectrum-energy",
+    "source": "IEEE Spectrum · Energy",
+    "tier": "T1.5",
+    "category_hint": "tech",
+    "region": "global",
+    "lang": "en",
+    "floor_filled": true
    }
   ]
  },
@@ -1126,26 +760,27 @@
   "rank_score": 0.5,
   "llm_score": null,
   "rank_final": null,
-  "title": "Podcast: Rivian autonomy, Lucid Gravity GT-S, Tesla-SpaceX merger fails, and more",
-  "summary": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Rivian…",
-  "category": "ev",
+  "title": "Residential solar is down in the US, but a rebound could be coming",
+  "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in…",
+  "category": "pv",
   "sources": [
-   "Electrek"
+   "Canary Media"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/podcast-rivian-autonomy-lucid-gravity-gt-s-tesla-spacex-merger-fails-and-more/",
+  "lead_url": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
   "items": [
    {
-    "title": "Podcast: Rivian autonomy, Lucid Gravity GT-S, Tesla-SpaceX merger fails, and more",
-    "url": "https://electrek.co/2026/12/11/podcast-rivian-autonomy-lucid-gravity-gt-s-tesla-spacex-merger-fails-and-more/",
-    "published": "2026-12-11 20:41:58+00:00",
-    "summary": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Rivian autonomy, our first drive in the Lucid Gravity GT-S, Tesla-SpaceX merger failing, and more. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
+    "title": "Residential solar is down in the US, but a rebound could be coming",
+    "url": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
+    "published": "2026-12-11 17:19:00+00:00",
+    "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in the U.S. The industry has faced challenge after challenge since the end of 2025, when the federal tax credit for residential solar installations met its…",
+    "source_id": "canary-media",
+    "source": "Canary Media",
     "tier": "T2",
-    "category_hint": "ev",
+    "category_hint": "general",
     "region": "global",
-    "lang": "en"
+    "lang": "en",
+    "floor_filled": true
    }
   ]
  },
@@ -1473,34 +1108,6 @@
     "infer_order": false,
     "list_index": 7,
     "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.4,
-  "rank_score": 0.4,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Navee NT5 Ultra X scooter $850 low ($1,150 off), Anker security devices 61% off, Yozma IN 10 Pro e-dirt bike low ends soon, more",
-  "summary": "Closing out this week’s collection of deals is the Navee Christmas EV Sale with up to 60% savings and two varying extra savings codes, like for the NT5 Ultra X…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/11/navee-nt5-ultra-x-scooter-anker-security-devices-yozma-in-10-pro-e-dirt-bike-more/",
-  "items": [
-   {
-    "title": "Navee NT5 Ultra X scooter $850 low ($1,150 off), Anker security devices 61% off, Yozma IN 10 Pro e-dirt bike low ends soon, more",
-    "url": "https://electrek.co/2026/12/11/navee-nt5-ultra-x-scooter-anker-security-devices-yozma-in-10-pro-e-dirt-bike-more/",
-    "published": "2026-12-11 19:00:00+00:00",
-    "summary": "Closing out this week’s collection of deals is the Navee Christmas EV Sale with up to 60% savings and two varying extra savings codes, like for the NT5 Ultra X Dual-Motor Performance Scooter at a new $850 low ($1,150 off), and more from $400. We’ve also got the Anker eufy Christmas Security Sale lineup with up to 61% seasonal savings and a bunch of top picks starting from $60. There’s also only five days left to grab the popular Yozma IN 10 Pro Electric Dirt Bike at our exclusive $1,472 low , alongside its counterpart models from $854, as well as the EcoFlow DELTA 3000 Gen4 3,072Wh Power Stati",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
    }
   ]
  }
