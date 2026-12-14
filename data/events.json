@@ -4,20 +4,78 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Here's The Subaru Trailseeker EV's Actual Highway Range",
-  "summary": "A YouTuber tested the Subaru Trailseeker on the highway at 70 mph. Here's how many miles it covered.",
+  "title": "内蒙古卓资县关于组织实施2026年第四季度一般工商业分布式光伏发电项目有关事宜的通知",
+  "summary": "卓资县发展和改革委员会发布通知，正式启动2026年第四季度一般工商业分布式光伏发电项目申报工作。依据国家及内蒙古自治区最新光伏管理政策，结合乌兰察布市下达的开发指标，本季度全县10千伏及以下电压等级可开发总装机容量为10228.19千瓦。项目须建于党政机关、学校、医院、工商业厂房等建筑物及其附属场所，单个项目容量不超过",
+  "category": "pv",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/14/50041171.html",
+  "items": [
+   {
+    "title": "内蒙古卓资县关于组织实施2026年第四季度一般工商业分布式光伏发电项目有关事宜的通知",
+    "url": "https://news.solarbe.com/202612/14/50041171.html",
+    "published": "2026-12-15 16:00:00+00:00",
+    "summary": "卓资县发展和改革委员会发布通知，正式启动2026年第四季度一般工商业分布式光伏发电项目申报工作。依据国家及内蒙古自治区最新光伏管理政策，结合乌兰察布市下达的开发指标，本季度全县10千伏及以下电压等级可开发总装机容量为10228.19千瓦。项目须建于党政机关、学校、医院、工商业厂房等建筑物及其附属场所，单个项目容量不超过",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 8
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Solar recycling looks to the next generation of PV technology",
+  "summary": "US recycler SPR is exploring solutions to prepare for the recycling challenges posed by emerging perovskite solar technologies.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/solar-recycling-looks-to-the-next-generation-of-pv-technology/",
+  "items": [
+   {
+    "title": "Solar recycling looks to the next generation of PV technology",
+    "url": "https://www.pv-tech.org/solar-recycling-looks-to-the-next-generation-of-pv-technology/",
+    "published": "2026-12-14 13:49:39+00:00",
+    "summary": "US recycler SPR is exploring solutions to prepare for the recycling challenges posed by emerging perovskite solar technologies.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "GM Wants To Keep Chinese Cars Out Of America. China Wants A Word",
+  "summary": "Just months after signing up for 20 more years in China, GM is pushing for a 15-year ban on Chinese cars at home.",
   "category": "ev",
   "sources": [
    "InsideEVs"
   ],
   "known_time": true,
-  "lead_url": "https://insideevs.com/news/818617/subaru-trailseeker-range-test-70mph/",
+  "lead_url": "https://insideevs.com/news/818735/gm-china-out-of-america/",
   "items": [
    {
-    "title": "Here's The Subaru Trailseeker EV's Actual Highway Range",
-    "url": "https://insideevs.com/news/818617/subaru-trailseeker-range-test-70mph/",
-    "published": "2026-12-13 12:00:00+00:00",
-    "summary": "A YouTuber tested the Subaru Trailseeker on the highway at 70 mph. Here's how many miles it covered.",
+    "title": "GM Wants To Keep Chinese Cars Out Of America. China Wants A Word",
+    "url": "https://insideevs.com/news/818735/gm-china-out-of-america/",
+    "published": "2026-12-14 13:06:45+00:00",
+    "summary": "Just months after signing up for 20 more years in China, GM is pushing for a 15-year ban on Chinese cars at home.",
     "source_id": "insideevs",
     "source": "InsideEVs",
     "tier": "T2",
@@ -32,20 +90,48 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-  "summary": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from…",
+  "title": "LONGi’s Hi-MO X12 breaks with conventional module design to increase power and efficiency",
+  "summary": "With its new Hi-MO X12 series, LONGi has redesigned two fundamental elements of solar module architecture, delivering up to 20W of additional power.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/longi-himox12-modules-increase-power-efficiency/",
+  "items": [
+   {
+    "title": "LONGi’s Hi-MO X12 breaks with conventional module design to increase power and efficiency",
+    "url": "https://www.pv-tech.org/longi-himox12-modules-increase-power-efficiency/",
+    "published": "2026-12-14 13:00:36+00:00",
+    "summary": "With its new Hi-MO X12 series, LONGi has redesigned two fundamental elements of solar module architecture, delivering up to 20W of additional power.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Diesel’s dire days continue as Toyota electric workhorse heads down under",
+  "summary": "It just gets worse and worse for diesel as Toyota’s electric workhorse heads down under. Australian mining giant Fortescue announced a plan to replace up to…",
   "category": "ev",
   "sources": [
    "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+  "lead_url": "https://electrek.co/2026/12/14/diesels-dire-days-continue-as-toyota-electric-workhorse-heads-down-under/",
   "items": [
    {
-    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-    "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
-    "published": "2026-12-12 17:23:07+00:00",
-    "summary": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission motors! more…",
+    "title": "Diesel’s dire days continue as Toyota electric workhorse heads down under",
+    "url": "https://electrek.co/2026/12/14/diesels-dire-days-continue-as-toyota-electric-workhorse-heads-down-under/",
+    "published": "2026-12-14 12:53:52+00:00",
+    "summary": "It just gets worse and worse for diesel as Toyota’s electric workhorse heads down under. Australian mining giant Fortescue announced a plan to replace up to 1,000 diesel pickups with electric Hilux models at its giant Pilbara iron ore mines in Western Australia. more…",
     "source_id": "electrek",
     "source": "Electrek",
     "tier": "T2",
@@ -60,24 +146,24 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
-  "summary": "This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global…",
-  "category": "ev",
+  "title": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
+  "summary": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment.",
+  "category": "storage",
   "sources": [
-   "Electrek"
+   "Energy-Storage.News"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+  "lead_url": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/",
   "items": [
    {
-    "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
-    "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
-    "published": "2026-12-12 15:18:49+00:00",
-    "summary": "This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global expansion of the startup EV brand as it eyes its next million ! more…",
-    "source_id": "electrek",
-    "source": "Electrek",
+    "title": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
+    "url": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/",
+    "published": "2026-12-14 12:00:12+00:00",
+    "summary": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment.",
+    "source_id": "energy-storage-news",
+    "source": "Energy-Storage.News",
     "tier": "T2",
-    "category_hint": "ev",
+    "category_hint": "storage",
     "region": "global",
     "lang": "en"
    }
@@ -88,54 +174,572 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
-  "summary": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days of operation over the last…",
-  "category": "wind",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
-  "items": [
-   {
-    "title": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
-    "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
-    "published": "2026-12-12 13:47:24+00:00",
-    "summary": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days of operation over the last twelve months. That works out to 206,760 miles at 1,223 km (760 miles) per trip, or more than eight full trips around the Earth … and it’s still rolling. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Nobody Can Agree On What A Robotaxi Should Look Like",
-  "summary": "Tesla, Zoox, Waymo, and now Rivian all have different ideas of what the driverless future should look like.",
+  "title": "The Fiat Topolino’s Doors May Open While Driving, And There’s No Fix Yet",
+  "summary": "Fiat has recalled certain 2026 Topolino EVs sold in the U.S., but it doesn’t know how to fix the problem yet.",
   "category": "ev",
   "sources": [
    "InsideEVs"
   ],
   "known_time": true,
-  "lead_url": "https://insideevs.com/news/818619/what-should-a-robotaxi-look-like/",
+  "lead_url": "https://insideevs.com/news/818738/fiat-topolino-2026-recall-door-open/",
   "items": [
    {
-    "title": "Nobody Can Agree On What A Robotaxi Should Look Like",
-    "url": "https://insideevs.com/news/818619/what-should-a-robotaxi-look-like/",
-    "published": "2026-12-12 13:30:00+00:00",
-    "summary": "Tesla, Zoox, Waymo, and now Rivian all have different ideas of what the driverless future should look like.",
+    "title": "The Fiat Topolino’s Doors May Open While Driving, And There’s No Fix Yet",
+    "url": "https://insideevs.com/news/818738/fiat-topolino-2026-recall-door-open/",
+    "published": "2026-12-14 11:59:32+00:00",
+    "summary": "Fiat has recalled certain 2026 Topolino EVs sold in the U.S., but it doesn’t know how to fix the problem yet.",
     "source_id": "insideevs",
     "source": "InsideEVs",
     "tier": "T2",
     "category_hint": "ev",
     "region": "global",
     "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
+  "summary": "Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries could shape India's BESS future.",
+  "category": "storage",
+  "sources": [
+   "Energy-Storage.News"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/",
+  "items": [
+   {
+    "title": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
+    "url": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/",
+    "published": "2026-12-14 11:51:06+00:00",
+    "summary": "Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries could shape India's BESS future.",
+    "source_id": "energy-storage-news",
+    "source": "Energy-Storage.News",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Rystad Energy forecasts ‘return to growth’ for solar PV in 2027 and end of ‘duck curve’",
+  "summary": "Energy consultancy Rystad Energy expects 467GW of new solar PV capacity additions in 2027, a “return to growth” of 4% after 2026 saw a market contraction.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/rystad-energy-forecasts-return-growth-pv-2027-end-of-duck-curve/",
+  "items": [
+   {
+    "title": "Rystad Energy forecasts ‘return to growth’ for solar PV in 2027 and end of ‘duck curve’",
+    "url": "https://www.pv-tech.org/rystad-energy-forecasts-return-growth-pv-2027-end-of-duck-curve/",
+    "published": "2026-12-14 11:36:49+00:00",
+    "summary": "Energy consultancy Rystad Energy expects 467GW of new solar PV capacity additions in 2027, a “return to growth” of 4% after 2026 saw a market contraction.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Solaer secures up to US$215 million for European renewables portfolio",
+  "summary": "Israeli IPP Solaer has secured up to US$215 million from Phoenix to finance European renewables and storage projects.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/solaer-secures-up-to-us215-million-for-european-renewables-portfolio/",
+  "items": [
+   {
+    "title": "Solaer secures up to US$215 million for European renewables portfolio",
+    "url": "https://www.pv-tech.org/solaer-secures-up-to-us215-million-for-european-renewables-portfolio/",
+    "published": "2026-12-14 11:27:44+00:00",
+    "summary": "Israeli IPP Solaer has secured up to US$215 million from Phoenix to finance European renewables and storage projects.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "From bifacial to perovskite: SPR targets US solar recycling growth",
+  "summary": "Brett Henderson, the CEO of US-based PV recycling outfit SPR, discusses the company's expansion, future demand and advanced recovery technologies.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/bifacial-perovskite-spr-targets-us-solar-recycling-growth/",
+  "items": [
+   {
+    "title": "From bifacial to perovskite: SPR targets US solar recycling growth",
+    "url": "https://www.pv-tech.org/bifacial-perovskite-spr-targets-us-solar-recycling-growth/",
+    "published": "2026-12-14 11:00:04+00:00",
+    "summary": "Brett Henderson, the CEO of US-based PV recycling outfit SPR, discusses the company's expansion, future demand and advanced recovery technologies.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "European Energy secures US$195 million for 323MW Danish solar-plus-storage portfolio",
+  "summary": "Danish IPP European Energy has secured US$195 million in financing for a 323MW solar portfolio and planned 87MW/351MWh BESS.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/european-energy-secures-us195-million-for-323mw-danish-solar-plus-storage-portfolio/",
+  "items": [
+   {
+    "title": "European Energy secures US$195 million for 323MW Danish solar-plus-storage portfolio",
+    "url": "https://www.pv-tech.org/european-energy-secures-us195-million-for-323mw-danish-solar-plus-storage-portfolio/",
+    "published": "2026-12-14 10:54:49+00:00",
+    "summary": "Danish IPP European Energy has secured US$195 million in financing for a 323MW solar portfolio and planned 87MW/351MWh BESS.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Tesla Model 3 And Model Y Score Worst In Germany’s Rigorous TÜV Inspection",
+  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list/",
+  "items": [
+   {
+    "title": "Tesla Model 3 And Model Y Score Worst In Germany’s Rigorous TÜV Inspection",
+    "url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list/",
+    "published": "2026-12-14 10:20:12+00:00",
+    "summary": "",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "What utilities must balance in the year ahead",
+  "summary": "The trends shaping Energy & Utilities in 2027.",
+  "category": "grid",
+  "sources": [
+   "Utility Dive"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+  "items": [
+   {
+    "title": "What utilities must balance in the year ahead",
+    "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+    "published": "2026-12-14 10:00:00+00:00",
+    "summary": "The trends shaping Energy & Utilities in 2027.",
+    "source_id": "utility-dive",
+    "source": "Utility Dive",
+    "tier": "T2",
+    "category_hint": "grid",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
+  "summary": "原文未提供摘要，点击标题查看Utility Dive原文。",
+  "category": "grid",
+  "sources": [
+   "Utility Dive"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
+  "items": [
+   {
+    "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
+    "url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
+    "published": "2026-12-14 10:00:00+00:00",
+    "summary": "",
+    "source_id": "utility-dive",
+    "source": "Utility Dive",
+    "tier": "T2",
+    "category_hint": "grid",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Lucid Is Recalling Over 27,000 Air EVs Over Faulty Passenger Airbags",
+  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/818686/lucid-air-airbag-recall/",
+  "items": [
+   {
+    "title": "Lucid Is Recalling Over 27,000 Air EVs Over Faulty Passenger Airbags",
+    "url": "https://insideevs.com/news/818686/lucid-air-airbag-recall/",
+    "published": "2026-12-14 09:02:18+00:00",
+    "summary": "",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities",
+  "summary": "Energy-Storage.news proudly presents our sponsored webinar with Trina Storage, 'The next generation of BESS: From integrated storage solutions to grid-forming…",
+  "category": "storage",
+  "sources": [
+   "Energy-Storage.News"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.energy-storage.news/video-the-next-generation-of-bess-from-integrated-storage-solutions-to-grid-forming-capabilities/",
+  "items": [
+   {
+    "title": "VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities",
+    "url": "https://www.energy-storage.news/video-the-next-generation-of-bess-from-integrated-storage-solutions-to-grid-forming-capabilities/",
+    "published": "2026-12-14 09:01:31+00:00",
+    "summary": "Energy-Storage.news proudly presents our sponsored webinar with Trina Storage, 'The next generation of BESS: From integrated storage solutions to grid-forming capabilities.'",
+    "source_id": "energy-storage-news",
+    "source": "Energy-Storage.News",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Pennsylvania Dems unveil a 100-day plan for clean, affordable energy",
+  "summary": "原文未提供摘要，点击标题查看Canary Media原文。",
+  "category": "general",
+  "sources": [
+   "Canary Media"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.canarymedia.com/articles/clean-energy/pennsylvania-dems-unveil-a-100-day-plan-for-clean-affordable-energy",
+  "items": [
+   {
+    "title": "Pennsylvania Dems unveil a 100-day plan for clean, affordable energy",
+    "url": "https://www.canarymedia.com/articles/clean-energy/pennsylvania-dems-unveil-a-100-day-plan-for-clean-affordable-energy",
+    "published": "2026-12-14 08:30:00+00:00",
+    "summary": "",
+    "source_id": "canary-media",
+    "source": "Canary Media",
+    "tier": "T2",
+    "category_hint": "general",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Floating solar is on the rise on Ohio reservoirs",
+  "summary": "It’s not easy to build a new solar installation in Ohio, but one form of photovoltaics is faring better than the rest: floating solar. Ohio’s floating solar…",
+  "category": "pv",
+  "sources": [
+   "Canary Media"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.canarymedia.com/articles/solar/floating-solar-ohio-reservoirs",
+  "items": [
+   {
+    "title": "Floating solar is on the rise on Ohio reservoirs",
+    "url": "https://www.canarymedia.com/articles/solar/floating-solar-ohio-reservoirs",
+    "published": "2026-12-14 08:30:00+00:00",
+    "summary": "It’s not easy to build a new solar installation in Ohio, but one form of photovoltaics is faring better than the rest: floating solar. Ohio’s floating solar capacity has grown fivefold this year. Meanwhile, the state continues to hobble utility-scale solar with onerous permitting requirements while fossil-fueled…",
+    "source_id": "canary-media",
+    "source": "Canary Media",
+    "tier": "T2",
+    "category_hint": "general",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "光伏装机持续增长，电网到底需要什么样的逆变器？",
+  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
+  "category": "pv",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/14/50041115.html",
+  "items": [
+   {
+    "title": "光伏装机持续增长，电网到底需要什么样的逆变器？",
+    "url": "https://news.solarbe.com/202612/14/50041115.html",
+    "published": "2026-12-14 04:00:00+00:00",
+    "summary": "",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 32
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "布局绿氢全产业链！广东印发能源发展“十五五”规划",
+  "summary": "2026年12月10日，广东省发展改革委、广东省能源局在官网挂网发布《广东省能源发展“十五五”规划》，规划多处部署绿色氢能、绿氢、绿色氢氨醇相关任务。",
+  "category": "hydrogen",
+  "sources": [
+   "索比氢能网"
+  ],
+  "known_time": true,
+  "lead_url": "https://h2.solarbe.com/news/20261214/50041150.html",
+  "items": [
+   {
+    "title": "布局绿氢全产业链！广东印发能源发展“十五五”规划",
+    "url": "https://h2.solarbe.com/news/20261214/50041150.html",
+    "published": "2026-12-14 02:25:00+00:00",
+    "summary": "2026年12月10日，广东省发展改革委、广东省能源局在官网挂网发布《广东省能源发展“十五五”规划》，规划多处部署绿色氢能、绿氢、绿色氢氨醇相关任务。",
+    "source_id": "solarbe-h2",
+    "source": "索比氢能网",
+    "tier": "T2",
+    "category_hint": "hydrogen",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 0
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "四川广元发布氢能产业中长期发展规划，公开征求意见！",
+  "summary": "12月10日，广元市经济和信息化局发布《广元市氢能产业发展中长期规划（2026—2035年）（征求意见稿）》，面向社会公开征求意见，征求意见期为12月10日至16日。",
+  "category": "policy",
+  "sources": [
+   "索比氢能网"
+  ],
+  "known_time": true,
+  "lead_url": "https://h2.solarbe.com/news/20261214/50041148.html",
+  "items": [
+   {
+    "title": "四川广元发布氢能产业中长期发展规划，公开征求意见！",
+    "url": "https://h2.solarbe.com/news/20261214/50041148.html",
+    "published": "2026-12-14 02:23:00+00:00",
+    "summary": "12月10日，广元市经济和信息化局发布《广元市氢能产业发展中长期规划（2026—2035年）（征求意见稿）》，面向社会公开征求意见，征求意见期为12月10日至16日。",
+    "source_id": "solarbe-h2",
+    "source": "索比氢能网",
+    "tier": "T2",
+    "category_hint": "hydrogen",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 7
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "招标动态｜大唐布局甘肃白银，风光耦合离网制氢示范项目启动可研服务采购",
+  "summary": "12月10日，中国电建集团成都勘测设计研究院有限公司发布采购公告，就大唐甘肃风光耦合离网制氢示范项目可行性研究报告编制技术服务、离网微电网专题分析技术服务进行公开采购，项目资金已经落实。",
+  "category": "grid",
+  "sources": [
+   "索比氢能网"
+  ],
+  "known_time": true,
+  "lead_url": "https://h2.solarbe.com/news/20261214/50041147.html",
+  "items": [
+   {
+    "title": "招标动态｜大唐布局甘肃白银，风光耦合离网制氢示范项目启动可研服务采购",
+    "url": "https://h2.solarbe.com/news/20261214/50041147.html",
+    "published": "2026-12-14 02:22:00+00:00",
+    "summary": "12月10日，中国电建集团成都勘测设计研究院有限公司发布采购公告，就大唐甘肃风光耦合离网制氢示范项目可行性研究报告编制技术服务、离网微电网专题分析技术服务进行公开采购，项目资金已经落实。",
+    "source_id": "solarbe-h2",
+    "source": "索比氢能网",
+    "tier": "T2",
+    "category_hint": "hydrogen",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 8
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "河南省印发集中式新能源发电企业集中报价实施方案",
+  "summary": "为贯彻落实《电力市场运行基本规则》(中华人民共和国国家发展和改革委员会2024年第20号令)、《国家发展改革委国家能源局关于优化集中式新能源发电企业市场报价的通知(试行)》(发改能源〔2025〕1476号)有关要求，规范组织集中式新能源发电企业开展集中报价工作，明确工作流程及工作要求，特制定本方案。",
+  "category": "grid",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/14/50041176.html",
+  "items": [
+   {
+    "title": "河南省印发集中式新能源发电企业集中报价实施方案",
+    "url": "https://news.solarbe.com/202612/14/50041176.html",
+    "published": "2026-12-13 16:00:00+00:00",
+    "summary": "为贯彻落实《电力市场运行基本规则》(中华人民共和国国家发展和改革委员会2024年第20号令)、《国家发展改革委国家能源局关于优化集中式新能源发电企业市场报价的通知(试行)》(发改能源〔2025〕1476号)有关要求，规范组织集中式新能源发电企业开展集中报价工作，明确工作流程及工作要求，特制定本方案。",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 7
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "福建可再生能源电力消纳和消费工作方案（暂行）正式发布",
+  "summary": "福建省发改委于12月14日发布《福建省可再生能源电力消纳和消费工作方案（暂行）》，旨在落实国家可再生能源消纳责任权重制度，保障全省绿色电力发展目标。方案明确：2026年全省总量消纳责任权重目标为22.4%（约束性指标），非水可再生能源为14.0%，其中省电力公司承担较高权重（总量43.6%、非水20.2%），其他市场主",
+  "category": "policy",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/14/50041164.html",
+  "items": [
+   {
+    "title": "福建可再生能源电力消纳和消费工作方案（暂行）正式发布",
+    "url": "https://news.solarbe.com/202612/14/50041164.html",
+    "published": "2026-12-13 16:00:00+00:00",
+    "summary": "福建省发改委于12月14日发布《福建省可再生能源电力消纳和消费工作方案（暂行）》，旨在落实国家可再生能源消纳责任权重制度，保障全省绿色电力发展目标。方案明确：2026年全省总量消纳责任权重目标为22.4%（约束性指标），非水可再生能源为14.0%，其中省电力公司承担较高权重（总量43.6%、非水20.2%），其他市场主",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 9
+   }
+  ]
+ },
+ {
+  "heat": 1.0,
+  "rank_score": 1.0,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "高景太阳能亮相2026光伏行业年度大会：以品质与韧性，共筑高质量新生态",
+  "summary": "2026光伏行业年度大会在宜宾举行，高景太阳能携210单晶方棒、N型G12-R/M10硅片、24.8%高效GBC组件亮相；蒋鹏深度解析穿越周期底层逻辑，孙彬、孟凡静参与行业质量提升行动，彰显高景“良工造物、光尽其能”的高质量发展实践。",
+  "category": "pv",
+  "sources": [
+   "索比光伏网"
+  ],
+  "known_time": true,
+  "lead_url": "https://news.solarbe.com/202612/14/50041127.html",
+  "items": [
+   {
+    "title": "高景太阳能亮相2026光伏行业年度大会：以品质与韧性，共筑高质量新生态",
+    "url": "https://news.solarbe.com/202612/14/50041127.html",
+    "published": "2026-12-13 16:00:00+00:00",
+    "summary": "2026光伏行业年度大会在宜宾举行，高景太阳能携210单晶方棒、N型G12-R/M10硅片、24.8%高效GBC组件亮相；蒋鹏深度解析穿越周期底层逻辑，孙彬、孟凡静参与行业质量提升行动，彰显高景“良工造物、光尽其能”的高质量发展实践。",
+    "source_id": "solarbe-pv",
+    "source": "索比光伏网",
+    "tier": "T2",
+    "category_hint": "pv",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 17
    }
   ]
  },
@@ -237,19 +841,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "重磅政策解读||新型储能管理规则之变局",
+  "title": "德业宁波工厂火灾之后，重看储能制造的安全账！",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344703.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344781.html",
   "items": [
    {
-    "title": "重磅政策解读||新型储能管理规则之变局",
-    "url": "http://www.escn.com.cn/news/show-2344703.html",
-    "published": "2026-12-13 13:14:47.431226+00:00",
+    "title": "德业宁波工厂火灾之后，重看储能制造的安全账！",
+    "url": "http://www.escn.com.cn/news/show-2344781.html",
+    "published": "2026-12-14 13:55:06.947861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -268,19 +872,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "一周投资热点】鹏程无限/海四达电池产能大扩充！",
+  "title": "注册资本1亿元！山东济宁兖州国资新设能源公司",
   "summary": "原文未提供摘要，点击标题查看电池网原文。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121315b142026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/121415b302026.html",
   "items": [
    {
-    "title": "一周投资热点】鹏程无限/海四达电池产能大扩充！",
-    "url": "https://www.itdcw.com/news/focus/121315b142026.html",
-    "published": "2026-12-13 13:14:47.431226+00:00",
+    "title": "注册资本1亿元！山东济宁兖州国资新设能源公司",
+    "url": "https://www.itdcw.com/news/focus/121415b302026.html",
+    "published": "2026-12-14 13:55:06.947861+00:00",
     "summary": "",
     "source_id": "itdcw",
     "source": "电池网",
@@ -299,20 +903,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "岚图汽车换帅！卢放出面回应辞任董事长一事",
-  "summary": "经岚图汽车董事会审议通过，执行董事蒋焘获选举为董事会董事长，自2026年12月11日生效。",
+  "title": "GWh级以上！太蓝新能源湖北潜江固态电池生产基地正",
+  "summary": "作为国内首批面向低空、具身智能等高附加值场景的固态电池产线，基地依托工业AI赋能的柔性制造体系，兼顾标准化量产与定制化开发能力。全产线实现切叠一体集成工艺，保障电芯一致性与高能量密度同步落地。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121315b162026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/121415b292026.html",
   "items": [
    {
-    "title": "岚图汽车换帅！卢放出面回应辞任董事长一事",
-    "url": "https://www.itdcw.com/news/focus/121315b162026.html",
-    "published": "2026-12-13 12:54:47.431226+00:00",
-    "summary": "经岚图汽车董事会审议通过，执行董事蒋焘获选举为董事会董事长，自2026年12月11日生效。",
+    "title": "GWh级以上！太蓝新能源湖北潜江固态电池生产基地正",
+    "url": "https://www.itdcw.com/news/focus/121415b292026.html",
+    "published": "2026-12-14 13:35:06.947861+00:00",
+    "summary": "作为国内首批面向低空、具身智能等高附加值场景的固态电池产线，基地依托工业AI赋能的柔性制造体系，兼顾标准化量产与定制化开发能力。全产线实现切叠一体集成工艺，保障电芯一致性与高能量密度同步落地。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -330,20 +934,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "59.4亿元！湖南宁乡42.6GWh钠电池项目签约动工",
-  "summary": "据当地媒体报道，该项目总投资59.4亿元，规划用地770亩，总产能42.6GWh钠离子电池，分两期建设，其中，一期布局10条电芯产线，同步建设总部与研发中心；二期规划12条电芯产线、6条系统组装线。",
-  "category": "storage",
+  "title": "海外业务规模进一步扩大 华霆动力累计出货超",
+  "summary": "从最初的三套到第一个百万，华霆用了十二年，第二个百万用了两年四个月，第三个百万用了21个月。见证了公司从技术积累到“经验规模化”，再到多元化业务拓展的历程。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121315b0R026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121415b342026.html",
   "items": [
    {
-    "title": "59.4亿元！湖南宁乡42.6GWh钠电池项目签约动工",
-    "url": "https://www.itdcw.com/news/focus/121315b0R026.html",
-    "published": "2026-12-13 12:14:47.431226+00:00",
-    "summary": "据当地媒体报道，该项目总投资59.4亿元，规划用地770亩，总产能42.6GWh钠离子电池，分两期建设，其中，一期布局10条电芯产线，同步建设总部与研发中心；二期规划12条电芯产线、6条系统组装线。",
+    "title": "海外业务规模进一步扩大 华霆动力累计出货超",
+    "url": "https://www.itdcw.com/news/qiye/121415b342026.html",
+    "published": "2026-12-14 12:55:06.947861+00:00",
+    "summary": "从最初的三套到第一个百万，华霆用了十二年，第二个百万用了两年四个月，第三个百万用了21个月。见证了公司从技术积累到“经验规模化”，再到多元化业务拓展的历程。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -361,20 +965,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "总投资5.8亿元！广东江门一独立储能项目开工",
-  "summary": "本景储能项目计划投资5.8亿元，主要采用国内先进的储能系统及电气设备，建设200MW/400MWh电网侧独立储能电站，用于电网调频调峰。",
-  "category": "storage",
+  "title": "宁德时代旗下一厦门公司增资至17亿元",
+  "summary": "股权穿透显示，该公司由宁德时代旗下时代骐骥新能源科技（深圳）有限公司全资持股。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121315b102026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/121415b322026.html",
   "items": [
    {
-    "title": "总投资5.8亿元！广东江门一独立储能项目开工",
-    "url": "https://www.itdcw.com/news/qiye/121315b102026.html",
-    "published": "2026-12-13 11:54:47.431226+00:00",
-    "summary": "本景储能项目计划投资5.8亿元，主要采用国内先进的储能系统及电气设备，建设200MW/400MWh电网侧独立储能电站，用于电网调频调峰。",
+    "title": "宁德时代旗下一厦门公司增资至17亿元",
+    "url": "https://www.itdcw.com/news/focus/121415b322026.html",
+    "published": "2026-12-14 12:35:06.947861+00:00",
+    "summary": "股权穿透显示，该公司由宁德时代旗下时代骐骥新能源科技（深圳）有限公司全资持股。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -392,20 +996,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "总投资20.73亿元！四川天府新区6GWh钠电项目完工",
-  "summary": "该项目总投资20.73亿元，占地面积198.3亩，建筑面积10.3万平方米，规划钠电产能6GWh，预计明年6月底正式投产，投产后年均营收预计将达20亿元。",
-  "category": "storage",
+  "title": "电池巨头“上天”！宁德时代/中创新航/国轩高科",
+  "summary": "近日，宁德时代、中创新航、国轩高科、欣旺达、正力新能等多家锂电池头部公司披露航空级电池布局进展，通过独家供应或定点合作提前卡位，部分公司已实现航空电池系统的量产下线或交付。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121315b012026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/121415b262026.html",
   "items": [
    {
-    "title": "总投资20.73亿元！四川天府新区6GWh钠电项目完工",
-    "url": "https://www.itdcw.com/news/focus/121315b012026.html",
-    "published": "2026-12-13 11:34:47.431226+00:00",
-    "summary": "该项目总投资20.73亿元，占地面积198.3亩，建筑面积10.3万平方米，规划钠电产能6GWh，预计明年6月底正式投产，投产后年均营收预计将达20亿元。",
+    "title": "电池巨头“上天”！宁德时代/中创新航/国轩高科",
+    "url": "https://www.itdcw.com/news/focus/121415b262026.html",
+    "published": "2026-12-14 12:15:06.947861+00:00",
+    "summary": "近日，宁德时代、中创新航、国轩高科、欣旺达、正力新能等多家锂电池头部公司披露航空级电池布局进展，通过独家供应或定点合作提前卡位，部分公司已实现航空电池系统的量产下线或交付。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -423,20 +1027,51 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "长城汽车收到超40亿海外税收政策补贴 海外累计",
-  "summary": "长城汽车已收到海外税收政策补贴约人民币41.74亿元，占公司最近一期经审计的归母净利润的42.31%。",
+  "title": "今日行业动态｜国家能源局就新型储能项目管理规范征求意见，海辰储能发布10MWh长时储能舱",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344775.html",
+  "items": [
+   {
+    "title": "今日行业动态｜国家能源局就新型储能项目管理规范征求意见，海辰储能发布10MWh长时储能舱",
+    "url": "http://www.escn.com.cn/news/show-2344775.html",
+    "published": "2026-12-14 11:55:06.947861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 6,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "峰值产能达1.2GWh！太蓝新能源湖北潜江基地正式",
+  "summary": "产能布局方面，太蓝新能源已形成“四地一中心”的产业布局，规划总产能超15GWh。其中，湖北潜江生产基地峰值产能达1.2GWh，建设之初按照兼容全固态的工艺要求进行设计，为全固态从验证走向规模化制造预留完整能力。",
   "category": "policy",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121315b022026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121415b242026.html",
   "items": [
    {
-    "title": "长城汽车收到超40亿海外税收政策补贴 海外累计",
-    "url": "https://www.itdcw.com/news/qiye/121315b022026.html",
-    "published": "2026-12-13 11:14:47.431226+00:00",
-    "summary": "长城汽车已收到海外税收政策补贴约人民币41.74亿元，占公司最近一期经审计的归母净利润的42.31%。",
+    "title": "峰值产能达1.2GWh！太蓝新能源湖北潜江基地正式",
+    "url": "https://www.itdcw.com/news/qiye/121415b242026.html",
+    "published": "2026-12-14 11:55:06.947861+00:00",
+    "summary": "产能布局方面，太蓝新能源已形成“四地一中心”的产业布局，规划总产能超15GWh。其中，湖北潜江生产基地峰值产能达1.2GWh，建设之初按照兼容全固态的工艺要求进行设计，为全固态从验证走向规模化制造预留完整能力。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -454,20 +1089,51 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "锂业巨头入局电池回收！拟6000万元认购天奇金泰",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "battery",
+  "title": "今日招中标动态｜中建三局0.986元/Wh居首 新疆伽师200MW/800MWh储能EPC重招候选人公示",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344769.html",
+  "items": [
+   {
+    "title": "今日招中标动态｜中建三局0.986元/Wh居首 新疆伽师200MW/800MWh储能EPC重招候选人公示",
+    "url": "http://www.escn.com.cn/news/show-2344769.html",
+    "published": "2026-12-14 11:35:06.947861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 7,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "年出货破1亿支！宁福新能源40系列大圆柱电池再",
+  "summary": "继今年7月宁福新能源全系列大圆柱电池累计出货突破2亿支之后，公司在大圆柱赛道上树立的又一座里程碑，也是2026年大圆柱电池行业为数不多的单产品年出货破亿案例之一。",
+  "category": "tech",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121315b042026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121415b222026.html",
   "items": [
    {
-    "title": "锂业巨头入局电池回收！拟6000万元认购天奇金泰",
-    "url": "https://www.itdcw.com/news/qiye/121315b042026.html",
-    "published": "2026-12-13 10:54:47.431226+00:00",
-    "summary": "",
+    "title": "年出货破1亿支！宁福新能源40系列大圆柱电池再",
+    "url": "https://www.itdcw.com/news/qiye/121415b222026.html",
+    "published": "2026-12-14 11:35:06.947861+00:00",
+    "summary": "继今年7月宁福新能源全系列大圆柱电池累计出货突破2亿支之后，公司在大圆柱赛道上树立的又一座里程碑，也是2026年大圆柱电池行业为数不多的单产品年出货破亿案例之一。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -485,20 +1151,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "复单看产线：利元亨再获头部电池客户固态电池",
-  "summary": "利元亨已与多家行业头部企业合作交付固态电池设备，能够适配客户具体工艺路线和工序要求，并提供定制化整线装备方案。",
+  "title": "贾跃亭正式放弃造车！法拉第未来计划出售整车",
+  "summary": "法拉第未来已正式签约某美国投行，面向全球发出整车业务及资产公开竞争性出售的邀请函，目前已有数家公司表达兴趣。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121315b062026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121415b202026.html",
   "items": [
    {
-    "title": "复单看产线：利元亨再获头部电池客户固态电池",
-    "url": "https://www.itdcw.com/news/qiye/121315b062026.html",
-    "published": "2026-12-13 10:14:47.431226+00:00",
-    "summary": "利元亨已与多家行业头部企业合作交付固态电池设备，能够适配客户具体工艺路线和工序要求，并提供定制化整线装备方案。",
+    "title": "贾跃亭正式放弃造车！法拉第未来计划出售整车",
+    "url": "https://www.itdcw.com/news/qiye/121415b202026.html",
+    "published": "2026-12-14 10:55:06.947861+00:00",
+    "summary": "法拉第未来已正式签约某美国投行，面向全球发出整车业务及资产公开竞争性出售的邀请函，目前已有数家公司表达兴趣。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -516,19 +1182,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
+  "title": "2027 广东电力市场关键机制全解读",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "category": "grid",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344720.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344947.html",
   "items": [
    {
-    "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
-    "url": "http://www.escn.com.cn/news/show-2344720.html",
-    "published": "2026-12-13 09:54:47.431226+00:00",
+    "title": "2027 广东电力市场关键机制全解读",
+    "url": "http://www.escn.com.cn/news/show-2344947.html",
+    "published": "2026-12-14 10:35:06.947861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -547,19 +1213,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "首个乡镇级可动态重构全绿电“1+N”微电网群全面投运",
+  "title": "GWh级790Ah大电芯项目并网，远景新一代储能规模化交付迈上新台阶",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "grid",
+  "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344714.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344940.html",
   "items": [
    {
-    "title": "首个乡镇级可动态重构全绿电“1+N”微电网群全面投运",
-    "url": "http://www.escn.com.cn/news/show-2344714.html",
-    "published": "2026-12-13 09:34:47.431226+00:00",
+    "title": "GWh级790Ah大电芯项目并网，远景新一代储能规模化交付迈上新台阶",
+    "url": "http://www.escn.com.cn/news/show-2344940.html",
+    "published": "2026-12-14 10:15:06.947861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -578,19 +1244,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "一图了解冠隆电力130K系列模块化储能变流器",
+  "title": "120MW/240MWh！浙江省平湖独山港电网侧储能项目成功并网",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344709.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344933.html",
   "items": [
    {
-    "title": "一图了解冠隆电力130K系列模块化储能变流器",
-    "url": "http://www.escn.com.cn/news/show-2344709.html",
-    "published": "2026-12-13 09:14:47.431226+00:00",
+    "title": "120MW/240MWh！浙江省平湖独山港电网侧储能项目成功并网",
+    "url": "http://www.escn.com.cn/news/show-2344933.html",
+    "published": "2026-12-14 09:55:06.947861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -609,50 +1275,50 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "地方国资入场！山东临沂将建年产52万吨磷酸铁锂",
-  "summary": "据悉，项目主要建设52万吨/年磷酸铁锂装置及循环水、脱盐水、空分空压装置、消防水站、事故及初期雨水池、办公楼、区域变配电所、变电站等辅助设施。",
+  "title": "《辽宁省发展改革委关于做好电网侧独立新型储能项目清单管理的通知（征求意见稿）》发布",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344924.html",
+  "items": [
+   {
+    "title": "《辽宁省发展改革委关于做好电网侧独立新型储能项目清单管理的通知（征求意见稿）》发布",
+    "url": "http://www.escn.com.cn/news/show-2344924.html",
+    "published": "2026-12-14 09:35:06.947861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 13,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "容百科技白厚善出席波中CEO圆桌会议 助力欧洲新",
+  "summary": "原文未提供摘要，点击标题查看电池网原文。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/121215a922026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/121315b092026.html",
   "items": [
    {
-    "title": "地方国资入场！山东临沂将建年产52万吨磷酸铁锂",
-    "url": "https://www.itdcw.com/news/focus/121215a922026.html",
-    "published": "2026-12-13 09:14:47.431226+00:00",
-    "summary": "据悉，项目主要建设52万吨/年磷酸铁锂装置及循环水、脱盐水、空分空压装置、消防水站、事故及初期雨水池、办公楼、区域变配电所、变电站等辅助设施。",
-    "source_id": "itdcw",
-    "source": "电池网",
-    "tier": "T2",
-    "category_hint": "battery",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": true,
-    "list_index": 12,
-    "time_inferred": true
-   }
-  ]
- },
- {
-  "heat": 0.9,
-  "rank_score": 0.855,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "配置160个储能电池舱！内蒙古乌海800MWh储能项",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "storage",
-  "sources": [
-   "电池网"
-  ],
-  "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/121315b132026.html",
-  "items": [
-   {
-    "title": "配置160个储能电池舱！内蒙古乌海800MWh储能项",
-    "url": "https://www.itdcw.com/news/qiye/121315b132026.html",
-    "published": "2026-12-12 20:14:47.431226+00:00",
+    "title": "容百科技白厚善出席波中CEO圆桌会议 助力欧洲新",
+    "url": "https://www.itdcw.com/news/qiye/121315b092026.html",
+    "published": "2026-12-14 07:55:06.947861+00:00",
     "summary": "",
     "source_id": "itdcw",
     "source": "电池网",
@@ -661,7 +1327,7 @@
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 51,
+    "list_index": 18,
     "time_inferred": true
    }
   ]
@@ -671,19 +1337,19 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "长时储能“超级蓄电池”赋能海岛电网安全运行",
+  "title": "100MW/162.5MWh！赣州蓉江新区洲铁独立储能项目并网送电",
   "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
   "category": "storage",
   "sources": [
    "中国储能网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2344349.html",
+  "lead_url": "http://www.escn.com.cn/news/show-2344887.html",
   "items": [
    {
-    "title": "长时储能“超级蓄电池”赋能海岛电网安全运行",
-    "url": "http://www.escn.com.cn/news/show-2344349.html",
-    "published": "2026-12-12 19:34:47.431226+00:00",
+    "title": "100MW/162.5MWh！赣州蓉江新区洲铁独立储能项目并网送电",
+    "url": "http://www.escn.com.cn/news/show-2344887.html",
+    "published": "2026-12-14 05:55:06.947861+00:00",
     "summary": "",
     "source_id": "escn",
     "source": "中国储能网",
@@ -692,7 +1358,162 @@
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 53,
+    "list_index": 24,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "山东：聚“储”而稳，用好千万千瓦级调节资源",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344862.html",
+  "items": [
+   {
+    "title": "山东：聚“储”而稳，用好千万千瓦级调节资源",
+    "url": "http://www.escn.com.cn/news/show-2344862.html",
+    "published": "2026-12-14 05:35:06.947861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 25,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "总投资21亿元！世界首个350兆瓦级压气储能电站并网发电",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344826.html",
+  "items": [
+   {
+    "title": "总投资21亿元！世界首个350兆瓦级压气储能电站并网发电",
+    "url": "http://www.escn.com.cn/news/show-2344826.html",
+    "published": "2026-12-14 05:15:06.947861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 26,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "光伏配储与独立储能经济性对比分析",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344812.html",
+  "items": [
+   {
+    "title": "光伏配储与独立储能经济性对比分析",
+    "url": "http://www.escn.com.cn/news/show-2344812.html",
+    "published": "2026-12-14 04:55:06.947861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 27,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "《江西省电网侧独立新型储能电站清单制管理办法（试行）》印发",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344742.html",
+  "items": [
+   {
+    "title": "《江西省电网侧独立新型储能电站清单制管理办法（试行）》印发",
+    "url": "http://www.escn.com.cn/news/show-2344742.html",
+    "published": "2026-12-14 04:35:06.947861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 28,
+    "time_inferred": true
+   }
+  ]
+ },
+ {
+  "heat": 0.9,
+  "rank_score": 0.855,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
+  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "category": "storage",
+  "sources": [
+   "中国储能网"
+  ],
+  "known_time": false,
+  "lead_url": "http://www.escn.com.cn/news/show-2344725.html",
+  "items": [
+   {
+    "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
+    "url": "http://www.escn.com.cn/news/show-2344725.html",
+    "published": "2026-12-14 04:15:06.947861+00:00",
+    "summary": "",
+    "source_id": "escn",
+    "source": "中国储能网",
+    "tier": "T2",
+    "category_hint": "storage",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 29,
     "time_inferred": true
    }
   ]
@@ -760,24 +1581,24 @@
   "rank_score": 0.5,
   "llm_score": null,
   "rank_final": null,
-  "title": "Residential solar is down in the US, but a rebound could be coming",
-  "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in…",
-  "category": "pv",
+  "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+  "summary": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from…",
+  "category": "ev",
   "sources": [
-   "Canary Media"
+   "Electrek"
   ],
   "known_time": true,
-  "lead_url": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
+  "lead_url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
   "items": [
    {
-    "title": "Residential solar is down in the US, but a rebound could be coming",
-    "url": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
-    "published": "2026-12-11 17:19:00+00:00",
-    "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in the U.S. The industry has faced challenge after challenge since the end of 2025, when the federal tax credit for residential solar installations met its…",
-    "source_id": "canary-media",
-    "source": "Canary Media",
+    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+    "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+    "published": "2026-12-12 17:23:07+00:00",
+    "summary": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission motors! more…",
+    "source_id": "electrek",
+    "source": "Electrek",
     "tier": "T2",
-    "category_hint": "general",
+    "category_hint": "ev",
     "region": "global",
     "lang": "en",
     "floor_filled": true
@@ -785,329 +1606,61 @@
   ]
  },
  {
-  "heat": 0.5,
-  "rank_score": 0.5,
+  "heat": 0.45,
+  "rank_score": 0.427,
   "llm_score": null,
   "rank_final": null,
-  "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
-  "summary": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied…",
-  "category": "grid",
+  "title": "深耕工业工程与商用车赛道 亿纬锂能与千航锂电",
+  "summary": "根据战略合作协议，双方将建立长期稳定的合作伙伴关系，围绕工业工程、商用车动力电芯供应开展全方位、深层次协同合作，精准对接终端市场需求与高端电芯供给，打通产业上下游链路。",
+  "category": "battery",
   "sources": [
-   "Utility Dive"
+   "电池网"
   ],
-  "known_time": true,
-  "lead_url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+  "known_time": false,
+  "lead_url": "https://www.itdcw.com/news/qiye/121315b1R026.html",
   "items": [
    {
-    "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
-    "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
-    "published": "2026-12-11 14:07:04+00:00",
-    "summary": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-    "source_id": "utility-dive",
-    "source": "Utility Dive",
+    "title": "深耕工业工程与商用车赛道 亿纬锂能与千航锂电",
+    "url": "https://www.itdcw.com/news/qiye/121315b1R026.html",
+    "published": "2026-12-14 10:35:06.947861+00:00",
+    "summary": "根据战略合作协议，双方将建立长期稳定的合作伙伴关系，围绕工业工程、商用车动力电芯供应开展全方位、深层次协同合作，精准对接终端市场需求与高端电芯供给，打通产业上下游链路。",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "grid",
-    "region": "global",
-    "lang": "en",
-    "floor_filled": true
+    "category_hint": "battery",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": true,
+    "list_index": 10,
+    "time_inferred": true
    }
   ]
  },
  {
-  "heat": 0.5,
-  "rank_score": 0.5,
+  "heat": 0.4,
+  "rank_score": 0.4,
   "llm_score": null,
   "rank_final": null,
-  "title": "FERC to flex new transmission powers, but staffing could pose challenge",
-  "summary": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission…",
-  "category": "grid",
-  "sources": [
-   "Utility Dive"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
-  "items": [
-   {
-    "title": "FERC to flex new transmission powers, but staffing could pose challenge",
-    "url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
-    "published": "2026-12-11 13:44:26+00:00",
-    "summary": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
-    "source_id": "utility-dive",
-    "source": "Utility Dive",
-    "tier": "T2",
-    "category_hint": "grid",
-    "region": "global",
-    "lang": "en",
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "IMIP to develop 261MW solar PV plant in Indonesia",
-  "summary": "IMIP is developing a 260.88MWp solar power plant in Central Sulawesi, Indonesia, with operations targeted to begin in April 2027.",
+  "title": "EU awards cross-border tender deals to 500MW solar PV capacity",
+  "summary": "The European Union (EU) has selected seven solar PV projects in Finland and one solar-plus-storage facility in Bulgaria to receive €38.18 million (US$41…",
   "category": "pv",
   "sources": [
    "PV Tech"
   ],
   "known_time": true,
-  "lead_url": "https://www.pv-tech.org/imip-develop-261mw-solar-pv-plant-indonesia/",
+  "lead_url": "https://www.pv-tech.org/eu-awards-cross-border-tender-deals-to-500mw-solar-pv-capacity/",
   "items": [
    {
-    "title": "IMIP to develop 261MW solar PV plant in Indonesia",
-    "url": "https://www.pv-tech.org/imip-develop-261mw-solar-pv-plant-indonesia/",
-    "published": "2026-12-11 12:30:45+00:00",
-    "summary": "IMIP is developing a 260.88MWp solar power plant in Central Sulawesi, Indonesia, with operations targeted to begin in April 2027.",
+    "title": "EU awards cross-border tender deals to 500MW solar PV capacity",
+    "url": "https://www.pv-tech.org/eu-awards-cross-border-tender-deals-to-500mw-solar-pv-capacity/",
+    "published": "2026-12-14 12:45:50+00:00",
+    "summary": "The European Union (EU) has selected seven solar PV projects in Finland and one solar-plus-storage facility in Bulgaria to receive €38.18 million (US$41 million) of funding.",
     "source_id": "pv-tech",
     "source": "PV Tech",
     "tier": "T2",
     "category_hint": "pv",
     "region": "global",
-    "lang": "en",
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Australia ROUND-UP: NSW tender results, Frontier’s financing close and Vertis invests AU$400m in distributed energy",
-  "summary": "News round-up of the Australian solar market with tender results from NSW awarding 1.8GW solar PV, Frontier Energy's financial close on Waroona…",
-  "category": "pv",
-  "sources": [
-   "PV Tech"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.pv-tech.org/australia-solar-roundup-nsw-awards-1-8gw-pv-bess-tender/",
-  "items": [
-   {
-    "title": "Australia ROUND-UP: NSW tender results, Frontier’s financing close and Vertis invests AU$400m in distributed energy",
-    "url": "https://www.pv-tech.org/australia-solar-roundup-nsw-awards-1-8gw-pv-bess-tender/",
-    "published": "2026-12-11 12:29:13+00:00",
-    "summary": "News round-up of the Australian solar market with tender results from NSW awarding 1.8GW solar PV, Frontier Energy's financial close on Waroona solar-plus-storage project and Vertis Energy distributed energy partnership.",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "global",
-    "lang": "en",
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
-  "summary": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
-  "category": "storage",
-  "sources": [
-   "Energy-Storage.News"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
-  "items": [
-   {
-    "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
-    "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
-    "published": "2026-12-11 12:08:52+00:00",
-    "summary": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
-    "source_id": "energy-storage-news",
-    "source": "Energy-Storage.News",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "global",
-    "lang": "en",
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
-  "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
-  "category": "storage",
-  "sources": [
-   "Energy-Storage.News"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/",
-  "items": [
-   {
-    "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
-    "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/",
-    "published": "2026-12-11 10:46:18+00:00",
-    "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
-    "source_id": "energy-storage-news",
-    "source": "Energy-Storage.News",
-    "tier": "T2",
-    "category_hint": "storage",
-    "region": "global",
-    "lang": "en",
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Virtual power plants may finally take off under new permitting law",
-  "summary": "Most of the excitement — and anger — over the new energy permitting law has focused on how it will change the rules for major infrastructure like transmission…",
-  "category": "pv",
-  "sources": [
-   "Canary Media"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
-  "items": [
-   {
-    "title": "Virtual power plants may finally take off under new permitting law",
-    "url": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
-    "published": "2026-12-11 08:30:00+00:00",
-    "summary": "Most of the excitement — and anger — over the new energy permitting law has focused on how it will change the rules for major infrastructure like transmission lines, solar and wind farms, and gas plants and pipelines. But tucked into the Bipartisan American Affordability and Jobs Act is a largely overlooked section…",
-    "source_id": "canary-media",
-    "source": "Canary Media",
-    "tier": "T2",
-    "category_hint": "general",
-    "region": "global",
-    "lang": "en",
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "海上光伏迎立体确权时代：新规落地，谁在连夜改方案？",
-  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
-  "category": "pv",
-  "sources": [
-   "索比光伏网"
-  ],
-  "known_time": true,
-  "lead_url": "https://news.solarbe.com/202612/11/50041093.html",
-  "items": [
-   {
-    "title": "海上光伏迎立体确权时代：新规落地，谁在连夜改方案？",
-    "url": "https://news.solarbe.com/202612/11/50041093.html",
-    "published": "2026-12-11 04:00:00+00:00",
-    "summary": "",
-    "source_id": "solarbe-pv",
-    "source": "索比光伏网",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 32,
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "报告称光伏出口量稳价升，出口额增速连续多年下滑后首次转正",
-  "summary": "原文未提供摘要，点击标题查看索比光伏网原文。",
-  "category": "pv",
-  "sources": [
-   "索比光伏网"
-  ],
-  "known_time": true,
-  "lead_url": "https://news.solarbe.com/202612/11/50041064.html",
-  "items": [
-   {
-    "title": "报告称光伏出口量稳价升，出口额增速连续多年下滑后首次转正",
-    "url": "https://news.solarbe.com/202612/11/50041064.html",
-    "published": "2026-12-11 04:00:00+00:00",
-    "summary": "",
-    "source_id": "solarbe-pv",
-    "source": "索比光伏网",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 33,
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "聚焦绿色低碳转型，山东潍坊深入实施氢进万家科技示范工程",
-  "summary": "原文未提供摘要，点击标题查看索比氢能网原文。",
-  "category": "hydrogen",
-  "sources": [
-   "索比氢能网"
-  ],
-  "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20261211/50041052.html",
-  "items": [
-   {
-    "title": "聚焦绿色低碳转型，山东潍坊深入实施氢进万家科技示范工程",
-    "url": "https://h2.solarbe.com/news/20261211/50041052.html",
-    "published": "2026-12-11 01:13:00+00:00",
-    "summary": "",
-    "source_id": "solarbe-h2",
-    "source": "索比氢能网",
-    "tier": "T2",
-    "category_hint": "hydrogen",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 0,
-    "floor_filled": true
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "工信部攻关配套电解制氢 EPC 项目终止",
-  "summary": "12月9日，甘肃环水能源化工有限公司发布“工信部攻关项目-华电柔性制氨项目”配套电解制氢 EPC 项目终止公告。",
-  "category": "hydrogen",
-  "sources": [
-   "索比氢能网"
-  ],
-  "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20261211/50041051.html",
-  "items": [
-   {
-    "title": "工信部攻关配套电解制氢 EPC 项目终止",
-    "url": "https://h2.solarbe.com/news/20261211/50041051.html",
-    "published": "2026-12-11 01:12:00+00:00",
-    "summary": "12月9日，甘肃环水能源化工有限公司发布“工信部攻关项目-华电柔性制氨项目”配套电解制氢 EPC 项目终止公告。",
-    "source_id": "solarbe-h2",
-    "source": "索比氢能网",
-    "tier": "T2",
-    "category_hint": "hydrogen",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 7,
-    "floor_filled": true
+    "lang": "en"
    }
   ]
  }
