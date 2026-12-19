@@ -1,5 +1,5 @@
 {
- "items": 1207,
+ "items": 1208,
  "sources_ok": 16,
  "source_rows": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "PV Tech",
    "tier": "T2",
-   "count": 299,
+   "count": 298,
    "status": "正常"
   },
   {
@@ -65,7 +65,7 @@
   {
    "name": "中国储能网",
    "tier": "T2",
-   "count": 52,
+   "count": 54,
    "status": "正常"
   },
   {
@@ -111,13 +111,13 @@
    "抓取失败：HTTP Error 429: Too Many Requests"
   ]
  ],
- "window_items": 85,
+ "window_items": 72,
  "llm_rank": {
   "enabled": false,
   "reason": "未开启（--llm-rank）"
  },
- "events": 84,
+ "events": 71,
  "multi_source_events": 1,
- "merge_rate": 1.2,
- "floor_filled": 6
+ "merge_rate": 1.4,
+ "floor_filled": 8
 }
