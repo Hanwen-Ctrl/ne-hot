@@ -65,7 +65,7 @@
   {
    "name": "中国储能网",
    "tier": "T2",
-   "count": 54,
+   "count": 55,
    "status": "正常"
   },
   {
@@ -89,7 +89,7 @@
   {
    "name": "国家发改委·政策发布",
    "tier": "T1",
-   "count": 8,
+   "count": 7,
    "status": "正常"
   },
   {
@@ -111,13 +111,13 @@
    "抓取失败：HTTP Error 429: Too Many Requests"
   ]
  ],
- "window_items": 69,
+ "window_items": 64,
  "llm_rank": {
   "enabled": false,
   "reason": "未开启（--llm-rank）"
  },
- "events": 68,
+ "events": 63,
  "multi_source_events": 1,
- "merge_rate": 1.4,
- "floor_filled": 14
+ "merge_rate": 1.6,
+ "floor_filled": 9
 }
