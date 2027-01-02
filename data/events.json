@@ -4,390 +4,20 @@
   "rank_score": 1.0,
   "llm_score": null,
   "rank_final": null,
-  "title": "累计投入超7000万元后，这个1.4万Nm³/h制氢项目为何延至2027年底？",
-  "summary": "原文未提供摘要，点击标题查看索比氢能网原文。",
-  "category": "hydrogen",
-  "sources": [
-   "索比氢能网"
-  ],
-  "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20270101/50042082.html",
-  "items": [
-   {
-    "title": "累计投入超7000万元后，这个1.4万Nm³/h制氢项目为何延至2027年底？",
-    "url": "https://h2.solarbe.com/news/20270101/50042082.html",
-    "published": "2027-01-01 00:06:00+00:00",
-    "summary": "",
-    "source_id": "solarbe-h2",
-    "source": "索比氢能网",
-    "tier": "T2",
-    "category_hint": "hydrogen",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 0
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "中央财政下达 819 万元，支持荆门氢能综合应用试点",
-  "summary": "据荆门市财政局12月30日消息，中央财政近日下达荆门市 2026 年节能减排补助资金 819 万元，主要用于对符合条件的城市群开展氢能综合应用试点给予奖励。",
-  "category": "hydrogen",
-  "sources": [
-   "索比氢能网"
-  ],
-  "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20270101/50042081.html",
-  "items": [
-   {
-    "title": "中央财政下达 819 万元，支持荆门氢能综合应用试点",
-    "url": "https://h2.solarbe.com/news/20270101/50042081.html",
-    "published": "2027-01-01 00:04:00+00:00",
-    "summary": "据荆门市财政局12月30日消息，中央财政近日下达荆门市 2026 年节能减排补助资金 819 万元，主要用于对符合条件的城市群开展氢能综合应用试点给予奖励。",
-    "source_id": "solarbe-h2",
-    "source": "索比氢能网",
-    "tier": "T2",
-    "category_hint": "hydrogen",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 7
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "一汽解放首台固态储氢重卡成功下线，氢能商用迈出关键一步",
-  "summary": "近日，一汽解放首台固态储氢燃料电池商用车样车完成试制下线，标志着企业在多元储氢技术路线上取得关键突破，为氢能商用车落地应用探索出全新解决方案。",
-  "category": "hydrogen",
-  "sources": [
-   "索比氢能网"
-  ],
-  "known_time": true,
-  "lead_url": "https://h2.solarbe.com/news/20270101/50042080.html",
-  "items": [
-   {
-    "title": "一汽解放首台固态储氢重卡成功下线，氢能商用迈出关键一步",
-    "url": "https://h2.solarbe.com/news/20270101/50042080.html",
-    "published": "2027-01-01 00:04:00+00:00",
-    "summary": "近日，一汽解放首台固态储氢燃料电池商用车样车完成试制下线，标志着企业在多元储氢技术路线上取得关键突破，为氢能商用车落地应用探索出全新解决方案。",
-    "source_id": "solarbe-h2",
-    "source": "索比氢能网",
-    "tier": "T2",
-    "category_hint": "hydrogen",
-    "region": "cn",
-    "lang": "zh",
-    "infer_order": false,
-    "list_index": 8
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
-  "summary": "Faster charging, bigger stations, and more retail locations are on the way.",
+  "title": "BMW's iX3 Won This EV Range Test. But The Mercedes GLC Came Surprisingly Close",
+  "summary": "Out of Spec took several EVs on a range test. The BMW iX3 won outright, but the GLC got the closest to its rated EPA range.",
   "category": "ev",
   "sources": [
    "InsideEVs"
   ],
   "known_time": true,
-  "lead_url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+  "lead_url": "https://insideevs.com/news/820533/glc-epa-ix3-range-test/",
   "items": [
    {
-    "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
-    "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
-    "published": "2026-12-31 19:24:47+00:00",
-    "summary": "Faster charging, bigger stations, and more retail locations are on the way.",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "The 15-Year Ban On Chinese Cars Is Way, Way Too Long",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/features/820586/china-car-ban-2042/",
-  "items": [
-   {
-    "title": "The 15-Year Ban On Chinese Cars Is Way, Way Too Long",
-    "url": "https://insideevs.com/features/820586/china-car-ban-2042/",
-    "published": "2026-12-31 18:16:18+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
-  "items": [
-   {
-    "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
-    "url": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
-    "published": "2026-12-31 15:46:38+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "US manufacturing leads PV Tech’s top five Premium stories of 2026",
-  "summary": "原文未提供摘要，点击标题查看PV Tech原文。",
-  "category": "pv",
-  "sources": [
-   "PV Tech"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026/",
-  "items": [
-   {
-    "title": "US manufacturing leads PV Tech’s top five Premium stories of 2026",
-    "url": "https://www.pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026/",
-    "published": "2026-12-31 14:00:00+00:00",
-    "summary": "",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
-  "summary": "Electric vehicles extend so far beyond just electric cars. As someone who has become known around the internet for testing just about anything with an electric…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
-  "items": [
-   {
-    "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
-    "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
-    "published": "2026-12-31 13:55:47+00:00",
-    "summary": "Electric vehicles extend so far beyond just electric cars. As someone who has become known around the internet for testing just about anything with an electric motor and a battery, I get to ride and drive some pretty interesting vehicles. And while e-bikes make up a large portion of my testing each year, it’s often the stuff that falls somewhere outside the traditional e-bike category that makes for some of the most memorable experiences. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
-  "summary": "Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros 600 electric trucks: and their switch…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
-  "items": [
-   {
-    "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
-    "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
-    "published": "2026-12-31 13:52:56+00:00",
-    "summary": "Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros 600 electric trucks: and their switch to EV is saving them nearly €20 for every 100 km driven . more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
-  "summary": "If you listen to legacy auto executives and their buff book pundits, you’d think Stellantis’ latest sales slump was entirely down to sluggish EV demand.…",
-  "category": "ev",
-  "sources": [
-   "Electrek"
-  ],
-  "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
-  "items": [
-   {
-    "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
-    "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
-    "published": "2026-12-31 12:47:08+00:00",
-    "summary": "If you listen to legacy auto executives and their buff book pundits, you’d think Stellantis’ latest sales slump was entirely down to sluggish EV demand. There’s just one problem with that: the plants Stellantis will have idled for weeks don’t just build EVs . They build gas- and diesel-powered cars, trucks, and SUVs, too. And nobody is buying those , either. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/",
-  "items": [
-   {
-    "title": "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042",
-    "url": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/",
-    "published": "2026-12-31 09:45:09+00:00",
-    "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "More change on the horizon: Aurora Solar on opportunities and challenges in European residential solar",
-  "summary": "PV Tech speaks to Aurora Solar's Sudeep Deshpande about residential solar and how the sector is set to be 'dynamic' in 2027.",
-  "category": "pv",
-  "sources": [
-   "PV Tech"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.pv-tech.org/more-change-horizon-aurora-solar-opportunities-challenges-european-residential-solar/",
-  "items": [
-   {
-    "title": "More change on the horizon: Aurora Solar on opportunities and challenges in European residential solar",
-    "url": "https://www.pv-tech.org/more-change-horizon-aurora-solar-opportunities-challenges-european-residential-solar/",
-    "published": "2026-12-31 09:00:00+00:00",
-    "summary": "PV Tech speaks to Aurora Solar's Sudeep Deshpande about residential solar and how the sector is set to be 'dynamic' in 2027.",
-    "source_id": "pv-tech",
-    "source": "PV Tech",
-    "tier": "T2",
-    "category_hint": "pv",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Quiz: How closely did you follow clean energy news in 2026?",
-  "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much…",
-  "category": "wind",
-  "sources": [
-   "Canary Media"
-  ],
-  "known_time": true,
-  "lead_url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
-  "items": [
-   {
-    "title": "Quiz: How closely did you follow clean energy news in 2026?",
-    "url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
-    "published": "2026-12-31 08:30:00+00:00",
-    "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much you can recall. https://public.flourish.studio/visualisation/31305747/visualisation.json?ref=embed-script",
-    "source_id": "canary-media",
-    "source": "Canary Media",
-    "tier": "T2",
-    "category_hint": "general",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 1.0,
-  "rank_score": 1.0,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/news/820548/tesla-model-3-highland-track-wheel-pack/",
-  "items": [
-   {
-    "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
-    "url": "https://insideevs.com/news/820548/tesla-model-3-highland-track-wheel-pack/",
-    "published": "2026-12-31 07:20:39+00:00",
-    "summary": "",
+    "title": "BMW's iX3 Won This EV Range Test. But The Mercedes GLC Came Surprisingly Close",
+    "url": "https://insideevs.com/news/820533/glc-epa-ix3-range-test/",
+    "published": "2027-01-01 13:00:00+00:00",
+    "summary": "Out of Spec took several EVs on a range test. The BMW iX3 won outright, but the GLC got the closest to its rated EPA range.",
     "source_id": "insideevs",
     "source": "InsideEVs",
     "tier": "T2",
@@ -526,20 +156,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "面向AGV应用场景 京东24V30Ah标准化电池锂电三号正式量",
-  "summary": "京东京造锂电三号24V30Ah AGV电池包重约6.5kg，适配AGV安装布局，助力整机轻量化，在高频启停、重载搬运及多班次连续作业中保持稳定表现，降低整机运维压力，提升仓储搬运的连续性与效率。",
-  "category": "battery",
+  "title": "总投资2亿元！广东梅州一独立储能电站项目有新进展",
+  "summary": "项目由广东能源梅州新能源有限公司建设，总投资2亿元，拟在广东省梅州市平远县差干镇差干村建设规模为100MW/200MWh电网侧新型独立储能电站。",
+  "category": "storage",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/01011602242027.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/01021602542027.html",
   "items": [
    {
-    "title": "面向AGV应用场景 京东24V30Ah标准化电池锂电三号正式量",
-    "url": "https://www.itdcw.com/news/qiye/01011602242027.html",
-    "published": "2027-01-01 06:39:08.509275+00:00",
-    "summary": "京东京造锂电三号24V30Ah AGV电池包重约6.5kg，适配AGV安装布局，助力整机轻量化，在高频启停、重载搬运及多班次连续作业中保持稳定表现，降低整机运维压力，提升仓储搬运的连续性与效率。",
+    "title": "总投资2亿元！广东梅州一独立储能电站项目有新进展",
+    "url": "https://www.itdcw.com/news/qiye/01021602542027.html",
+    "published": "2027-01-02 05:55:47.114862+00:00",
+    "summary": "项目由广东能源梅州新能源有限公司建设，总投资2亿元，拟在广东省梅州市平远县差干镇差干村建设规模为100MW/200MWh电网侧新型独立储能电站。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -557,20 +187,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "宁福新能源与金派克新能源、彭途新能源签订年度战",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "battery",
+  "title": "拟募资超17亿元！又一储能公司创业板IPO获受理",
+  "summary": "此次IPO，笃正新能拟募资17.3298亿元，扣除发行费用后，用于光储系统智能制造基地建设项目、研发测试中心及总部建设项目、全球营销体系建设项目及补充流动资金项目。",
+  "category": "storage",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/12311602162026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/01021602452027.html",
   "items": [
    {
-    "title": "宁福新能源与金派克新能源、彭途新能源签订年度战",
-    "url": "https://www.itdcw.com/news/qiye/12311602162026.html",
-    "published": "2027-01-01 06:19:08.509275+00:00",
-    "summary": "",
+    "title": "拟募资超17亿元！又一储能公司创业板IPO获受理",
+    "url": "https://www.itdcw.com/news/focus/01021602452027.html",
+    "published": "2027-01-02 05:35:47.114862+00:00",
+    "summary": "此次IPO，笃正新能拟募资17.3298亿元，扣除发行费用后，用于光储系统智能制造基地建设项目、研发测试中心及总部建设项目、全球营销体系建设项目及补充流动资金项目。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -588,20 +218,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "国家主席习近平发表二〇二七年新年贺词",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
+  "title": "在手订单超50亿元！固态电池客户复单！利元亨锂",
+  "summary": "作为全球锂电池制造装备TOP级企业，利元亨与宁德时代、比亚迪、广汽等厂商保持长期稳定合作。截至2026年上半年末，公司在手订单超50亿元；前三季度营业收入保持增长，扣非净利润同比改善，在手订单保持一定规模。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/quanwei/123116021R026.html",
+  "lead_url": "https://www.itdcw.com/news/ycnews/01011602192027.html",
   "items": [
    {
-    "title": "国家主席习近平发表二〇二七年新年贺词",
-    "url": "https://www.itdcw.com/news/quanwei/123116021R026.html",
-    "published": "2027-01-01 05:59:08.509275+00:00",
-    "summary": "",
+    "title": "在手订单超50亿元！固态电池客户复单！利元亨锂",
+    "url": "https://www.itdcw.com/news/ycnews/01011602192027.html",
+    "published": "2027-01-02 05:15:47.114862+00:00",
+    "summary": "作为全球锂电池制造装备TOP级企业，利元亨与宁德时代、比亚迪、广汽等厂商保持长期稳定合作。截至2026年上半年末，公司在手订单超50亿元；前三季度营业收入保持增长，扣非净利润同比改善，在手订单保持一定规模。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -619,20 +249,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "领克明年将推出首款换电车型 或由蔚来提供换电",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "ev",
+  "title": "3.8亿元！江苏苏州新能源核心材料及智能终端零",
+  "summary": "此次开工的新能源核心材料及智能终端零部件项目总投资3.8亿元，主要从事新能源汽车动力电池新材料及AI服务器、人形机器人零部件生产。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/12311602122026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/010216023R027.html",
   "items": [
    {
-    "title": "领克明年将推出首款换电车型 或由蔚来提供换电",
-    "url": "https://www.itdcw.com/news/qiye/12311602122026.html",
-    "published": "2027-01-01 05:39:08.509275+00:00",
-    "summary": "",
+    "title": "3.8亿元！江苏苏州新能源核心材料及智能终端零",
+    "url": "https://www.itdcw.com/news/focus/010216023R027.html",
+    "published": "2027-01-02 04:55:47.114862+00:00",
+    "summary": "此次开工的新能源核心材料及智能终端零部件项目总投资3.8亿元，主要从事新能源汽车动力电池新材料及AI服务器、人形机器人零部件生产。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -650,20 +280,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "总投资23.2亿元！湖南宁乡9.6GWh钠电池项目有新进",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
-  "category": "storage",
+  "title": "因电动冷却液泵存起火隐患 宝马召回近69万辆汽",
+  "summary": "本次召回范围内的车辆，由于400W电动冷却液泵连接器的材质及设计问题，长期使用后，连接器壳体可能脆化开裂，导致密封性下降，造成水汽渗入电动冷却液泵内部，引发电气短路。极端情况下，无法排除局部过热的可能，增加车辆起火风险，存在安全隐患。",
+  "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12311602102026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/01021602522027.html",
   "items": [
    {
-    "title": "总投资23.2亿元！湖南宁乡9.6GWh钠电池项目有新进",
-    "url": "https://www.itdcw.com/news/focus/12311602102026.html",
-    "published": "2027-01-01 05:19:08.509275+00:00",
-    "summary": "",
+    "title": "因电动冷却液泵存起火隐患 宝马召回近69万辆汽",
+    "url": "https://www.itdcw.com/news/qiye/01021602522027.html",
+    "published": "2027-01-02 04:35:47.114862+00:00",
+    "summary": "本次召回范围内的车辆，由于400W电动冷却液泵连接器的材质及设计问题，长期使用后，连接器壳体可能脆化开裂，导致密封性下降，造成水汽渗入电动冷却液泵内部，引发电气短路。极端情况下，无法排除局部过热的可能，增加车辆起火风险，存在安全隐患。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -681,20 +311,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "总投资10亿元！江西信丰一电池领域项目投产",
-  "summary": "该项目由深圳市智佳能自动化有限公司投资建设，项目投资超10亿元，主要用于高端智能装备以及锂电池整线成套产品智能制造的建设。",
+  "title": "两部门督导车企规范账期 助力供应商及时回款",
+  "summary": "这次督导调研将重点核实企业账款支付制度是否建立并有效运行、账期起算时间和结算方式是否规范、中小企业账款是否按时支付。",
   "category": "battery",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/12311602112026.html",
+  "lead_url": "https://www.itdcw.com/news/hyzx/010216024H027.html",
   "items": [
    {
-    "title": "总投资10亿元！江西信丰一电池领域项目投产",
-    "url": "https://www.itdcw.com/news/qiye/12311602112026.html",
-    "published": "2027-01-01 04:59:08.509275+00:00",
-    "summary": "该项目由深圳市智佳能自动化有限公司投资建设，项目投资超10亿元，主要用于高端智能装备以及锂电池整线成套产品智能制造的建设。",
+    "title": "两部门督导车企规范账期 助力供应商及时回款",
+    "url": "https://www.itdcw.com/news/hyzx/010216024H027.html",
+    "published": "2027-01-02 04:15:47.114862+00:00",
+    "summary": "这次督导调研将重点核实企业账款支付制度是否建立并有效运行、账期起算时间和结算方式是否规范、中小企业账款是否按时支付。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -712,20 +342,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "铜箔周报】诺德股份再签国轩高科铜箔订单！",
-  "summary": "原文未提供摘要，点击标题查看电池网原文。",
+  "title": "10亿元！一高端厨电上市公司算力中心项目终止",
+  "summary": "基于算力业务开展情况的客观变化，双方经友好协商，于近日一致签订《亿田算力中心项目建设合同终止协议》。",
   "category": "finance",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/dczk/12311602092026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/010216024R027.html",
   "items": [
    {
-    "title": "铜箔周报】诺德股份再签国轩高科铜箔订单！",
-    "url": "https://www.itdcw.com/news/dczk/12311602092026.html",
-    "published": "2027-01-01 04:39:08.509275+00:00",
-    "summary": "",
+    "title": "10亿元！一高端厨电上市公司算力中心项目终止",
+    "url": "https://www.itdcw.com/news/qiye/010216024R027.html",
+    "published": "2027-01-02 03:55:47.114862+00:00",
+    "summary": "基于算力业务开展情况的客观变化，双方经友好协商，于近日一致签订《亿田算力中心项目建设合同终止协议》。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -743,20 +373,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "震裕科技10亿元电池结构件项目签约福建厦门 欧",
-  "summary": "项目预计总投资金额不超过10亿元，其中三年内计划投资额人民币2.5亿元，规划建设年产3.4亿件新能源电池结构件项目。",
-  "category": "policy",
+  "title": "智元发布超拟人高阶智能机器人NORA：全球首个具",
+  "summary": "NORA身高174厘米、体重49公斤，在配备21自由度灵巧手的配置下，全身拥有103个自由度。在全新超拟人本体之上，NORA进一步推动运动智能、交互智能与作业智能协同突破，形成“高阶三智”的核心能力。",
+  "category": "tech",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/qiye/123116020H026.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/01021602442027.html",
   "items": [
    {
-    "title": "震裕科技10亿元电池结构件项目签约福建厦门 欧",
-    "url": "https://www.itdcw.com/news/qiye/123116020H026.html",
-    "published": "2027-01-01 04:19:08.509275+00:00",
-    "summary": "项目预计总投资金额不超过10亿元，其中三年内计划投资额人民币2.5亿元，规划建设年产3.4亿件新能源电池结构件项目。",
+    "title": "智元发布超拟人高阶智能机器人NORA：全球首个具",
+    "url": "https://www.itdcw.com/news/qiye/01021602442027.html",
+    "published": "2027-01-02 03:35:47.114862+00:00",
+    "summary": "NORA身高174厘米、体重49公斤，在配备21自由度灵巧手的配置下，全身拥有103个自由度。在全新超拟人本体之上，NORA进一步推动运动智能、交互智能与作业智能协同突破，形成“高阶三智”的核心能力。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -774,20 +404,20 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "年产3万吨！又一锂电材料项目现二次延期",
-  "summary": "湘潭电化第九届董事会第二十三次会议审议通过《关于募集资金投资项目延期的议案》，同意将募投项目“年产3万吨尖晶石型锰酸锂电池材料项目”整体建设完工期由2026年12月31日延长至2027年12月31日。",
-  "category": "battery",
+  "title": "2026年新能源战绩：比亚迪海外销量破180万 零跑超",
+  "summary": "随着各家车企数据陆续公布，2026年新能源汽车全年交付及销量大盘浮出水面。整体来看，头部阵营规模再攀新高，新势力跑出百万里程碑，自主品牌多点开花，高端化、全球化双线提速。",
+  "category": "ev",
   "sources": [
    "电池网"
   ],
   "known_time": false,
-  "lead_url": "https://www.itdcw.com/news/focus/12311602062026.html",
+  "lead_url": "https://www.itdcw.com/news/focus/01021602402027.html",
   "items": [
    {
-    "title": "年产3万吨！又一锂电材料项目现二次延期",
-    "url": "https://www.itdcw.com/news/focus/12311602062026.html",
-    "published": "2027-01-01 03:39:08.509275+00:00",
-    "summary": "湘潭电化第九届董事会第二十三次会议审议通过《关于募集资金投资项目延期的议案》，同意将募投项目“年产3万吨尖晶石型锰酸锂电池材料项目”整体建设完工期由2026年12月31日延长至2027年12月31日。",
+    "title": "2026年新能源战绩：比亚迪海外销量破180万 零跑超",
+    "url": "https://www.itdcw.com/news/focus/01021602402027.html",
+    "published": "2027-01-02 02:55:47.114862+00:00",
+    "summary": "随着各家车企数据陆续公布，2026年新能源汽车全年交付及销量大盘浮出水面。整体来看，头部阵营规模再攀新高，新势力跑出百万里程碑，自主品牌多点开花，高端化、全球化双线提速。",
     "source_id": "itdcw",
     "source": "电池网",
     "tier": "T2",
@@ -805,24 +435,24 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "远景与越秀深化战略合作 共同发起设立储能投资基金",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "title": "总投资4亿元！安徽淮南一储能项目公示",
+  "summary": "原文未提供摘要，点击标题查看电池网原文。",
   "category": "storage",
   "sources": [
-   "中国储能网"
+   "电池网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2348509.html",
+  "lead_url": "https://www.itdcw.com/news/focus/01011602362027.html",
   "items": [
    {
-    "title": "远景与越秀深化战略合作 共同发起设立储能投资基金",
-    "url": "http://www.escn.com.cn/news/show-2348509.html",
-    "published": "2027-01-01 03:19:08.509275+00:00",
+    "title": "总投资4亿元！安徽淮南一储能项目公示",
+    "url": "https://www.itdcw.com/news/focus/01011602362027.html",
+    "published": "2027-01-02 02:35:47.114862+00:00",
     "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "storage",
+    "category_hint": "battery",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
@@ -836,24 +466,24 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "0调试、20天并网！远景790Ah助力白云鄂博构网型储能电站刷新全国纪录",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "title": "年产2GWh！安徽六安无人机固态电池项目有新进展",
+  "summary": "项目建设完成后，可形成年产2GWh无人机用高倍率固态及半固态电池的生产能力。",
+  "category": "battery",
   "sources": [
-   "中国储能网"
+   "电池网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2348500.html",
+  "lead_url": "https://www.itdcw.com/news/focus/01011602332027.html",
   "items": [
    {
-    "title": "0调试、20天并网！远景790Ah助力白云鄂博构网型储能电站刷新全国纪录",
-    "url": "http://www.escn.com.cn/news/show-2348500.html",
-    "published": "2027-01-01 02:59:08.509275+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
+    "title": "年产2GWh！安徽六安无人机固态电池项目有新进展",
+    "url": "https://www.itdcw.com/news/focus/01011602332027.html",
+    "published": "2027-01-02 02:15:47.114862+00:00",
+    "summary": "项目建设完成后，可形成年产2GWh无人机用高倍率固态及半固态电池的生产能力。",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "storage",
+    "category_hint": "battery",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
@@ -867,24 +497,24 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "200MW/800MWh！亿恩新动力投资内蒙古储能电站正式并网投运",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "title": "股权大变局！宁德时代近7亿再加码天华时代！天",
+  "summary": "天华新能表示，本次增资系基于天华时代经营发展及资金需求，有利于进一步充实其资本实力，优化股权结构，为后续业务发展提供资金支持。",
+  "category": "battery",
   "sources": [
-   "中国储能网"
+   "电池网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2348495.html",
+  "lead_url": "https://www.itdcw.com/news/focus/01011602262027.html",
   "items": [
    {
-    "title": "200MW/800MWh！亿恩新动力投资内蒙古储能电站正式并网投运",
-    "url": "http://www.escn.com.cn/news/show-2348495.html",
-    "published": "2027-01-01 02:39:08.509275+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
+    "title": "股权大变局！宁德时代近7亿再加码天华时代！天",
+    "url": "https://www.itdcw.com/news/focus/01011602262027.html",
+    "published": "2027-01-02 01:55:47.114862+00:00",
+    "summary": "天华新能表示，本次增资系基于天华时代经营发展及资金需求，有利于进一步充实其资本实力，优化股权结构，为后续业务发展提供资金支持。",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "storage",
+    "category_hint": "battery",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
@@ -898,24 +528,24 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "平高集团创新赋能绿色交通开辟新赛道",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "title": "骐骥换电落成900座换电站 2027年目标累计建成20",
+  "summary": "2027年，骐骥换电目标累计建成2000座站，完成“八横十纵”基础换电绿网建设、“5射4纵5横”通道全覆盖，并累计拓展至5000家骐骥合伙人。",
+  "category": "ev",
   "sources": [
-   "中国储能网"
+   "电池网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2348492.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/01011602292027.html",
   "items": [
    {
-    "title": "平高集团创新赋能绿色交通开辟新赛道",
-    "url": "http://www.escn.com.cn/news/show-2348492.html",
-    "published": "2027-01-01 02:19:08.509275+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
+    "title": "骐骥换电落成900座换电站 2027年目标累计建成20",
+    "url": "https://www.itdcw.com/news/qiye/01011602292027.html",
+    "published": "2027-01-02 01:35:47.114862+00:00",
+    "summary": "2027年，骐骥换电目标累计建成2000座站，完成“八横十纵”基础换电绿网建设、“5射4纵5横”通道全覆盖，并累计拓展至5000家骐骥合伙人。",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "storage",
+    "category_hint": "battery",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
@@ -929,28 +559,28 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "中储科技2026年储能出货量突破10GWh",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
+  "title": "首个独立储能项目并网 老牌光伏上市公司正式切",
+  "summary": "原文未提供摘要，点击标题查看电池网原文。",
   "category": "storage",
   "sources": [
-   "中国储能网"
+   "电池网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2348490.html",
+  "lead_url": "https://www.itdcw.com/news/focus/01011602312027.html",
   "items": [
    {
-    "title": "中储科技2026年储能出货量突破10GWh",
-    "url": "http://www.escn.com.cn/news/show-2348490.html",
-    "published": "2027-01-01 01:59:08.509275+00:00",
+    "title": "首个独立储能项目并网 老牌光伏上市公司正式切",
+    "url": "https://www.itdcw.com/news/focus/01011602312027.html",
+    "published": "2027-01-02 00:55:47.114862+00:00",
     "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "storage",
+    "category_hint": "battery",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 14,
+    "list_index": 15,
     "time_inferred": true
    }
   ]
@@ -960,28 +590,28 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "年产1GWh集装箱储能系统生产基地项目签约仪式落地湖州",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "title": "小鹏集团2026年全年交付新车超45万辆 海外累计交",
+  "summary": "2026年，小鹏集团累计交付新车454,897辆，同比增长6%。单月、季度、全年交付量均创历史新高。",
+  "category": "battery",
   "sources": [
-   "中国储能网"
+   "电池网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2348486.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/010116022H027.html",
   "items": [
    {
-    "title": "年产1GWh集装箱储能系统生产基地项目签约仪式落地湖州",
-    "url": "http://www.escn.com.cn/news/show-2348486.html",
-    "published": "2026-12-31 22:39:08.509275+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
+    "title": "小鹏集团2026年全年交付新车超45万辆 海外累计交",
+    "url": "https://www.itdcw.com/news/qiye/010116022H027.html",
+    "published": "2027-01-02 00:35:47.114862+00:00",
+    "summary": "2026年，小鹏集团累计交付新车454,897辆，同比增长6%。单月、季度、全年交付量均创历史新高。",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "storage",
+    "category_hint": "battery",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 24,
+    "list_index": 16,
     "time_inferred": true
    }
   ]
@@ -991,28 +621,28 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "一次储能3600MWh！沈鼓助力中电建肥城世界最大发电容量盐穴压缩空气储能项目1号机组整组启动一次成功",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "title": "总投资3亿！一汽车零部件、电池结构件项目落地",
+  "summary": "敏实汽车车身件生产基地项目总投资3亿元，聚焦汽车车身结构件研发、生产与销售，依托敏实集团在汽车轻量化、车身总成、电池结构件等领域的技术优势，打造智能化专业化生产平台。",
+  "category": "battery",
   "sources": [
-   "中国储能网"
+   "电池网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2348458.html",
+  "lead_url": "https://www.itdcw.com/news/qiye/01011602222027.html",
   "items": [
    {
-    "title": "一次储能3600MWh！沈鼓助力中电建肥城世界最大发电容量盐穴压缩空气储能项目1号机组整组启动一次成功",
-    "url": "http://www.escn.com.cn/news/show-2348458.html",
-    "published": "2026-12-31 22:19:08.509275+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
+    "title": "总投资3亿！一汽车零部件、电池结构件项目落地",
+    "url": "https://www.itdcw.com/news/qiye/01011602222027.html",
+    "published": "2027-01-02 00:15:47.114862+00:00",
+    "summary": "敏实汽车车身件生产基地项目总投资3亿元，聚焦汽车车身结构件研发、生产与销售，依托敏实集团在汽车轻量化、车身总成、电池结构件等领域的技术优势，打造智能化专业化生产平台。",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "storage",
+    "category_hint": "battery",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 25,
+    "list_index": 17,
     "time_inferred": true
    }
   ]
@@ -1022,28 +652,28 @@
   "rank_score": 0.855,
   "llm_score": null,
   "rank_final": null,
-  "title": "装机容量1200MW！国网新源山东潍坊抽水蓄能电站首台机组投产发电",
-  "summary": "原文未提供摘要，点击标题查看中国储能网原文。",
-  "category": "storage",
+  "title": "2026年电池新能源行业十大国际新闻：需求重构",
+  "summary": "基于这一年标志性事件，电池网特整理2026年电池新能源行业十大国际新闻，对全年产业变局进行集中复盘，厘清需求、技术、贸易等路线的演变逻辑，希望从中提炼趋势信号，为行业新一年稳健发展提供思考与借鉴，共赴下一轮产业新周期。",
+  "category": "battery",
   "sources": [
-   "中国储能网"
+   "电池网"
   ],
   "known_time": false,
-  "lead_url": "http://www.escn.com.cn/news/show-2348429.html",
+  "lead_url": "https://www.itdcw.com/news/top/01011602202027.html",
   "items": [
    {
-    "title": "装机容量1200MW！国网新源山东潍坊抽水蓄能电站首台机组投产发电",
-    "url": "http://www.escn.com.cn/news/show-2348429.html",
-    "published": "2026-12-31 21:59:08.509275+00:00",
-    "summary": "",
-    "source_id": "escn",
-    "source": "中国储能网",
+    "title": "2026年电池新能源行业十大国际新闻：需求重构",
+    "url": "https://www.itdcw.com/news/top/01011602202027.html",
+    "published": "2027-01-01 23:35:47.114862+00:00",
+    "summary": "基于这一年标志性事件，电池网特整理2026年电池新能源行业十大国际新闻，对全年产业变局进行集中复盘，厘清需求、技术、贸易等路线的演变逻辑，希望从中提炼趋势信号，为行业新一年稳健发展提供思考与借鉴，共赴下一轮产业新周期。",
+    "source_id": "itdcw",
+    "source": "电池网",
     "tier": "T2",
-    "category_hint": "storage",
+    "category_hint": "battery",
     "region": "cn",
     "lang": "zh",
     "infer_order": true,
-    "list_index": 26,
+    "list_index": 19,
     "time_inferred": true
    }
   ]
@@ -1111,54 +741,29 @@
   "rank_score": 0.5,
   "llm_score": null,
   "rank_final": null,
-  "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
-  "summary": "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq . It’s the one I preferred: well balanced,…",
-  "category": "ev",
+  "title": "累计投入超7000万元后，这个1.4万Nm³/h制氢项目为何延至2027年底？",
+  "summary": "原文未提供摘要，点击标题查看索比氢能网原文。",
+  "category": "hydrogen",
   "sources": [
-   "Electrek"
+   "索比氢能网"
   ],
   "known_time": true,
-  "lead_url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+  "lead_url": "https://h2.solarbe.com/news/20270101/50042082.html",
   "items": [
    {
-    "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
-    "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
-    "published": "2027-01-01 00:08:33+00:00",
-    "summary": "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq . It’s the one I preferred: well balanced, comfortable, and seriously quick. It’s not perfect, though, starting with its efficiency. more…",
-    "source_id": "electrek",
-    "source": "Electrek",
-    "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
-   }
-  ]
- },
- {
-  "heat": 0.5,
-  "rank_score": 0.5,
-  "llm_score": null,
-  "rank_final": null,
-  "title": "The Best Hybrid SUVs We Drove In 2026",
-  "summary": "原文未提供摘要，点击标题查看InsideEVs原文。",
-  "category": "ev",
-  "sources": [
-   "InsideEVs"
-  ],
-  "known_time": true,
-  "lead_url": "https://insideevs.com/reviews/820540/best-hybrid-suvs-driven-2026/",
-  "items": [
-   {
-    "title": "The Best Hybrid SUVs We Drove In 2026",
-    "url": "https://insideevs.com/reviews/820540/best-hybrid-suvs-driven-2026/",
-    "published": "2026-12-31 16:52:24+00:00",
+    "title": "累计投入超7000万元后，这个1.4万Nm³/h制氢项目为何延至2027年底？",
+    "url": "https://h2.solarbe.com/news/20270101/50042082.html",
+    "published": "2027-01-01 00:06:00+00:00",
     "summary": "",
-    "source_id": "insideevs",
-    "source": "InsideEVs",
+    "source_id": "solarbe-h2",
+    "source": "索比氢能网",
     "tier": "T2",
-    "category_hint": "ev",
-    "region": "global",
-    "lang": "en"
+    "category_hint": "hydrogen",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 0,
+    "floor_filled": true
    }
   ]
  },
@@ -1167,26 +772,116 @@
   "rank_score": 0.5,
   "llm_score": null,
   "rank_final": null,
-  "title": "The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe’s solar developers",
-  "summary": "In 2026, Europe’s solar developers faced tough market conditions, leading to some high-profile insolvencies.",
+  "title": "中央财政下达 819 万元，支持荆门氢能综合应用试点",
+  "summary": "据荆门市财政局12月30日消息，中央财政近日下达荆门市 2026 年节能减排补助资金 819 万元，主要用于对符合条件的城市群开展氢能综合应用试点给予奖励。",
+  "category": "hydrogen",
+  "sources": [
+   "索比氢能网"
+  ],
+  "known_time": true,
+  "lead_url": "https://h2.solarbe.com/news/20270101/50042081.html",
+  "items": [
+   {
+    "title": "中央财政下达 819 万元，支持荆门氢能综合应用试点",
+    "url": "https://h2.solarbe.com/news/20270101/50042081.html",
+    "published": "2027-01-01 00:04:00+00:00",
+    "summary": "据荆门市财政局12月30日消息，中央财政近日下达荆门市 2026 年节能减排补助资金 819 万元，主要用于对符合条件的城市群开展氢能综合应用试点给予奖励。",
+    "source_id": "solarbe-h2",
+    "source": "索比氢能网",
+    "tier": "T2",
+    "category_hint": "hydrogen",
+    "region": "cn",
+    "lang": "zh",
+    "infer_order": false,
+    "list_index": 7,
+    "floor_filled": true
+   }
+  ]
+ },
+ {
+  "heat": 0.5,
+  "rank_score": 0.5,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "US manufacturing leads PV Tech’s top five Premium stories of 2026",
+  "summary": "原文未提供摘要，点击标题查看PV Tech原文。",
   "category": "pv",
   "sources": [
    "PV Tech"
   ],
   "known_time": true,
-  "lead_url": "https://www.pv-tech.org/europe-solar-developer-challenges-2026-insolcenvies-belectric-enerparc/",
+  "lead_url": "https://www.pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026/",
   "items": [
    {
-    "title": "The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe’s solar developers",
-    "url": "https://www.pv-tech.org/europe-solar-developer-challenges-2026-insolcenvies-belectric-enerparc/",
-    "published": "2026-12-31 10:00:00+00:00",
-    "summary": "In 2026, Europe’s solar developers faced tough market conditions, leading to some high-profile insolvencies.",
+    "title": "US manufacturing leads PV Tech’s top five Premium stories of 2026",
+    "url": "https://www.pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026/",
+    "published": "2026-12-31 14:00:00+00:00",
+    "summary": "",
     "source_id": "pv-tech",
     "source": "PV Tech",
     "tier": "T2",
     "category_hint": "pv",
     "region": "global",
-    "lang": "en"
+    "lang": "en",
+    "floor_filled": true
+   }
+  ]
+ },
+ {
+  "heat": 0.5,
+  "rank_score": 0.5,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+  "summary": "Electric vehicles extend so far beyond just electric cars. As someone who has become known around the internet for testing just about anything with an electric…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
+  "items": [
+   {
+    "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+    "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
+    "published": "2026-12-31 13:55:47+00:00",
+    "summary": "Electric vehicles extend so far beyond just electric cars. As someone who has become known around the internet for testing just about anything with an electric motor and a battery, I get to ride and drive some pretty interesting vehicles. And while e-bikes make up a large portion of my testing each year, it’s often the stuff that falls somewhere outside the traditional e-bike category that makes for some of the most memorable experiences. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en",
+    "floor_filled": true
+   }
+  ]
+ },
+ {
+  "heat": 0.5,
+  "rank_score": 0.5,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Quiz: How closely did you follow clean energy news in 2026?",
+  "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much…",
+  "category": "wind",
+  "sources": [
+   "Canary Media"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+  "items": [
+   {
+    "title": "Quiz: How closely did you follow clean energy news in 2026?",
+    "url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+    "published": "2026-12-31 08:30:00+00:00",
+    "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much you can recall. https://public.flourish.studio/visualisation/31305747/visualisation.json?ref=embed-script",
+    "source_id": "canary-media",
+    "source": "Canary Media",
+    "tier": "T2",
+    "category_hint": "general",
+    "region": "global",
+    "lang": "en",
+    "floor_filled": true
    }
   ]
  },
@@ -1362,6 +1057,92 @@
     "source": "Utility Dive",
     "tier": "T2",
     "category_hint": "grid",
+    "region": "global",
+    "lang": "en",
+    "floor_filled": true
+   }
+  ]
+ },
+ {
+  "heat": 0.4,
+  "rank_score": 0.4,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch",
+  "summary": "Since 2014, only Tesla has been allowed to sell directly to consumers. Ohio House Bill 428 allows for more, even if exceptions remain.",
+  "category": "ev",
+  "sources": [
+   "InsideEVs"
+  ],
+  "known_time": true,
+  "lead_url": "https://insideevs.com/news/820588/ohio-direct-sales-ease-2027/",
+  "items": [
+   {
+    "title": "Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch",
+    "url": "https://insideevs.com/news/820588/ohio-direct-sales-ease-2027/",
+    "published": "2027-01-01 15:00:00+00:00",
+    "summary": "Since 2014, only Tesla has been allowed to sell directly to consumers. Ohio House Bill 428 allows for more, even if exceptions remain.",
+    "source_id": "insideevs",
+    "source": "InsideEVs",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "heat": 0.25,
+  "rank_score": 0.25,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+  "summary": "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq . It’s the one I preferred: well balanced,…",
+  "category": "ev",
+  "sources": [
+   "Electrek"
+  ],
+  "known_time": true,
+  "lead_url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+  "items": [
+   {
+    "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+    "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+    "published": "2027-01-01 00:08:33+00:00",
+    "summary": "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq . It’s the one I preferred: well balanced, comfortable, and seriously quick. It’s not perfect, though, starting with its efficiency. more…",
+    "source_id": "electrek",
+    "source": "Electrek",
+    "tier": "T2",
+    "category_hint": "ev",
+    "region": "global",
+    "lang": "en",
+    "floor_filled": true
+   }
+  ]
+ },
+ {
+  "heat": 0.25,
+  "rank_score": 0.25,
+  "llm_score": null,
+  "rank_final": null,
+  "title": "The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe’s solar developers",
+  "summary": "In 2026, Europe’s solar developers faced tough market conditions, leading to some high-profile insolvencies.",
+  "category": "pv",
+  "sources": [
+   "PV Tech"
+  ],
+  "known_time": true,
+  "lead_url": "https://www.pv-tech.org/europe-solar-developer-challenges-2026-insolcenvies-belectric-enerparc/",
+  "items": [
+   {
+    "title": "The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe’s solar developers",
+    "url": "https://www.pv-tech.org/europe-solar-developer-challenges-2026-insolcenvies-belectric-enerparc/",
+    "published": "2026-12-31 10:00:00+00:00",
+    "summary": "In 2026, Europe’s solar developers faced tough market conditions, leading to some high-profile insolvencies.",
+    "source_id": "pv-tech",
+    "source": "PV Tech",
+    "tier": "T2",
+    "category_hint": "pv",
     "region": "global",
     "lang": "en",
     "floor_filled": true
